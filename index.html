@@ -29,12 +29,32 @@ h1{font-size:20px;font-weight:900;padding:0 8px;line-height:36px}
 #q::placeholder{color:var(--soft)}
 #count{padding:0 8px;font-size:13px;color:var(--soft)}
 #list{scrollbar-width:thin;scrollbar-color:#ffffff40 transparent;flex:1;overflow-y:auto;list-style:none;min-height:0}
-#list li{display:flex;align-items:center;content-visibility:auto;contain-intrinsic-size:auto 60px}
-.pick{flex:1;min-width:0;display:grid;grid-template-columns:44px 1fr;column-gap:12px;align-items:center;text-align:left;padding:8px}
-.pick img{grid-row:span 2;width:44px;height:44px;border-radius:4px;object-fit:cover;background:#ffffff14}
-.pick span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:700;font-size:15px}
-.pick small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13px;color:var(--soft)}
-li[aria-current=true] .pick span{color:var(--accent)}
+#list li{position:relative;display:grid;grid-template-columns:44px minmax(0,1fr) 44px;column-gap:12px;align-items:center;padding:8px 0 8px 8px;content-visibility:auto;contain-intrinsic-size:auto 60px}
+/* the whole row plays the song; the anime name and the heart sit on top of it */
+.pick{position:absolute;inset:0;width:100%}
+li img,.info{position:relative;pointer-events:none}
+li img{width:44px;height:44px;border-radius:4px;object-fit:cover;background:#ffffff14}
+.info>span{display:block;font-weight:700;font-size:15px}
+.info>small{font-size:13px;color:var(--soft)}
+/* artist, anime and note share one line, each shortened on its own */
+.info>small,#nartist{display:flex;gap:4px;min-width:0}
+.info>span,.info>small>*,#nartist>*{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.info>small>span:nth-child(even),#nartist>span:nth-child(even){flex:none}
+/* a short artist name stays whole, a long one gives up room to the anime */
+.info>small>:first-child,#nartist>:first-child{flex:none;max-width:60%}
+.ani{pointer-events:auto;padding:3px 0;margin:-3px 0;border-radius:2px;vertical-align:baseline}
+.ani:hover,.ani:active{background:none;color:#fff;text-decoration:underline}
+.like{position:relative;width:44px;height:44px;display:grid;place-items:center;flex:none;color:var(--soft)}
+.like:hover{color:#fff}
+.like[aria-pressed=false] svg{fill:none;stroke:currentColor;stroke-width:2}
+.like[aria-pressed=true]{color:var(--accent)}
+li[aria-current=true] .info>span{color:var(--accent)}
+#tabs{display:flex;gap:6px}
+#tabs button,#filter{min-height:40px;padding:0 14px;border-radius:20px;background:#ffffff14;font-weight:700;font-size:14px}
+#tabs button[aria-pressed=true],#filter{background:#fff;color:#111}
+#filter{display:flex;align-items:center;gap:10px;justify-content:space-between;text-align:left}
+#filter span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+[hidden]{display:none!important}
 #empty{padding:12px 8px;color:var(--soft);font-size:14px;line-height:1.5}
 /* the YouTube player supplies the sound: parked off screen unless asked for, or while an ad needs skipping */
 #video{position:fixed;left:-9999px;top:0;width:356px;height:200px;border-radius:12px;overflow:hidden;background:#000;z-index:2}
@@ -42,9 +62,12 @@ li[aria-current=true] .pick span{color:var(--accent)}
 
 main{position:fixed;inset:0 0 var(--bar) var(--side);overflow:hidden;mask-image:linear-gradient(transparent,#000 16%,#000 80%,transparent);transition:left .3s}
 .noside main{left:0}
-#track{position:absolute;left:50%;width:min(940px,100% - 48px);transform:translate(-50%,0);transition:transform .75s cubic-bezier(.22,1,.36,1)}
+#scroll{position:absolute;inset:0;overflow:hidden auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#ffffff40 transparent}
+/* the padding lets the first and last lines reach the reading position */
+#track{position:relative;width:min(940px,100% - 48px);margin:0 auto;padding:calc((100dvh - var(--bar))*.44) 0 calc((100dvh - var(--bar))*.56)}
 .line{display:block;width:100%;text-align:center;padding:.34em 8px;font-size:clamp(28px,3.9vw,56px);font-weight:800;letter-spacing:-.015em;line-height:1.24;opacity:.5;transform:scale(.76);transition:opacity .5s,filter .5s,transform .65s cubic-bezier(.22,1,.36,1)}
 .line:hover{opacity:.9;filter:none!important}
+.free .line{opacity:.75;filter:none!important}
 .line.on{opacity:1;transform:scale(1)}
 .w{display:inline-block;padding:.08em .12em;--p:0;--g:0;
  background:linear-gradient(90deg,#fff calc(var(--p)*130% - 30%),#ffffff73 calc(var(--p)*130%));
@@ -57,12 +80,13 @@ main{position:fixed;inset:0 0 var(--bar) var(--side);overflow:hidden;mask-image:
 #dots i{width:12px;height:12px;border-radius:50%;background:var(--accent);opacity:.2}
 #msg{position:absolute;top:42%;width:100%;text-align:center;padding:0 24px;font-weight:700}
 
-footer{position:fixed;inset:auto 0 0;height:var(--bar);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) minmax(0,1fr);align-items:center;gap:16px;padding:0 16px;background:#000000c7}
+footer{position:fixed;inset:auto 0 0;height:var(--bar);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) auto;align-items:center;gap:16px;padding:0 16px;background:#000000c7}
 #now{display:flex;align-items:center;gap:12px;min-width:0}
 #art{width:60px;height:60px;border-radius:6px;object-fit:cover;background:#ffffff14}
 #now div{min-width:0;white-space:nowrap;overflow:hidden}
+#nartist .ani{pointer-events:auto}
 #ntitle{font-weight:700;overflow:hidden;text-overflow:ellipsis}
-#nartist{font-size:13px;color:var(--soft);overflow:hidden;text-overflow:ellipsis}
+#nartist{font-size:13px;color:var(--soft)}
 .ic{width:40px;height:40px;display:grid;place-items:center;flex:none;color:var(--soft)}
 .ic:hover{color:#fff}
 .ic[aria-pressed=true]{color:var(--accent)}
@@ -86,16 +110,35 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;margin:16px 0}
 dt{font-weight:800}dd{color:var(--soft)}
 dialog button{min-height:44px;padding:0 18px;background:#ffffff1f;font-weight:700}
 
+@media(min-width:1800px){#track{width:min(1600px,100% - 96px)}.line{font-size:3.3vw}}
 @media(max-width:1180px){#vol,#full{display:none}}
+/* small laptop windows: keep room for the song title */
+@media(min-width:901px) and (max-width:1060px){#keys{display:none}#art{width:44px;height:44px}.btns{gap:4px}
+ footer{grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:8px}#now{gap:8px}}
+/* narrow windows and tablets: the song list slides over, the player bar stacks */
 @media(max-width:900px){
- :root{--bar:150px;--side:min(340px,100%)}
+ :root{--bar:176px;--side:min(340px,100%)}
  aside,.noside aside{translate:-100%;visibility:hidden;background:#101013f7;z-index:3}
  aside.open{translate:0;visibility:visible}
  main,.noside main{left:0}
  #songs,.noside #songs{left:12px}
  aside.open~#songs{left:calc(var(--side) - 52px)}
- footer{grid-template-columns:1fr;gap:0;align-content:center}
- #now{display:none}#extra{justify-content:center}}
+ footer{grid-template-columns:minmax(0,1fr);gap:2px;align-content:center;padding:0 12px}
+ #now{justify-content:center;gap:10px}#art{width:40px;height:40px}
+ #extra{justify-content:center}}
+/* phones: volume and keyboard help belong to the device */
+@media(max-width:560px){
+ #mute,#keys,#vid{display:none}
+ #track{width:calc(100% - 24px)}}
+/* short screens, such as a phone on its side */
+@media(max-height:520px){.line{font-size:clamp(20px,6.5vh,40px)}#dots{top:8%}}
+@media(max-width:900px) and (max-height:520px){
+ :root{--bar:84px}
+ aside{bottom:0}#count{display:none} /* the open list takes the full height */
+ footer{grid-template-columns:minmax(0,1fr) auto;gap:12px}
+ #now{display:none}}
+@media(max-width:640px) and (max-height:520px){:root{--bar:124px}footer{grid-template-columns:minmax(0,1fr);gap:0}}
+@media(pointer:coarse){#keys{display:none}.ic{height:44px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -105,15 +148,17 @@ dialog button{min-height:44px;padding:0 18px;background:#ffffff1f;font-weight:70
  <h1>Utalong</h1>
  <label class="sr" for="q">Search songs</label>
  <input id="q" type="search" placeholder="Search song, artist or anime" autocomplete="off">
+ <div id="tabs" role="group" aria-label="Which songs"><button data-view="all" aria-pressed="true">All</button><button data-view="liked" aria-pressed="false">Liked</button><button data-view="recent" aria-pressed="false">Recent</button></div>
+ <button id="filter" hidden><span></span><b aria-hidden="true">✕</b></button>
  <p id="count"></p>
  <p id="empty" hidden></p>
  <ul id="list"></ul>
 </aside>
 <button class="ic" id="songs" aria-controls="side"></button>
 <div id="video"><div id="yt"></div></div>
-<main><div id="dots" aria-hidden="true"><i></i><i></i><i></i></div><div id="track"></div><p id="msg" role="status">Loading songs…</p></main>
+<main><div id="dots" aria-hidden="true"><i></i><i></i><i></i></div><div id="scroll"><div id="track"></div></div><p id="msg" role="status">Loading songs…</p></main>
 <footer>
- <div id="now"><img id="art" alt=""><div><p id="ntitle"></p><p id="nartist"></p></div></div>
+ <div id="now"><img id="art" alt=""><div><p id="ntitle"></p><p id="nartist"></p></div><button class="like" id="like" aria-label="Like this song" title="Like (H)" aria-pressed="false" hidden></button></div>
  <div id="transport">
   <div class="btns">
    <button class="ic" id="shuffle" aria-label="Shuffle" title="Shuffle (S)" aria-pressed="false"></button>
@@ -127,6 +172,8 @@ dialog button{min-height:44px;padding:0 18px;background:#ffffff1f;font-weight:70
  <div id="extra">
   <button class="ic" id="vid" aria-label="Show video" title="Show video (V)" aria-pressed="false"></button>
   <button class="ic txt" id="early" aria-label="Show lyrics later" title="Lyrics running ahead ([)">−</button><span id="off" title="Lyric timing">0.0s</span><button class="ic txt" id="late" aria-label="Show lyrics earlier" title="Lyrics lagging (])">+</button>
+  <button class="ic txt" id="speed" aria-label="Playback speed" title="Slow the song down (X)" aria-pressed="false">1×</button>
+  <button class="ic txt" id="loop" title="Repeat this line until switched off (P)" aria-pressed="false">Loop line</button>
   <button class="ic txt" id="jpb" title="Show Japanese (J)" aria-pressed="false">日本語</button>
   <button class="ic" id="mute" aria-label="Mute" title="Mute (M)" aria-pressed="false"></button><input id="vol" type="range" min="0" max="100" aria-label="Volume">
   <button class="ic" id="keys" aria-label="Keyboard shortcuts" title="Keyboard shortcuts">?</button>
@@ -134,7 +181,7 @@ dialog button{min-height:44px;padding:0 18px;background:#ffffff1f;font-weight:70
  </div>
 </footer>
 <dialog id="help" aria-labelledby="helpt"><h2 id="helpt">Keyboard shortcuts</h2>
- <dl><dt>Space</dt><dd>Play or pause</dd><dt>Ctrl + ← →</dt><dd>Previous or next song</dd><dt>← →</dt><dd>Back or forward 5 seconds</dd><dt>↑ ↓</dt><dd>Volume</dd><dt>[ ]</dt><dd>Fix lyric timing</dd><dt>/</dt><dd>Search</dd><dt>S R J L M F V</dt><dd>Shuffle, repeat, Japanese, song list, mute, full screen, video</dd></dl>
+ <dl><dt>Space</dt><dd>Play or pause</dd><dt>Ctrl + ← →</dt><dd>Previous or next song</dd><dt>← →</dt><dd>Back or forward 5 seconds</dd><dt>↑ ↓</dt><dd>Volume</dd><dt>[ ]</dt><dd>Fix lyric timing</dd><dt>/</dt><dd>Search</dd><dt>H</dt><dd>Like this song</dd><dt>P</dt><dd>Repeat this line</dd><dt>X</dt><dd>Speed: 1×, 0.75×, 0.5×</dd><dt>S R J L M F V</dt><dd>Shuffle, repeat, Japanese, song list, mute, full screen, video</dd></dl>
  <form method="dialog"><button>Close</button></form></dialog>
 <script>
 // YouTube blocks official music (error 150) on pages opened by IP address
@@ -148,11 +195,14 @@ const I={play:'M7 4.5v15l13-7.5z',pause:'M6 4h4.5v16H6zM13.5 4H18v16h-4.5z',prev
  one:'M7 6h10v-3l5 4-5 4V8H7v3H5V8a2 2 0 0 1 2-2zm10 12H7v3l-5-4 5-4v3h10v-3h2v3a2 2 0 0 1-2 2zM11 10h2.5v5H12v-3.5h-1z',
  list:'M4 5h16v2H4zM4 11h16v2H4zM4 17h16v2H4z',back:'M15.4 7.4 14 6l-6 6 6 6 1.4-1.4-4.6-4.6z',vol:'M4 9v6h4l5 5V4L8 9zm12-1.5v9a5 5 0 0 0 0-9z',muted:'M4 9v6h4l5 5V4L8 9zm11.3 0L17 10.7 18.7 9 20 10.3 18.3 12l1.7 1.7-1.3 1.3-1.7-1.7-1.7 1.7-1.3-1.3 1.7-1.7-1.7-1.7z',
  full:'M4 4h6v2H6v4H4zm10 0h6v6h-2V6h-4zM4 14h2v4h4v2H4zm14 0h2v6h-6v-2h4z',
- tv:'M3 5h18v14H3zm2 2v10h14V7zm5 1.5 6 3.5-6 3.5z'};
+ tv:'M3 5h18v14H3zm2 2v10h14V7zm5 1.5 6 3.5-6 3.5z',
+ heart:'M12 20.5 4.3 12.9a5 5 0 0 1 7.1-7.1l.6.6.6-.6a5 5 0 0 1 7.1 7.1z'};
 for(const [id,k] of [['shuffle','shuffle'],['prev','prev'],['play','play'],['next','next'],['repeat','repeat'],['mute','vol'],['full','full'],['vid','tv']])$(id).innerHTML=svg(I[k]);
 
-let cat={songs:{}}, checks={}, odd=0, starting=false, tries=0, cur=null, player, ready=false, lines=[], active=-2, offset=0, last=0, stamp=0, token=0, seeking=false;
+let cat={songs:{}}, checks={}, odd=0, starting=false, tries=0, held=0, cur=null, player, ready=false, lines=[], active=-2, offset=0, last=0, stamp=0, token=0, seeking=false;
 let shuffle=store('shuffle',false), repeat=store('repeat','all'), volume=store('volume',80);
+const liked=new Set(store('liked',[]));
+let recent=store('recent',[]), view='all', anime=null, queue=null, rate=1, loop=-1, looped=0;
 
 // ---- song list
 // the library only offers songs whose lyrics were confirmed against the audio (verify.py)
@@ -163,35 +213,65 @@ async function loadData(){
  cat=await get('catalog.json');try{checks=await get('checks.json')}catch{}
 }
 const norm=s=>s.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,'');
+// one franchise goes by several names ("Frieren", "Sousou no Frieren"): match the name or a longer form of it
+const words=s=>(s||'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+const related=(a,b)=>!!a&&!!b&&(a===b||(Math.min(a.length,b.length)>3&&(a.startsWith(b+' ')||b.startsWith(a+' '))));
+const inAnime=s=>[s.anime,s.en].some(x=>anime.names.some(n=>related(words(x),n)));
+function listed(all){
+ if(anime)return all.filter(i=>inAnime(cat.songs[i]));
+ const has=new Set(all);
+ if(view==='liked')return [...liked].reverse().filter(i=>has.has(i));
+ if(view==='recent')return recent.filter(i=>has.has(i));
+ return all}
+function animeLink(s){const b=document.createElement('button');b.className='ani';b.textContent=s.anime;b.title='All songs from '+s.anime;
+ b.onclick=()=>{anime={label:s.anime,names:[words(s.anime),words(s.en)].filter(Boolean)};$('q').value='';render();$('list').scrollTop=0;if(!sideOpen())side()};return b}
+const bit=text=>{const e=document.createElement('span');e.textContent=text;return e};
+function credit(box,s,extra){box.append(bit(s.artist));if(s.anime)box.append(bit('·'),animeLink(s));if(extra)box.append(bit('·'),bit(extra))}
+function heart(b,id,title){const on=liked.has(id),label=(on?'Unlike ':'Like ')+title;b.setAttribute('aria-pressed',on);b.setAttribute('aria-label',label);b.title=label}
+function likeUI(){const s=cat.songs[cur];$('like').hidden=!s;if(s){heart($('like'),cur,s.title);$('like').title+=' (H)'}}
+function toggleLike(id){
+ if(!cat.songs[id])return;liked.has(id)?liked.delete(id):liked.add(id);keep('liked',[...liked]);likeUI();
+ if(view==='liked'&&!anime&&!$('q').value)return rerender();
+ const b=$('list').querySelector(`[data-id="${CSS.escape(id)}"] .like`);if(b)heart(b,id,cat.songs[id].title);tabsUI()}
+function tabsUI(){const has=new Set(library()),n=[...liked].filter(i=>has.has(i)).length;
+ for(const b of $('tabs').children){b.setAttribute('aria-pressed',!anime&&b.dataset.view===view);if(b.dataset.view==='liked')b.textContent=n?`Liked ${n}`:'Liked'}
+ $('filter').hidden=!anime;if(anime){$('filter').firstChild.textContent=anime.label;$('filter').setAttribute('aria-label',`Showing ${anime.label} only. Show all songs`)}}
 function render(){
  const q=norm($('q').value), all=library(), frag=document.createDocumentFragment();
- const shown=all.filter(i=>{const s=cat.songs[i];return !q||norm(s.title+s.artist+s.anime+(s.en||'')).includes(q)});
+ // searching looks through every song, whichever list is open
+ const shown=q?all.filter(i=>{const s=cat.songs[i];return norm(s.title+s.artist+s.anime+(s.en||'')).includes(q)}):listed(all);
  for(const id of shown){
-  const s=cat.songs[id], li=document.createElement('li'), pick=document.createElement('button');
-  li.dataset.id=id;li.setAttribute('aria-current',id===cur);pick.className='pick';
+  const s=cat.songs[id], li=document.createElement('li'), pick=document.createElement('button'), like=document.createElement('button');
+  li.dataset.id=id;li.setAttribute('aria-current',id===cur);pick.className='pick';pick.setAttribute('aria-label',`Play ${s.title} by ${s.artist}`);
   const img=new Image();img.loading='lazy';img.alt='';img.width=img.height=44;img.src=s.art;
-  const t=document.createElement('span');t.textContent=s.title;
-  const m=document.createElement('small');m.textContent=[s.artist,s.anime,note(id)].filter(Boolean).join(' · ');
-  pick.title=`${s.title}, ${m.textContent}`;pick.append(img,t,m);
-  pick.onclick=()=>{play(id,true);if($('side').classList.contains('open'))side()};
-  li.append(pick);frag.append(li);
+  const info=document.createElement('div'),t=document.createElement('span'),m=document.createElement('small');info.className='info';
+  t.textContent=s.title;credit(m,s,note(id));info.append(t,m);
+  // next and previous stay inside a liked, recent or anime list; otherwise they run through everything
+  pick.onclick=()=>{queue=!q&&(anime||view!=='all')?shown:null;play(id,true);if($('side').classList.contains('open'))side()};
+  like.className='like';like.innerHTML=svg(I.heart);heart(like,id,s.title);like.onclick=()=>toggleLike(id);
+  li.append(pick,img,info,like);frag.append(li);
  }
- $('list').replaceChildren(frag);
- $('count').textContent=q?`${shown.length} of ${all.length} songs`:`${all.length} songs`;
+ $('list').replaceChildren(frag);tabsUI();
+ $('count').textContent=q?`${shown.length} of ${all.length} songs`:`${shown.length} ${shown.length===1?'song':'songs'}`;
  $('empty').hidden=shown.length>0;
- $('empty').textContent=q?`No songs match "${$('q').value}". Try an anime name or an artist.`:'No songs here yet. While setup runs, they appear on their own.';
+ $('empty').textContent=q?`No songs match "${$('q').value}". Try an anime name or an artist.`
+  :!anime&&view==='liked'?'No liked songs yet. Press the heart next to a song.'
+  :!anime&&view==='recent'?'Songs you play show up here.':'No songs here yet. While setup runs, they appear on their own.';
 }
+function rerender(){const top=$('list').scrollTop;render();$('list').scrollTop=top}
+function remember(id){if(recent[0]===id)return;recent=[id,...recent.filter(x=>x!==id)].slice(0,50);keep('recent',recent);
+ if(view==='recent'&&!anime&&!$('q').value)rerender()}
 // setup and verify.py add songs while the page is open
 async function refresh(){const n=library().length;try{await loadData()}catch{return}
- if(library().length!==n){const top=$('list').scrollTop;render();$('list').scrollTop=top}}
+ if(library().length!==n)rerender()}
 
 // ---- playing
 async function play(id,autoplay){
  const s=cat.songs[id];if(!s)return;
- const me=++token;cur=id;starting=autoplay;tries=0;keep('song',id);active=-2;last=0;lines=[];$('track').replaceChildren();$('msg').textContent='Loading lyrics…';
+ const me=++token;cur=id;starting=autoplay;tries=0;loop=-1;loopUI();keep('song',id);active=-2;last=0;lines=[];$('track').replaceChildren();held=0;$('scroll').classList.remove('free');$('scroll').scrollTop=0;$('msg').textContent='Loading lyrics…';
  offset=+localStorage['off2:'+id]||0;showOff();odd=0;
  document.documentElement.style.setProperty('--h',s.hue);backdrop(s.art);
- $('art').src=s.art;$('ntitle').textContent=s.title;$('nartist').textContent=s.anime?`${s.artist} · ${s.anime}`:s.artist;document.title=s.title+' | Utalong';
+ $('art').src=s.art;$('ntitle').textContent=s.title;$('nartist').replaceChildren();credit($('nartist'),s);likeUI();document.title=s.title+' | Utalong';
  for(const li of $('list').children)li.setAttribute('aria-current',li.dataset.id===id);
  if(ready)player[autoplay?'loadVideoById':'cueVideoById'](id);
  try{
@@ -199,20 +279,20 @@ async function play(id,autoplay){
   lines=data.map(l=>{const el=document.createElement('button');el.className='line';const words=l.w.map(([a,b,t],k)=>{
     const w=document.createElement('span');w.className='w';w.textContent=t;if(k)el.append(' ');el.append(w);return{el:w,s:a,e:b,p:-1}});
    const jp=document.createElement('div');jp.className='jp';jp.lang='ja';jp.textContent=l.jp;el.append(jp);
-   el.onclick=()=>{if(ready){player.seekTo(Math.max(0,words[0].s-offset-.15),true);player.playVideo()}};
+   el.onclick=()=>{if(loop>=0){loop=lines.findIndex(l=>l.el===el)}if(ready){player.seekTo(Math.max(0,words[0].s-offset-.15),true);player.playVideo();follow()}};
    $('track').append(el);return{el,words,s:words[0].s,e:Math.max(...words.map(w=>w.e))}});
   $('msg').textContent='';soften();centre();
  }catch{if(me===token)$('msg').textContent='Could not load these lyrics. Run python build.py again, then reload.'}
 }
 function step(dir,auto){
- const q=library();if(!q.length)return;
+ const q=queue?.includes(cur)?queue:library();if(!q.length)return;
  let i=q.indexOf(cur);
  if(shuffle&&q.length>1){let j;do j=Math.random()*q.length|0;while(j===i);i=j}
  else{if(auto&&repeat==='off'&&i===q.length-1)return;i=(i+dir+q.length)%q.length}
  play(q[i],true);$('list').querySelector('[aria-current=true]')?.scrollIntoView({block:'nearest'});
 }
 const toggle=()=>{starting=false;if(ready)player[player.getPlayerState()===1?'pauseVideo':'playVideo']()};
-const back=()=>{if(ready&&player.getCurrentTime()>3)jump(0);else step(-1)};
+const back=()=>{if(ready&&player.getCurrentTime()>3){unloop();jump(0)}else step(-1)};
 function jump(t){if(!ready)return;player.seekTo(Math.max(0,t),true);lines.forEach(l=>l.words.forEach(w=>w.p=-1))}
 
 // a load can be dropped (clicked before YouTube was ready) or left paused: check that it took
@@ -223,9 +303,20 @@ function ensure(){
  if(++tries>8){starting=false;$('msg').textContent='Press Space to start the song.';return}
  player.playVideo()}
 
+// ---- practice: slow the song down, or go round one line until it sticks
+function speed(){rate={1:.75,.75:.5,.5:1}[rate];if(ready)player.setPlaybackRate(rate);$('speed').textContent=rate+'×';$('speed').setAttribute('aria-pressed',rate!==1)}
+function loopUI(){$('loop').setAttribute('aria-pressed',loop>=0)}
+function loopLine(){loop=loop<0&&lines.length?Math.max(active,0):-1;loopUI();follow()}
+// seeking by hand leaves the loop, so it does not drag the song back
+function unloop(){loop=-1;loopUI()}
+
 // ---- lyric motion
 function soften(){lines.forEach((l,i)=>{const d=Math.abs(i-Math.max(active,0));l.el.style.filter=d&&d<7?`blur(${Math.min(d*.5,2.2)}px)`:''})}
-function centre(){const l=lines[Math.max(active,0)];if(l)$('track').style.transform=`translate(-50%,${$('track').parentNode.clientHeight*.44-l.el.offsetTop-l.el.offsetHeight/2}px)`}
+function centre(){const l=lines[Math.max(active,0)],box=$('scroll');
+ if(l&&!held)box.scrollTo({top:l.el.offsetTop+l.el.offsetHeight/2-box.clientHeight*.44,behavior:still.matches?'auto':'smooth'})}
+// scrolling by hand stops the lyrics following the song until it has been left alone for a while
+function hold(){held=performance.now();$('scroll').classList.add('free')}
+function follow(){held=0;$('scroll').classList.remove('free');centre()}
 function time(now){ // the iframe reports time in steps, so interpolate between reports
  const t=player.getCurrentTime()||0;if(t!==last){last=t;stamp=now}
  return player.getPlayerState()===1?t+Math.min((now-stamp)/1000,.5)*player.getPlaybackRate():t}
@@ -241,7 +332,10 @@ function frame(now){
  const ad=wrong&&now-odd>1200;
  if(ad!==document.body.classList.contains('ad')){document.body.classList.toggle('ad',ad);$('msg').textContent=ad?'Advert playing. Skip it in the video box.':''}
  if(ad||!lines.length)return;
+ if(held&&now-held>4000&&player.getPlayerState()===1)follow();
  let i=-1;while(i+1<lines.length&&lines[i+1].s-.25<=t)i++;
+ if(lines[loop]){const l=lines[loop],end=Math.min(l.e+.3,dur-.5+offset);i=loop;
+  if(t>end&&now-looped>800&&player.getPlayerState()===1){looped=now;jump(l.s-offset-.2)}}
  if(i!==active){lines[active]?.el.classList.remove('on');active=i;lines[i]?.el.classList.add('on');soften();centre()}
  // fill is cumulative: finished words stay lit, the live one fills left to right
  for(let k=Math.max(0,i-1);k<lines.length;k++)for(const w of lines[k].words){
@@ -288,12 +382,17 @@ narrow.onchange=sideButton;
 function jpToggle(){$('jpb').setAttribute('aria-pressed',document.body.classList.toggle('showjp'));centre()}
 function videoToggle(){$('vid').setAttribute('aria-pressed',document.body.classList.toggle('show-video'))}
 const full=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
-for(const [id,fn] of [['play',toggle],['prev',back],['next',()=>step(1)],['shuffle',doShuffle],['repeat',doRepeat],['songs',side],['early',()=>nudge(-.1)],['late',()=>nudge(.1)],['jpb',jpToggle],['mute',mute],['full',full],['vid',videoToggle],['keys',()=>$('help').showModal()]])$(id).onclick=fn;
+for(const [id,fn] of [['play',toggle],['prev',back],['next',()=>step(1)],['shuffle',doShuffle],['repeat',doRepeat],['songs',side],['early',()=>nudge(-.1)],['late',()=>nudge(.1)],['jpb',jpToggle],['mute',mute],['full',full],['vid',videoToggle],['speed',speed],['loop',loopLine],['like',()=>toggleLike(cur)],['keys',()=>$('help').showModal()]])$(id).onclick=fn;
+for(const b of $('tabs').children)b.onclick=()=>{view=b.dataset.view;anime=null;$('q').value='';render();$('list').scrollTop=0};
+$('filter').onclick=()=>{anime=null;render();$('list').scrollTop=0};
 let wait;$('q').oninput=()=>{clearTimeout(wait);wait=setTimeout(render,150)};
 $('vol').oninput=e=>setVolume(+e.target.value);
 $('seek').oninput=e=>{seeking=true;e.target.style.setProperty('--pct',e.target.value/10+'%')};
-$('seek').onchange=e=>{if(ready)jump(e.target.value/1000*(player.getDuration()||0));seeking=false};
+$('seek').onchange=e=>{unloop();if(ready)jump(e.target.value/1000*(player.getDuration()||0));seeking=false};
 addEventListener('resize',centre);document.fonts.ready.then(centre);
+for(const e of ['wheel','touchstart','touchmove'])$('scroll').addEventListener(e,hold,{passive:true});
+$('scroll').addEventListener('pointerdown',e=>{if(e.target===$('scroll'))hold()}); // the scrollbar
+$('scroll').addEventListener('scroll',()=>{if(held)hold()},{passive:true});
 // a click on the video would swallow the keyboard, so take focus back
 addEventListener('blur',()=>setTimeout(()=>{if(document.activeElement?.tagName==='IFRAME'){document.activeElement.blur();focus()}},200));
 const typing=e=>e.target.id==='q';
@@ -305,14 +404,14 @@ addEventListener('keydown',e=>{
  if(e.ctrlKey||e.metaKey||e.altKey)return;
  if(e.code==='Space'){e.preventDefault();if(!e.repeat)toggle();return}
  if(k.startsWith('Arrow')){if(e.target.type==='range')return;e.preventDefault();
-  if(k==='ArrowLeft'||k==='ArrowRight'){if(ready)jump(player.getCurrentTime()+(k==='ArrowLeft'?-5:5))}else setVolume(volume+(k==='ArrowUp'?5:-5));return}
- const act={s:doShuffle,r:doRepeat,j:jpToggle,l:side,m:mute,f:full,v:videoToggle,'[':()=>nudge(-.1),']':()=>nudge(.1),'/':()=>{if(!sideOpen())side();$('q').focus()},
+  if(k==='ArrowLeft'||k==='ArrowRight'){if(ready){unloop();jump(player.getCurrentTime()+(k==='ArrowLeft'?-5:5))}}else setVolume(volume+(k==='ArrowUp'?5:-5));return}
+ const act={s:doShuffle,r:doRepeat,j:jpToggle,l:side,m:mute,f:full,v:videoToggle,h:()=>toggleLike(cur),p:loopLine,x:speed,'[':()=>nudge(-.1),']':()=>nudge(.1),'/':()=>{if(!sideOpen())side();$('q').focus()},
   Escape:()=>{if($('side').classList.contains('open'))side()}}[k.length===1?k.toLowerCase():k];
  if(act){e.preventDefault();act()}});
 addEventListener('keyup',e=>{if(e.code==='Space'&&!typing(e)&&!$('help').open)e.preventDefault()});
 
 // ---- start
-modes();setVolume(volume);if(store('noside',false))document.body.classList.add('noside');sideButton();
+modes();setVolume(volume);$('like').innerHTML=svg(I.heart);if(store('noside',false))document.body.classList.add('noside');sideButton();
 (async()=>{
  try{await loadData()}catch{}
  render();
@@ -323,7 +422,8 @@ modes();setVolume(volume);if(store('noside',false))document.body.classList.add('
   onReady:()=>{ready=true;setVolume(volume);player[starting?'loadVideoById':'cueVideoById'](cur)},
   onStateChange:e=>{const on=e.data===1;$('play').innerHTML=svg(on?I.pause:I.play);$('play').setAttribute('aria-label',on?'Pause':'Play');
    if(on&&lines.length)$('msg').textContent='';
-   if(e.data===0){if(repeat==='one'){jump(0);player.playVideo()}else step(1,true)}},
+   if(on){if(player.getPlaybackRate()!==rate)player.setPlaybackRate(rate);if(player.getVideoData().video_id===cur)remember(cur)}
+   if(e.data===0){if(lines[loop]){jump(lines[loop].s-offset-.2);player.playVideo()}else if(repeat==='one'){jump(0);player.playVideo()}else step(1,true)}},
   onError:e=>{starting=false;$('msg').textContent=`YouTube will not play this song here (error ${e.data}). Press Ctrl + Right for the next one.`}}})};
  const sc=document.createElement('script');sc.src='https://www.youtube.com/iframe_api';sc.onerror=()=>$('msg').textContent='Could not reach YouTube. Check the internet and reload.';document.head.append(sc);
 })();

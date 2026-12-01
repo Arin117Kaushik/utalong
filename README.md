@@ -18,6 +18,15 @@ Your browser opens after a minute or two and you can start singing. The rest of 
 
 Double-click the **Utalong** icon on your desktop, or go to [localhost:8585](http://localhost:8585). Nothing else to run.
 
+## What you can do
+
+- **Like songs** with the heart, and play just your **Liked** list.
+- **Practise** a hard part: slow the song down and loop one line.
+- **Browse by anime** by clicking its name.
+- Find what you played under **Recent**.
+
+Likes and recent songs are saved in your own browser.
+
 ## Controls
 
 | Key | What it does |
@@ -31,6 +40,11 @@ Double-click the **Utalong** icon on your desktop, or go to [localhost:8585](htt
 | `J` | Show the Japanese text |
 | `V` | Show the video |
 | `L` | Hide or show the song list |
+| `H` | Like the song. Liked songs get their own list |
+| `P` | Repeat the current line until you press it again |
+| `X` | Slow the song to 0.75x or 0.5x |
+| Click an anime name | Show every song from that anime |
+| Scroll on the lyrics | Read ahead or back. They return to the song after 4 seconds |
 | `F` | Full screen |
 
 ## Common questions
