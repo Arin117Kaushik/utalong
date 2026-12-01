@@ -1,5 +1,6 @@
 data/
 config.json
 songs.js
-library.log
+*.log
 __pycache__/
+.venv/

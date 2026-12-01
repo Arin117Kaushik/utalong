@@ -1,4 +1,11 @@
-"""Builds data/: word-timed romaji lyrics matched to official YouTube Music audio."""
+"""Builds data/: word-timed romaji lyrics matched to official YouTube Music audio.
+
+build.py seeds            list openings and endings of the most popular anime (seeds.tsv)
+build.py playlist         your Spotify playlist
+build.py library          every song in seed.txt and seeds.tsv (resumable)
+build.py add <link>       one YouTube link
+build.py readme           refresh the song list in README.md
+"""
 import base64, colorsys, difflib, io, json, re, sys, threading, time, unicodedata, zlib
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -8,8 +15,8 @@ from ytmusicapi import YTMusic
 
 ROOT = Path(__file__).parent
 DATA = ROOT / "data"
-CATALOG = DATA / "catalog.json"
-LOCK, SAVE = threading.Lock(), threading.Lock()
+CATALOG, FAILED = DATA / "catalog.json", DATA / "failed.json"
+LOCK, SAVE = threading.Lock(), threading.RLock()
 H = {"User-Agent": "Mozilla/5.0"}
 KRC_KEY = bytes([64, 71, 97, 119, 94, 50, 116, 71, 81, 54, 49, 45, 206, 210, 110, 105])
 JA = re.compile(r"[぀-ヿ㐀-鿿ｦ-ﾟ々]")
@@ -17,20 +24,62 @@ CREDIT = re.compile(r"^\s*(词|詞|曲|编|編|作|制|歌|唱|Lyric|Music|Compo
 kk = cutlet.Cutlet()
 kk.use_foreign_spelling = False
 
+class Busy(Exception):
+    """A lyric service asked us to slow down: try this song again on a later run."""
+
 def get(url, **p):
-    for attempt in range(3):
+    for attempt in range(4):
         try:
-            return requests.get(url, params=p, headers=H, timeout=30).json()
-        except (requests.RequestException, ValueError):
-            if attempt == 2:
-                raise
-            time.sleep(2 + attempt * 3)
+            r = requests.get(url, params=p, headers=H, timeout=30).json()
+            if "163.com" in url and r.get("code", 200) not in (200, 404):
+                raise Busy(f"netease code {r.get('code')}")
+            return r
+        except (requests.RequestException, ValueError, Busy) as e:
+            if attempt == 3:
+                raise Busy(str(e))
+            time.sleep(3 + attempt * 8)
+
+def norm(s):
+    return re.sub(r"[\W_]+", "", unicodedata.normalize("NFKC", s).lower())
 
 def similar(name, others):
     """Loose name match that ignores case, spacing and punctuation."""
-    norm = lambda s: re.sub(r"[\W_]+", "", unicodedata.normalize("NFKC", s).lower())
     a = norm(name)
     return any(a and b and (a == b or (min(len(a), len(b)) > 2 and (a in b or b in a))) for b in map(norm, others))
+
+def spoken(s):
+    """Romaji spelling differences (shoujo/shojo, wo/o) should not count as a different title."""
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]", "", s).replace("ou", "o").replace("uu", "u").replace("oo", "o").replace("wo", "o")
+
+def bare(title):
+    return re.sub(r"\s*[\(\[（【~～].*?[\)\]）】~～]|\s+-\s+.*$|\s+(feat|ft)\..*$", "", title, flags=re.I).strip() or title
+
+def forms(title):
+    """"紅蓮華 - Gurenge" and "Homura (炎)" carry two names: every one of them counts."""
+    extra = re.split(r"\s+[-–/]\s+|[\(\)\[\]（）【】]", title)
+    return [bare(title)] + [p.strip() for p in extra if p.strip() and not re.match(r"(?i)(from|feat|ft\.|remaster|\d{4})", p.strip())]
+
+def same_title(a, b):
+    for p in forms(a):
+        for q in forms(b):
+            x, y = norm(p), norm(q)
+            if x and x == y:
+                return True
+            x, y = spoken(p), spoken(q)
+            if x and y and difflib.SequenceMatcher(None, x, y).ratio() >= 0.88:
+                return True
+    return False
+
+def same_artist(a, names):
+    words = lambda s: sorted(spoken(w) for w in re.split(r"[\s\-_.]+", s) if spoken(w))
+    return similar(a, names) or any(words(a) and words(a) == words(n) for n in names)
+
+def credits(artist):
+    """"A feat. B (CV: C), D" -> every name that could appear on the upload."""
+    cv = re.findall(r"\(CV[.:：]?\s*([^)]+)\)", artist)
+    parts = re.split(r"\s*(?:,| x | × |&| feat\.? | ft\.? | with | and |/)\s*", re.sub(r"\([^)]*\)", "", artist), flags=re.I)
+    return [p.strip() for p in [artist, *parts, *cv] if len(p.strip()) > 1]
 
 def letters(s):
     return re.sub(r"[^a-z0-9]", "", s.lower())
@@ -81,13 +130,12 @@ def parse_lrc(txt):
     return rows
 
 def lrc_lines(txt):
-    """Line-synced fallback. Word times are estimated from romaji length."""
+    """Line-synced fallback. Word times are estimated here and replaced by verify.py from the audio."""
     rows, out = parse_lrc(txt), []
     for i, (t, s) in enumerate(rows):
         if not s:
             continue
         nxt = rows[i + 1][0] if i + 1 < len(rows) else t + 6
-        # ponytail: ~0.17 s per romaji letter; forced alignment on audio if this drifts too much
         dur = min((nxt - t) * 0.96, len(letters(kk.romaji(s))) * 0.17 + 0.8)
         out.append([(s, t, t + max(dur, 0.4), "")])
     return out
@@ -95,12 +143,16 @@ def lrc_lines(txt):
 def netease(artist, title, dur, titles=(), artists=()):
     songs = get("https://music.163.com/api/search/get", s=f"{artist} {title}", type=1, limit=10).get("result", {}).get("songs", [])
     best = {}
-    songs = [s for s in songs if abs(s["duration"] - dur * 1000) <= 3000
-             and (not titles or similar(s["name"], titles) or any(similar(a["name"], artists) for a in s["artists"]))]
+    songs = [s for s in songs if abs(s["duration"] - dur * 1000) <= 3000]
+    if titles:
+        rank = lambda s: 2 * similar(s["name"], titles) + any(similar(a["name"], artists) for a in s["artists"])
+        songs = sorted((s for s in songs if rank(s)), key=rank, reverse=True)
     for s in songs[:4]:
         r = get("https://music.163.com/api/song/lyric/v1", id=s["id"], lv=0, yv=0, rv=0, yrv=0, tv=0, cp="false")
         d = {k: r.get(k, {}).get("lyric", "") for k in ("lrc", "yrc", "romalrc", "yromalrc")}
         d["name"], d["artist"] = s["name"], s["artists"][0]["name"]
+        if not parse_lrc(d["lrc"]) and not d["yrc"]:
+            continue
         if not best or (bool(d["yrc"]), bool(d["romalrc"])) > (bool(best["yrc"]), bool(best["romalrc"])):
             best = d
     return best
@@ -112,8 +164,11 @@ def kugou(ne, dur):
         c = get("http://krcs.kugou.com/search", ver=1, man="yes", client="mobi", keyword=q, duration=int(dur * 1000), hash="").get("candidates", [])
         for x in [x for x in c if abs(x["duration"] - dur * 1000) <= 2500][:6]:
             d = get("http://lyrics.kugou.com/download", ver=1, client="pc", id=x["id"], accesskey=x["accesskey"], fmt="krc", charset="utf8")
-            raw = base64.b64decode(d["content"])[4:]
-            lines = parse_krc(zlib.decompress(bytes(b ^ KRC_KEY[i % 16] for i, b in enumerate(raw))).decode("utf-8", "replace"))
+            try:
+                raw = base64.b64decode(d["content"])[4:]
+                lines = parse_krc(zlib.decompress(bytes(b ^ KRC_KEY[i % 16] for i, b in enumerate(raw))).decode("utf-8", "replace"))
+            except (KeyError, ValueError, zlib.error):
+                continue
             ja = "".join(JA.findall("".join(u[0] for l in lines for u in l)))
             if difflib.SequenceMatcher(None, ref, ja, autojunk=False).ratio() < 0.5:
                 continue  # wrong song or wrong language version
@@ -177,14 +232,6 @@ def humanise(lines, human):
                 n += 1
     return n / max(1, sum(w["ja"] for w in ws))
 
-def accent(url):
-    im = Image.open(io.BytesIO(requests.get(url, timeout=30).content)).convert("RGB").resize((48, 48))
-    bins = {}
-    for r, g, b in im.getdata():
-        h, s, v = colorsys.rgb_to_hsv(r / 255, g / 255, b / 255)
-        bins[int(h * 24)] = bins.get(int(h * 24), 0) + s * s * v
-    return max(bins, key=bins.get) * 15 + 7
-
 def lyrics(artist, title, dur, titles=(), artists=()):
     """Timed romaji lines for a song, and whether word timing is real ("word") or "estimated"."""
     ne = netease(artist, title, dur, titles, artists)
@@ -199,8 +246,11 @@ def lyrics(artist, title, dur, titles=(), artists=()):
         lrc = ne.get("lrc")
         if not parse_lrc(lrc or ""):
             found = get("https://lrclib.net/api/search", q=f"{artist} {title}")
-            lrc = next((x["syncedLyrics"] for x in found if x.get("syncedLyrics") and abs((x.get("duration") or 0) - dur) <= 3
-                        and (not titles or similar(x.get("trackName", ""), titles))), None)
+            found = [x for x in found if x.get("syncedLyrics") and abs((x.get("duration") or 0) - dur) <= 3
+                     and (not titles or similar(x.get("trackName", ""), titles))]
+            # prefer the Japanese-script upload: its readings can be generated, romanised ones vary
+            found.sort(key=lambda x: not JA.search(x["syncedLyrics"]))
+            lrc = found[0]["syncedLyrics"] if found else None
         if not lrc:
             raise LookupError("no timed lyrics")
         with LOCK:
@@ -219,39 +269,72 @@ def lyrics(artist, title, dur, titles=(), artists=()):
         humanise(lines, human)
     if len(lines) < 8:
         raise LookupError(f"only {len(lines)} lyric lines")
+    if len(JA.findall("".join(l["jp"] for l in lines))) and not re.search(r"[぀-ヿ]", "".join(l["jp"] for l in lines)):
+        raise LookupError("lyrics are Chinese, not Japanese")
     lines.sort(key=lambda l: l["w"][0]["s"])
-    assert all(w["e"] >= w["s"] for l in lines for w in l["w"]), "negative word duration"
-    return [{"jp": l["jp"], "w": [[round(w["s"], 3), round(w["e"], 3), w["r"]] for w in l["w"]]} for l in lines], src
+    return [{"jp": l["jp"], "w": [[round(w["s"], 3), round(max(w["s"], w["e"]), 3), w["r"]] for w in l["w"]]} for l in lines], src
 
-# ---- storage: data/catalog.json (index) + data/lyrics/<youtube id>.json
+# ---- storage: data/catalog.json (index), data/lyrics/<id>.json, data/art/<id>.jpg
+def read(path, default):
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else default
+
+def write(path, obj):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    for attempt in range(40):  # Windows refuses the swap while the player is reading the file
+        try:
+            return tmp.replace(path)
+        except PermissionError:
+            time.sleep(0.25)
+    tmp.replace(path)
+
 def load_catalog():
-    if CATALOG.exists():
-        return json.loads(CATALOG.read_text(encoding="utf-8"))
-    return {"playlist": [], "songs": {}}
+    return read(CATALOG, {"playlist": [], "songs": {}})
 
-def save(cat, vid=None, lines=None):
-    (DATA / "lyrics").mkdir(parents=True, exist_ok=True)
-    if lines:
-        (DATA / "lyrics" / f"{vid}.json").write_text(json.dumps(lines, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    tmp = CATALOG.with_suffix(".tmp")
-    tmp.write_text(json.dumps(cat, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    tmp.replace(CATALOG)
-
-def art_of(hit, vid):
+def cover(vid, hit):
+    """Saves the album art locally (hotlinked images get rate limited) and returns its path and accent hue."""
+    path = DATA / "art" / f"{vid}.jpg"
+    urls = []
     if hit and hit.get("thumbnails"):
-        return re.sub(r"=w\d+-h\d+", "=w480-h480", hit["thumbnails"][-1]["url"])
-    return f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
+        urls.append(re.sub(r"=w\d+-h\d+", "=w480-h480", hit["thumbnails"][-1]["url"]))
+    urls += [f"https://i.ytimg.com/vi/{vid}/{n}.jpg" for n in ("maxresdefault", "hqdefault")]
+    for url in urls:
+        for attempt in range(4):
+            r = requests.get(url, headers=H, timeout=30)
+            if r.status_code != 429:
+                break
+            time.sleep(5 + attempt * 10)
+        if r.status_code != 200:
+            continue
+        im = Image.open(io.BytesIO(r.content)).convert("RGB")
+        if "ytimg" in url:  # square crop removes the bars on video thumbnails
+            side = round(min(im.size) * (0.74 if "hqdefault" in url else 1))
+            im = im.crop(((im.width - side) // 2, (im.height - side) // 2, (im.width + side) // 2, (im.height + side) // 2))
+        im.thumbnail((480, 480))
+        path.parent.mkdir(parents=True, exist_ok=True)
+        im.save(path, quality=86)
+        bins = {}
+        for r_, g, b in im.resize((48, 48)).getdata():
+            h, s, v = colorsys.rgb_to_hsv(r_ / 255, g / 255, b / 255)
+            bins[int(h * 24)] = bins.get(int(h * 24), 0) + s * s * v
+        return f"data/art/{vid}.jpg", max(bins, key=bins.get) * 15 + 7
+    raise Busy("no cover art could be fetched")
 
-def meta(yt, vid, title, artist, dur, art, src, anime=""):
+def store(yt, vid, title, artist, dur, hit, lines, src, **extra):
     try:
         views = int(yt.get_song(vid)["videoDetails"]["viewCount"])
     except Exception:
         views = 0
-    try:
-        hue = accent(art)
-    except Exception:
-        hue = 260
-    return {"title": title, "artist": artist, "anime": anime, "dur": round(dur), "art": art, "hue": hue, "timing": src, "views": views}
+    art, hue = cover(vid, hit)
+    with SAVE:
+        cat = load_catalog()
+        old = cat["songs"].get(vid, {})
+        write(DATA / "lyrics" / f"{vid}.json", lines)
+        cat["songs"][vid] = {**old, "title": title, "artist": artist, "dur": round(dur), "art": art, "hue": hue,
+                             "timing": src, "views": views, "rev": int(time.time()), **extra}
+        cat["songs"][vid].setdefault("anime", "")
+        write(CATALOG, cat)
 
 def official(results, dur=None):
     return next((x for x in results if x.get("videoId") and (dur is None or abs((x.get("duration_seconds") or 0) - dur) <= 3)), None)
@@ -267,113 +350,201 @@ def add(yt, link, label="", anime=""):
     artist, title = (label.split(" - ", 1) if " - " in label else (d["author"].replace(" - Topic", ""), d["title"]))
     lines, src = lyrics(artist, title, dur, titles=[title], artists=[artist])
     hit = official(yt.search(f"{artist} {title}", filter="songs", limit=5))
-    cat = load_catalog()
-    cat["songs"][vid] = meta(yt, vid, title, artist, dur, art_of(hit, vid), src, anime)
-    save(cat, vid, lines)
-    return vid, cat
+    store(yt, vid, title, artist, dur, hit, lines, src, **({"anime": anime} if anime else {}))
+    return vid
 
 def from_playlist(yt):
-    cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
+    cfg = read(ROOT / "config.json", None)
     ids = []
     for t in playlist(cfg["playlist"]):
         title, artist, dur = t["title"], t["subtitle"].replace("\xa0", " "), t["duration"] / 1000
         try:
             swap = cfg.get("replace", {}).get(title)
             if swap:  # a video picked by hand beats the automatic match
-                vid, _ = add(yt, swap["yt"], f'{swap["artist"]} - {title}', swap.get("anime", ""))
+                vid = add(yt, swap["yt"], f'{swap["artist"]} - {title}', swap.get("anime", ""))
             else:
                 lines, src = lyrics(artist, title.split(" - ")[0], dur)
                 hit = official(yt.search(f"{artist} {title}", filter="songs", limit=8), dur)
                 if not hit:
                     raise LookupError("no official YouTube Music upload")
                 vid = hit["videoId"]
-                cat = load_catalog()
-                anime = cat["songs"].get(vid, {}).get("anime", "")
-                cat["songs"][vid] = meta(yt, vid, title, artist, dur, art_of(hit, vid), src, anime)
-                save(cat, vid, lines)
+                store(yt, vid, title, artist, dur, hit, lines, src)
             ids.append(vid)
             print(f"OK   {title}", flush=True)
         except Exception as e:
             print(f"FAIL {title}: {e!r}", flush=True)
     cat = load_catalog()
     cat["playlist"] = ids
-    save(cat)
+    write(CATALOG, cat)
     print(f"playlist: {len(ids)} songs")
 
-BAD = re.compile(r"instrumental|karaoke|off vocal|remix|\blive\b|cover|tv.?size|english ver|piano|acoustic", re.I)
+# other recordings of a song: their timing would not match the lyrics
+BAD = re.compile(r"instrumental|karaoke|off.?vocal|remix|\blive\b|\bcover|tv.?(size|edit|ver)|anime.?ver|game.?size|short.?ver|"
+                 r"english|piano|acoustic|orchestra|first take|8.?bit|music box|sped.?up|nightcore", re.I)
 
-def sounds_like(ja, q, hit, title):
-    """Same artist is not enough: the Japanese title, read aloud, must match the song we asked for."""
-    j = next((x for x in ja.search(q, filter="songs", limit=10) if x.get("videoId") == hit["videoId"]), None)
+def sounds_like(ja_hits, vid, title, artist_names):
+    """For uploads listed in Japanese or under a translated title: read the Japanese aloud and compare."""
+    j = next((x for x in ja_hits if x.get("videoId") == vid), None)
     if not j:
-        return False
+        return False, False
     with LOCK:
-        said = letters(kk.romaji(j["title"]))
-    return difflib.SequenceMatcher(None, said, letters(title)).ratio() >= 0.6
+        t = spoken(kk.romaji(bare(j["title"])))
+        names = [spoken(kk.romaji(a["name"])) for a in j["artists"]]
+    title_ok = difflib.SequenceMatcher(None, t, spoken(bare(title))).ratio() >= 0.75
+    artist_ok = any(difflib.SequenceMatcher(None, n, spoken(a)).ratio() >= 0.75 for n in names for a in artist_names)
+    return title_ok, artist_ok
 
-def from_library():
-    en, ja = YTMusic(), YTMusic(language="ja")
-    seeds = [[p.strip() for p in l.split("|")] for l in (ROOT / "seed.txt").read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")]
-    cat = load_catalog()
-    done = {s.get("seed") for s in cat["songs"].values()}
+def match(en, ja, title, artist):
+    """The official upload of exactly this song by exactly this artist, or LookupError."""
+    q, names = f"{artist} {title}", credits(artist)
+    hits = [x for x in en.search(q, filter="songs", limit=10) if x.get("videoId") and 100 <= (x.get("duration_seconds") or 0) <= 420
+            and (not BAD.search(x["title"]) or BAD.search(title))]
+    by_artist = {x["videoId"] for x in hits if any(same_artist(a["name"], names) for a in x["artists"])}
+    for x in hits:
+        if x["videoId"] in by_artist and same_title(x["title"], title):
+            return x, None
+    if not hits:
+        raise LookupError("not on YouTube Music")
+    jhits = ja.search(q, filter="songs", limit=10)
+    for x in hits[:5]:
+        title_ok, artist_ok = sounds_like(jhits, x["videoId"], title, names)
+        if (title_ok or same_title(x["title"], title)) and (artist_ok or x["videoId"] in by_artist):
+            return x, jhits
+    raise LookupError("no upload matching both title and artist")
 
-    def one(seed):
-        anime, title, artist = seed
-        key = f"{title}|{artist}"
-        if key in done:
-            return
-        try:
-            q = f"{artist} {title}"
-            names = [a for a in re.split(r"\s+(?:x|feat\.?)\s+", artist) if a]
-            hits = [x for x in en.search(q, filter="songs", limit=10) if x.get("videoId") and 80 <= (x.get("duration_seconds") or 0) <= 420
-                    and (not BAD.search(x["title"]) or BAD.search(title))]
-            mine = [x for x in hits if any(similar(a["name"], names) for a in x["artists"])]
-            hit = next((x for x in mine if similar(x["title"], [title])), None)
-            if not hit and mine and sounds_like(ja, q, mine[0], title):  # listed under a translated title
-                hit = mine[0]
-            hit = hit or next((x for x in hits if similar(x["title"], [title])), None)
-            if not hit:
-                raise LookupError("no official upload")
-            vid, dur = hit["videoId"], hit["duration_seconds"]
-            jhits = ja.search(q, filter="songs", limit=10)
-            j = next((x for x in jhits if x.get("videoId") == vid), None) or official(jhits, dur) or hit
-            jartist = j["artists"][0]["name"]
-            titles = [title, hit["title"], j["title"]]
-            artists = names + [a["name"] for a in hit["artists"] + j["artists"]]
+def seeds():
+    out, seen = [], set()
+    manual = [[0, a, a, "", t, ar] for a, t, ar in
+              ([p.strip() for p in l.split("|")] for l in (ROOT / "seed.txt").read_text(encoding="utf-8").splitlines()
+               if l.strip() and not l.startswith("#"))]
+    tsv = ROOT / "seeds.tsv"
+    auto = [l.split("\t") for l in tsv.read_text(encoding="utf-8").splitlines()] if tsv.exists() else []
+    for rank, anime, en, kind, title, artist in sorted(manual + auto, key=lambda r: int(r[0])):
+        k = (spoken(title) or norm(title), spoken(artist) or norm(artist))
+        if k not in seen:
+            seen.add(k)
+            out.append({"rank": int(rank), "anime": anime, "en": en, "title": title, "artist": artist})
+    return out
+
+def make_seeds(pages=24):
+    """Openings, endings and movie songs of the most popular anime (AniList popularity, AnisongDB credits)."""
+    anime = []
+    q = "query($p:Int){Page(page:$p,perPage:50){media(type:ANIME,sort:POPULARITY_DESC){idMal title{romaji english}}}}"
+    for page in range(1, pages + 1):
+        r = requests.post("https://graphql.anilist.co", json={"query": q, "variables": {"p": page}}, timeout=30)
+        if r.status_code == 429:
+            time.sleep(int(r.headers.get("Retry-After", 60)) + 1)
+            r = requests.post("https://graphql.anilist.co", json={"query": q, "variables": {"p": page}}, timeout=30)
+        anime += [m for m in r.json()["data"]["Page"]["media"] if m["idMal"]]
+        time.sleep(2.2)
+    rank = {m["idMal"]: i + 1 for i, m in enumerate(anime)}
+    rows = []
+    for i in range(0, len(anime), 40):
+        for attempt in range(8):  # this server drops connections now and then
             try:
-                lines, src = lyrics(jartist, j["title"], dur, titles, artists)
-            except LookupError:
-                lines, src = lyrics(artist, title, dur, titles, artists)
-            m = meta(en, vid, title, artist, dur, art_of(hit, vid), src, anime)
-            m["seed"] = key
+                r = requests.post("https://anisongdb.com/api/mal_ids_request", json={"mal_ids": [m["idMal"] for m in anime[i:i + 40]]}, headers=H, timeout=120)
+                r.raise_for_status()
+                break
+            except requests.RequestException:
+                if attempt == 7:
+                    raise
+                time.sleep(5 + attempt * 10)
+        for s in r.json():
+            mal = s["linked_ids"].get("myanimelist")
+            wanted = s["songType"].startswith(("Opening", "Ending")) or s.get("animeType") == "Movie"
+            if mal in rank and wanted and not s.get("isDub") and s.get("songCategory") != "Instrumental":
+                clean = lambda v: re.sub(r"\s+", " ", v or "").strip()
+                rows.append([str(rank[mal]), clean(s["animeJPName"]), clean(s["animeENName"]), s["songType"], clean(s["songName"]), clean(s["songArtist"])])
+        time.sleep(1)
+    rows.sort(key=lambda r: int(r[0]))
+    (ROOT / "seeds.tsv").write_text("".join("\t".join(r) + "\n" for r in rows), encoding="utf-8", newline="\n")
+    print(f"{len(rows)} theme songs from {len(anime)} anime -> seeds.tsv, {len(seeds())} unique with seed.txt")
+
+def from_library(limit=0):
+    local = threading.local()
+    todo, failed = seeds(), read(FAILED, {})
+    done = {s.get("seed") for s in load_catalog()["songs"].values()}
+    todo = [s for s in todo if f'{s["title"]}|{s["artist"]}' not in done | failed.keys()]
+    todo = todo[:limit] if limit else todo
+    print(f"{len(todo)} songs to try", flush=True)
+    count = [0]
+
+    def one(s):
+        key = f'{s["title"]}|{s["artist"]}'
+        if not hasattr(local, "en"):
+            local.en, local.ja = YTMusic(), YTMusic(language="ja")
+        en, ja = local.en, local.ja
+        try:
+            hit, jhits = match(en, ja, s["title"], s["artist"])
+            vid, dur = hit["videoId"], hit["duration_seconds"]
             with SAVE:
-                c = load_catalog()
-                if vid in c["songs"]:  # already there from the playlist
-                    c["songs"][vid].update(anime=anime, seed=key)
-                    save(c)
-                else:
-                    c["songs"][vid] = m
-                    save(c, vid, lines)
-            print(f"OK   {anime}: {title} ({src})", flush=True)
-        except Exception as e:
-            print(f"SKIP {anime}: {title}: {e}", flush=True)
+                cat = load_catalog()
+                if vid in cat["songs"]:  # already there from the playlist or another anime
+                    song = cat["songs"][vid]
+                    song.update(anime=song.get("anime") or s["anime"], en=song.get("en") or s["en"], seed=song.get("seed") or key)
+                    write(CATALOG, cat)
+                    if song["seed"] != key:
+                        failed[key] = "same recording as another entry"
+                        write(FAILED, failed)
+                    return
+            jhits = jhits or ja.search(f'{s["artist"]} {s["title"]}', filter="songs", limit=10)
+            j = next((x for x in jhits if x.get("videoId") == vid), None) or official(jhits, dur) or hit
+            names = credits(s["artist"]) + [a["name"] for a in hit["artists"] + j["artists"]]
+            titles = [s["title"], bare(hit["title"]), bare(j["title"])]
+            try:
+                lines, src = lyrics(j["artists"][0]["name"], j["title"], dur, titles, names)
+            except LookupError:
+                lines, src = lyrics(s["artist"], s["title"], dur, titles, names)
+            store(en, vid, s["title"], s["artist"], dur, hit, lines, src, anime=s["anime"], en=s["en"], seed=key, rank=s["rank"])
+            print(f'OK   {s["anime"]}: {s["title"]} ({src})', flush=True)
+        except LookupError as e:
+            with SAVE:
+                failed[key] = str(e)
+                write(FAILED, failed)
+            print(f'SKIP {s["anime"]}: {s["title"]}: {e}', flush=True)
+        except Exception as e:  # network trouble: left for the next run
+            print(f'RETRY {s["anime"]}: {s["title"]}: {e!r}'[:200], flush=True)
+        finally:
+            count[0] += 1
+            if count[0] % 100 == 0:
+                print(f"--- {count[0]}/{len(todo)}", flush=True)
 
     with ThreadPoolExecutor(5) as pool:
-        list(pool.map(one, seeds))
-    songs = load_catalog()["songs"].values()
-    print(f"library: {len(songs)} songs, {sum(s['timing'] == 'word' for s in songs)} with word timing, from {len(seeds)} seeds")
+        list(pool.map(one, todo))
+    print(f"library: {len(load_catalog()['songs'])} songs")
+
+def readme():
+    """Song list in README.md: every song the player shows, A to Z, with its YouTube link."""
+    cat, checks = load_catalog(), read(DATA / "checks.json", {})
+    shown = {v: s for v, s in cat["songs"].items() if v in cat["playlist"] or checks.get(v, {}).get("ok")}
+    esc = lambda t: t.replace("|", "\\|").replace("[", "\\[").replace("]", "\\]")
+    rows = sorted(shown.items(), key=lambda kv: (norm(kv[1]["title"]), norm(kv[1]["artist"])))
+    table = [f"## Songs ({len(rows)})", "", "| Song | Artist | Anime |", "|---|---|---|"]
+    table += [f"| [{esc(s['title'])}](https://www.youtube.com/watch?v={v}) | {esc(s['artist'])} | {esc(s.get('anime', ''))} |" for v, s in rows]
+    path = ROOT / "README.md"
+    head = path.read_text(encoding="utf-8").split("<!-- songs -->")[0].rstrip()
+    path.write_text(head + "\n\n<!-- songs -->\n" + "\n".join(table) + "\n", encoding="utf-8", newline="\n")
+    print(f"README.md lists {len(rows)} songs")
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
+    assert same_title("Shoujo S (TV ver.)", "Shojo S") and not same_title("Orange", "Orange Days")
+    assert same_title("紅蓮華 - Gurenge", "Gurenge") and not same_title("Alka Tale", "Redo")
+    assert same_artist("Hiroyuki Sawano", ["Sawano Hiroyuki"]) and "Rie Kugimiya" in credits("Taiga (CV: Rie Kugimiya)")
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
-    if cmd == "playlist":
+    if cmd == "seeds":
+        make_seeds()
+    elif cmd == "playlist":
         from_playlist(YTMusic())
     elif cmd == "library":
-        from_library()
+        from_library(int(sys.argv[2]) if len(sys.argv) > 2 else 0)
+    elif cmd == "readme":
+        readme()
     elif cmd == "add" and len(sys.argv) > 2:
-        vid, cat = add(YTMusic(), sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else "")
+        vid = add(YTMusic(), sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else "")
+        cat = load_catalog()
         cat["playlist"] += [vid] if vid not in cat["playlist"] else []
-        save(cat)
-        print(f'Added {cat["songs"][vid]["title"]}')
+        write(CATALOG, cat)
+        print(f'Added {cat["songs"][vid]["title"]}. Run verify.py to check its timing.')
     else:
-        print('python build.py playlist | library | add <youtube link> ["Artist - Title"]')
+        print(__doc__)
