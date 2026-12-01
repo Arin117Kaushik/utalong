@@ -1,0 +1,5 @@
+data/
+config.json
+songs.js
+library.log
+__pycache__/
