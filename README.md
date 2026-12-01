@@ -12,7 +12,7 @@ The lyrics are written in English letters (romaji) and light up word by word whi
 2. On this page, click the green **Code** button, then **Download ZIP**. Unzip it somewhere you will keep it.
 3. Double-click **`setup.cmd`** inside the folder. If Windows warns you, click **More info**, then **Run anyway**.
 
-Your browser opens after a minute or two and you can start singing. The rest of the songs keep arriving until the black window says **Done**. The full list can take an hour, so leave the window open.
+Your browser opens after a minute or two and you can start singing. The rest of the songs keep arriving until the black window says **Done**. The full list can take an hour or two, so leave the window open.
 
 ## Every day after that
 
@@ -87,7 +87,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 <a name="songs"></a>
 
 <!-- songs -->
-## All 103 songs, A to Z
+## All 126 songs, A to Z
 
 Click a letter to open it. Each song title links to YouTube.
 
@@ -100,7 +100,7 @@ Click a letter to open it. Each song title links to YouTube.
 
 </details>
 
-<details><summary><b>A</b> (9)</summary>
+<details><summary><b>A</b> (10)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
@@ -112,6 +112,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Akuma no Ko](https://youtu.be/tdzsOODJiX8) | Ai Higuchi | Attack on Titan |
 | [Anytime Anywhere](https://youtu.be/OqQAFmkrzew) | milet | Frieren |
 | [青のすみか](https://youtu.be/65xX7zyr-fA) | Tatsuya Kitani | Jujutsu Kaisen |
+| [asphyxia](https://youtu.be/Y4vZUSkshCg) | Cö shu Nie | Tokyo Ghoul |
 | [Avid](https://youtu.be/0s93gfmrD9I) | SawanoHiroyuki\[nZk\] mizuki | 86 Eighty-Six |
 
 </details>
@@ -128,25 +129,40 @@ Click a letter to open it. Each song title links to YouTube.
 
 </details>
 
-<details><summary><b>C</b> (4)</summary>
+<details><summary><b>C</b> (7)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
+| [Catch the Moment](https://youtu.be/GWysc_zFTIA) | LiSA | Sword Art Online |
 | [CHA-LA HEAD-CHA-LA](https://youtu.be/pYnLO7MVKno) | Hironobu Kageyama | Dragon Ball Z |
 | [CHAINSAW BLOOD](https://youtu.be/wiJO_OgsyPE) | Vaundy | Chainsaw Man |
+| [Chaos ga Kiwamaru](https://youtu.be/ajyrFcteWMY) | UNISON SQUARE GARDEN | Blue Lock |
 | [Cinderella](https://youtu.be/zFc3ClyNFhQ) | Cidergirl | Komi Can't Communicate |
+| [Clattanoia](https://youtu.be/opRwcvqXc7Y) | OxT | Overlord |
 | [COLORs](https://youtu.be/O4DaFgWgyw8) | SawanoHiroyuki\[nZk\], Motohiro Hata |  |
 
 </details>
 
-<details><summary><b>D</b> (4)</summary>
+<details><summary><b>D</b> (7)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
+| [D-tecnoLife](https://youtu.be/0Ob_NVJ09Mw) | UVERworld | Bleach |
 | [DADDY! DADDY! DO!](https://youtu.be/1zwaZkOXXqw) | Masayuki Suzuki | Love is War |
 | [Dai Zero Kan](https://youtu.be/-eUYBNIntTI) | 10-FEET | Slam Dunk |
 | [Daten](https://youtu.be/SpgK_2j-h0I) | Creepy Nuts | Call of the Night |
+| [departure!](https://youtu.be/3SqhXiimlrg) | Masatoshi Ono | Hunter x Hunter |
 | [Diver](https://youtu.be/nuxZTnJE_OE) | NICO Touches the Walls | Naruto Shippuden |
+| [Driver's High](https://youtu.be/sTi-9tFG-6g) | L'Arc-en-Ciel | Great Teacher Onizuka |
+
+</details>
+
+<details><summary><b>F</b> (2)</summary>
+
+| Song | Artist | Anime |
+|---|---|---|
+| [Fly High!!](https://youtu.be/weGtT2hxFvg) | BURNOUT SYNDROMES | Haikyu |
+| [Fukai Mori](https://youtu.be/7seg5bDSG9M) | Do As Infinity | Inuyasha |
 
 </details>
 
@@ -161,7 +177,7 @@ Click a letter to open it. Each song title links to YouTube.
 
 </details>
 
-<details><summary><b>H</b> (8)</summary>
+<details><summary><b>H</b> (9)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
@@ -173,27 +189,32 @@ Click a letter to open it. Each song title links to YouTube.
 | [Hey Kids!!](https://youtu.be/IHaUGQVrBa8) | THE ORAL CIGARETTES | Noragami |
 | [Hologram](https://youtu.be/o71vyLnNtBo) | NICO Touches the Walls | Fullmetal Alchemist Brotherhood |
 | [Homura](https://youtu.be/NinLIDs9qmU) | LiSA | Demon Slayer |
+| [Hotaru no Hikari](https://youtu.be/7GMPeHFy2Dk) | Ikimonogakari | Naruto Shippuden |
 
 </details>
 
-<details><summary><b>I</b> (6)</summary>
+<details><summary><b>I</b> (9)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
 | [I Really Want to Stay at Your House](https://youtu.be/Rbgw_rduQpM) | Rosa Walton | Cyberpunk Edgerunners |
 | [I'm invincible](https://youtu.be/XTDjp4YdS1o) | Ado | One Piece |
 | [Ichizu](https://youtu.be/iwiP3P0Upnk) | King Gnu | Jujutsu Kaisen |
+| [IGNITE](https://youtu.be/XXV6oIory8s) | Eir Aoi | Sword Art Online |
+| [Imagination](https://youtu.be/fg8xDzOWllQ) | SPYAIR | Haikyu |
+| [In My World](https://youtu.be/j-5F1QjPAkI) | ROOKiEZ is PUNK'D | Blue Exorcist |
 | [インフェルノ](https://youtu.be/wNjvuRZtQeI) | Mrs. GREEN APPLE | Fire Force |
 | [IRIS OUT](https://youtu.be/Cb0JZhdmjtg) | Kenshi Yonezu | Chainsaw Man |
 | [Is There Still Anything That Love Can Do](https://youtu.be/4YBNqNPjVM0) | RADWIMPS | Weathering With You |
 
 </details>
 
-<details><summary><b>J</b> (2)</summary>
+<details><summary><b>J</b> (3)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
 | [JANE DOE](https://youtu.be/zuO2fClon98) | Kenshi Yonezu | Chainsaw Man |
+| [Jiyuu no Tsubasa](https://youtu.be/W8UNLOOogU4) | Linked Horizon | Attack on Titan |
 | [Just Awake](https://youtu.be/5nv9mWy0prg) | Fear, and Loathing in Las Vegas | Hunter x Hunter |
 
 </details>
@@ -218,22 +239,25 @@ Click a letter to open it. Each song title links to YouTube.
 
 </details>
 
-<details><summary><b>M</b> (5)</summary>
+<details><summary><b>M</b> (7)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
+| [Melissa](https://youtu.be/aPWqr60gycI) | Porno Graffitti | Fullmetal Alchemist |
 | [Mephisto](https://youtu.be/dLlD-dZNACM) | Queen Bee | Oshi no Ko |
 | [Mixed Nuts](https://youtu.be/EZy_vHyFedw) | Official HIGE DANdism | Spy x Family |
 | [more than words](https://youtu.be/-sZ3vZ0RiMk) | Hitsujibungaku | Jujutsu Kaisen |
 | [Mugen](https://youtu.be/U4pM3yB9KtU) | MY FIRST STORY x HYDE | Demon Slayer |
+| [MUKANJYO](https://youtu.be/jdb8fzY-oVA) | Survive Said The Prophet | Vinland Saga |
 | [My Dearest](https://youtu.be/WmZQFfypvhg) | supercell | Guilty Crown |
 
 </details>
 
-<details><summary><b>N</b> (4)</summary>
+<details><summary><b>N</b> (5)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
+| [Namae no Nai Kaibutsu](https://youtu.be/oH25LwzUYTU) | EGOIST | Psycho-Pass |
 | [Nandemonaiya](https://youtu.be/n89SKAymNfA) | RADWIMPS | Your Name |
 | [Netsujou no Spectrum](https://youtu.be/cU22947XIYo) | Ikimonogakari | The Seven Deadly Sins |
 | [New Genesis](https://youtu.be/ViOzYSYWCMM) | Ado | One Piece |
@@ -241,33 +265,37 @@ Click a letter to open it. Each song title links to YouTube.
 
 </details>
 
-<details><summary><b>O</b> (4)</summary>
+<details><summary><b>O</b> (6)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
+| [Odd Future](https://youtu.be/dOVWGxU5YsU) | UVERworld | My Hero Academia |
 | [One Last Kiss](https://youtu.be/GYeOVn0PhSk) | Hikaru Utada | Evangelion |
 | [Orange](https://youtu.be/O48gok_FLCg) | 7!! | Your Lie in April |
+| [Orange](https://youtu.be/s2bECQLBPdg) | Rie Kugimiya | Toradora |
 | [Orange](https://youtu.be/fXTrlx2oByk) | SPYAIR | Haikyu |
 | [オトノケ - Otonoke](https://youtu.be/W0dsUNS4RT8) | Creepy Nuts | Dandadan |
 
 </details>
 
-<details><summary><b>P</b> (4)</summary>
+<details><summary><b>P</b> (5)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
 | [PAINT](https://youtu.be/mkVyQpmDYG8) | I Don't Like Mondays. | One Piece |
+| [Paradisus-Paradoxum](https://youtu.be/9amPGYrVxFA) | MYTH & ROID | Re Zero |
 | [Peace Sign](https://youtu.be/EJAEzPwcQPs) | Kenshi Yonezu | My Hero Academia |
 | [PEACEKEEPER](https://youtu.be/X7M8WjlKBkE) | STEREO DIVE FOUNDATION |  |
 | [Polaris](https://youtu.be/fMU6nclDzNs) | BLUE ENCOUNT | My Hero Academia |
 
 </details>
 
-<details><summary><b>R</b> (7)</summary>
+<details><summary><b>R</b> (8)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
 | [Rain](https://youtu.be/ODk1GyYsDv4) | SID | Fullmetal Alchemist Brotherhood |
+| [Ranbu no Melody](https://youtu.be/MSG4p7rMyn4) | SID | Bleach |
 | [Re Re](https://youtu.be/_v_Voe5KD1M) | ASIAN KUNG-FU GENERATION | Erased |
 | [ReawakeR](https://youtu.be/o4rpy5gaUJw) | LiSA feat. Felix | Solo Leveling |
 | [Red Swan](https://youtu.be/oYQmw6axrdQ) | YOSHIKI feat. HYDE | Attack on Titan |
@@ -277,17 +305,19 @@ Click a letter to open it. Each song title links to YouTube.
 
 </details>
 
-<details><summary><b>S</b> (13)</summary>
+<details><summary><b>S</b> (15)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
 | [Sakayume](https://youtu.be/2ywwkGZnqoY) | King Gnu | Jujutsu Kaisen |
 | [Sakura Mitsutsuki](https://youtu.be/ozPtL1R6mZ8) | SPYAIR | Gintama |
+| [secret base](https://youtu.be/B0GpxW8K0vY) | Ai Kayano | Anohana |
 | [Seishun Complex](https://youtu.be/7FDRQifEMUQ) | kessoku band | Bocchi the Rock |
 | [Shayou](https://youtu.be/hcb_QNndmsc) | Yorushika | The Dangers in My Heart |
 | [Shinzou wo Sasageyo](https://youtu.be/8QPyFlJNmus) | Linked Horizon | Attack on Titan |
 | [Sign](https://youtu.be/csVeFCLhmAM) | FLOW | Naruto Shippuden |
 | [Silhouette](https://youtu.be/zqKrpw36xnU) | KANA-BOON | Naruto Shippuden |
+| [Song of the Dead](https://youtu.be/yrx5dtJ-oa4) | KANA-BOON | Zom 100 |
 | [SOUVENIR](https://youtu.be/4DBnfKPbixs) | BUMP OF CHICKEN | Spy x Family |
 | [SPARK-AGAIN](https://youtu.be/lTQDa_t6x4s) | Aimer | Fire Force |
 | [SPECIALZ](https://youtu.be/5RaU8K8sLTM) | King Gnu | Jujutsu Kaisen |
