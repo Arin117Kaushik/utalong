@@ -212,7 +212,7 @@ async function loadData(){
  const get=async f=>{const r=await fetch('data/'+f,{cache:'no-store'});if(!r.ok)throw 0;return r.json()};
  cat=await get('catalog.json');try{checks=await get('checks.json')}catch{}
 }
-const norm=s=>s.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,'');
+const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,'');
 // one franchise goes by several names ("Frieren", "Sousou no Frieren"): match the name or a longer form of it
 const words=s=>(s||'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const related=(a,b)=>!!a&&!!b&&(a===b||(Math.min(a.length,b.length)>3&&(a.startsWith(b+' ')||b.startsWith(a+' '))));

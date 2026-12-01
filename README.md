@@ -100,11 +100,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 <a name="songs"></a>
 
 <!-- songs -->
-## All 2716 songs, A to Z
+## All 2770 songs, A to Z
 
 Click a letter to open it. Each song title links to YouTube.
 
-<details><summary><b>0-9</b> (21)</summary>
+<details><summary><b>0-9</b> (24)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
@@ -113,6 +113,9 @@ Click a letter to open it. Each song title links to YouTube.
 | [1](https://youtu.be/PB4VaN_qV3Q) | MOB CHOIR | Mob Psycho 100 |
 | [1 Milli Symphony](https://youtu.be/98MMkUTOPk0) | Machico | Kono Subarashii Sekai ni Shukufuku o!: Kurenai Densetsu |
 | [1/2](https://youtu.be/IDPIe-b7NFM) | Makoto Kawamoto | Rurouni Kenshin: Meiji Kenkaku Romantan |
+| [1・2・3](https://youtu.be/L9sOpUAJvgI) | After the Rain | Pokemon |
+| [1・2・3 (Karaage Shimai)](https://youtu.be/0VZP4QOJ4Mw) | Karaage Shimai | Pokemon |
+| [1・2・3 (Nishikawa-kun to Kirisho)](https://youtu.be/XdjygZKYcPI) | Nishikawa-kun to Kirisho | Pokemon |
 | [1/3 no Junjou na Kanjou](https://youtu.be/tDs0W-wo8dI) | SIAM SHADE | Rurouni Kenshin: Meiji Kenkaku Romantan |
 | [10% roll, 10% romance](https://youtu.be/1xOCDG3Xou4) | UNISON SQUARE GARDEN | Ballroom e Youkoso |
 | [1000-nen Ai](https://youtu.be/2LCnCW4Br2Y) | Chiai Fujikawa | Seiken Gakuin no Maken Tsukai |
@@ -132,7 +135,7 @@ Click a letter to open it. Each song title links to YouTube.
 
 </details>
 
-<details><summary><b>A</b> (175)</summary>
+<details><summary><b>A</b> (177)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
@@ -150,6 +153,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Abracada-Boo](https://youtu.be/r_iK0Fw66kw) | Kaori Ishihara | Kinsou no Vermeil: Gakeppuchi Majutsushi wa Saikyou no Yakusai to Mahou Sekai o Tsukisusumu |
 | [Absolute Soul](https://youtu.be/Mdl-iQA0fLc) | Konomi Suzuki | Absolute Duo |
 | [Abyss](https://youtu.be/Ge4YBT2H8Vk) | YUNGBLUD | Kaiju No. 8 |
+| [Acacia (GOTCHA!)](https://youtu.be/4dnT-kKIO6Y) | BUMP OF CHICKEN | Pokemon |
 | [Acchi de Kocchi de](https://youtu.be/ZAHeU_cZ0zE) | Acchi⇔Kocchi | Acchi Kocchi |
 | [Acchi Muite](https://youtu.be/NjdfjjvY_yM) | Swimy | Gintama° |
 | [Ace](https://youtu.be/-BGP4PG_aV8) | CHiCO | Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su |
@@ -206,6 +210,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [ALIVE](https://youtu.be/8OOEDENv3Ms) | RAICO | Naruto |
 | [All Alone With You](https://youtu.be/E2M_I9BxgcU) | EGOIST | Psycho-Pass |
 | [all the way](https://youtu.be/ZjvQ6Vj_wuw) | Mikuni Shimokawa | Kino no Tabi: The Beautiful World |
+| [Alola!!](https://youtu.be/oBrgQkanQ5k) | Rica Matsumoto | Pokemon |
 | [ALONES](https://youtu.be/LCF4xwg4Yoo) | Aqua Timez | Bleach |
 | [ALPHA](https://youtu.be/_15JlY6iOhc) | STEREO DIVE FOUNDATION | Yuukoku no Moriarty |
 | [Alright!!!](https://youtu.be/234SJr_w76Y) | FLOW | Katainaka no Ossan, Kensei ni Naru |
@@ -314,7 +319,7 @@ Click a letter to open it. Each song title links to YouTube.
 
 </details>
 
-<details><summary><b>B</b> (142)</summary>
+<details><summary><b>B</b> (145)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
@@ -336,6 +341,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Ban](https://youtu.be/hqSsFYO4WGA) | karanoah | Gachiakuta |
 | [Baton](https://youtu.be/dB-cLiYsRwY) | Manatsu Murakami | Akebi-chan no Sailor Fuku |
 | [Baton Road](https://youtu.be/YXvwh0kHjLA) | KANA-BOON | Boruto |
+| [Batsugun Type](https://youtu.be/QDB9jZzLGUA) | Pokemon Ongaku Club | Pokemon |
 | [Battlecry](https://youtu.be/pTrNdtFQbek) | Nujabes feat. Shing02 | Samurai Champloo |
 | [Be a flower](https://youtu.be/voAu0YRWUNE) | Ryokuoushoku Shakai | Apothecary Diaries |
 | [Be ambitious!!!](https://youtu.be/JDqAzC2RvQI) | Maybe ME | Isekai Shoukan wa Nidome desu |
@@ -368,6 +374,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Best friends](https://youtu.be/qQDKgDJuNis) | Maon Kurosaki | Gakuen Mokushiroku: Highschool of the Dead - Drifters of the Dead |
 | [Bibouroku](https://youtu.be/JYQO9PP-zOI) | Lenny code fiction | Boruto: Naruto Next Generations |
 | [Bird](https://youtu.be/r-VTaD1SvtA) | Yuya Matsushita | Kuroshitsuji II |
+| [Biri-Biri](https://youtu.be/G7E-puFvS90) | YOASOBI | Pokemon |
 | [Bite](https://youtu.be/kE9a0GWCcv0) | LEO Imai | Megalobox |
 | [Bitter end](https://youtu.be/V8Lb8Fpomvk) | Who-ya Extended | Witch Watch |
 | [black bullet](https://youtu.be/5q8PJ-ldGoo) | fripSide | Black Bullet |
@@ -399,7 +406,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Blue Motion](https://youtu.be/kJ5p2LTw3Cc) | Meiyo Densetsu | Mizu Zokusei no Mahoutsukai |
 | [BLUE ROSE knows](https://youtu.be/Oog5FXXjHvc) | MindaRyn | Kami-tachi ni Hirowareta Otoko |
 | [Blue Velvet](https://youtu.be/_J--9X34IxA) | Shizuka Kudo | Dragon Ball GT |
-| [Boku no Best Friend e](https://youtu.be/Q9y6C30DSsw) | Hiromi Iwasaki | Pocket Monsters |
+| [Boku no Best Friend e](https://youtu.be/Q9y6C30DSsw) | Hiromi Iwasaki | Pokemon |
 | [Boku no Kotoba de wa Nai Kore wa Boku-tachi no Kotoba](https://youtu.be/cv0PUmi36DE) | UVERworld | Arslan Senki |
 | [Boku no Sensou](https://youtu.be/7ASDxYz3KyE) | Shinsei Kamattechan | Attack on Titan |
 | [#Boku no Yubisaki](https://youtu.be/Mv4WEKEA8Jw) | Megumi Hayashibara | Shaman King |
@@ -442,6 +449,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Break through](https://youtu.be/417W6s7Hl3M) | GOING UNDER GROUND | Fairy Tail |
 | [Break Together](https://youtu.be/ZYFQH4kmb8U) | Kankaku Piero | Eiga Black Clover: Mahou Tei no Ken |
 | [BREAKING DAWN (Japanese Ver.) Produced by HYDE](https://youtu.be/UhEt6fw7cRU) | J-JUN | Noblesse |
+| [Breath](https://youtu.be/0hw8OcRA7xQ) | Porno Graffitti | Pokemon |
 | [Brightdown](https://youtu.be/avf3O7pywNA) | Nami Tamaki | D.Gray-man |
 | [Bring Back](https://youtu.be/WPChKkUUlTk) | MADKID | Tate no Yuusha no Nariagari Season 2 |
 | [BROKEN GAMES](https://youtu.be/k6FdQMCiPME) | FZMZ | Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su |
@@ -463,7 +471,7 @@ Click a letter to open it. Each song title links to YouTube.
 
 </details>
 
-<details><summary><b>C</b> (112)</summary>
+<details><summary><b>C</b> (114)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
@@ -510,6 +518,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Checkmate!?](https://youtu.be/o0iHkFlSWvM) | MICHI | Dagashi Kashi |
 | [CheerS](https://youtu.be/rsC4optmKAo) | ClariS | Hataraku Saibou |
 | [Chi](https://youtu.be/28Db6BM9mF0) | Iori Nomizu | Masou Gakuen H×H |
+| [Chiisaki Mono](https://youtu.be/I2lwBfsfV5k) | Asuca Hayashi | Pokemon |
 | [Chiisana Boukensha](https://youtu.be/jGZHSvhKuvo) | Sora Amamiya, Rie Takahashi, Ai Kayano | Kono Subarashii Sekai ni Shukufuku o! |
 | [Chiisana Hibi](https://youtu.be/1DFjsOryJFw) | flumpool | Kakushigoto |
 | [Chiisana Hitotsubu](https://youtu.be/TH50vFg00kM) | Kiyono Yasuno | Isekai Shokudou |
@@ -541,6 +550,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [closing '13](https://youtu.be/aZTC9-Qfjv0) | Rena Uehara | White Album 2 |
 | [CLOUD NINE](https://youtu.be/1NOxz99IQqM) | Seidou Koukou Yakyuu-bu | Diamond no Ace |
 | [Cobalt](https://youtu.be/NWwDm5AUFFw) | MOB CHOIR | Mob Psycho 100 III |
+| [Coco](https://youtu.be/Cpbxj3GLZgw) | Taiiku Okazaki, Beverly | Pokemon |
 | [cold bullet blues](https://youtu.be/-MuiHCuM2x8) | Maon Kurosaki | Gakuen Mokushiroku: Highschool of the Dead |
 | [Cold Illusions](https://youtu.be/7e9FolUAF8Y) | Ryan Greaves | Tate no Yuusha no Nariagari |
 | [color me dark](https://youtu.be/OCMlcuWk31Y) | Maon Kurosaki | Gakuen Mokushiroku: Highschool of the Dead |
@@ -582,7 +592,7 @@ Click a letter to open it. Each song title links to YouTube.
 
 </details>
 
-<details><summary><b>D</b> (130)</summary>
+<details><summary><b>D</b> (132)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
@@ -684,6 +694,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [divine intervention](https://youtu.be/KScsa0oZgNY) | fhána | Witch Craft Works |
 | [DOGLAND](https://youtu.be/IsjSfB3Wmwg) | PEOPLE 1 | Chainsaw Man |
 | [Dokidoki no Kaze](https://youtu.be/A134wt7SXm8) | Rie Murakawa | Watashi ga Motete Dousunda |
+| [Dokimeki Diary](https://youtu.be/XEn8c4G6JXk) | asmi | Pokemon |
 | [Don't let me down](https://youtu.be/ckquRX5AbYw) | Mariya Nishiuchi | Fairy Tail |
 | [Don't say "lazy"](https://youtu.be/5CSNv9MNEC4) | Sakurakou K-On-bu | K-On! |
 | [Don't think. Feel !!!](https://youtu.be/Jj40LOZyFRo) | Idoling!!! | Fairy Tail |
@@ -694,6 +705,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Donna Toki mo Zutto](https://youtu.be/rNA1tbBkqto) | μ's | Love Live! School Idol Project |
 | [Donten](https://youtu.be/_aSqhkzHtpE) | DOES | Gintama |
 | [Doraemon no Uta](https://youtu.be/yMdsvk5QURE) | Aya Hirano, Emiri Katou, Kaori Fukuhara, Aya Endo | Lucky☆Star |
+| [DoriDori](https://youtu.be/53IKYbbIgOs) | Shoko Nakagawa | Pokemon |
 | [Dororo](https://youtu.be/Rb5k1cptjoA) | ASIAN KUNG-FU GENERATION | Dororo |
 | [Double Shuffle](https://youtu.be/G_XGWGA8hEo) | Nana Mizuki | Tomodachi Game |
 | [Doukashiteru](https://youtu.be/tjDxFC3h7YM) | WurtS | Dandadan |
@@ -719,7 +731,7 @@ Click a letter to open it. Each song title links to YouTube.
 
 </details>
 
-<details><summary><b>E</b> (63)</summary>
+<details><summary><b>E</b> (64)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
@@ -734,6 +746,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Eden](https://youtu.be/-KXua6d6PFE) | MONKEY MAJIK | Fruits Basket 2nd Season |
 | [Eden through the rough](https://youtu.be/VgNxgchzV0A) | Takanori Nishikawa | Edens Zero |
 | [Eden's Song](https://youtu.be/uFPrDWexOT4) | Hana | Grisaia no Kajitsu |
+| [Egao](https://youtu.be/8eTdXQnITo8) | Ikimonogakari | Pokemon |
 | [Egao no Mahou](https://youtu.be/MAlYO3kydRQ) | MAGIC PARTY | Fairy Tail |
 | [Eien Labyrinth](https://youtu.be/xwBP6fRzcaA) | Aoi Yuki | Boku no Kanojo ga Majimesugiru Sho-bitch na Ken |
 | [Eien ni Hikare (Everlasting Shine)](https://youtu.be/EE63e2RJlpc) | TOMORROW X TOGETHER | Black Clover |
@@ -898,7 +911,7 @@ Click a letter to open it. Each song title links to YouTube.
 
 </details>
 
-<details><summary><b>G</b> (89)</summary>
+<details><summary><b>G</b> (92)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
@@ -908,6 +921,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Gallop](https://youtu.be/xmAiig7feZs) | pe'zmoku | Bleach |
 | [Gamushara](https://youtu.be/0WbMeslXYvY) | CHiCO with HoneyWorks | Boruto: Naruto Next Generations |
 | [Gamushara](https://youtu.be/WXOTbm3MtO0) | Miyuna | Black Clover |
+| [Gao Gao All Stars](https://youtu.be/pJilp0QZ7KI) | Little Glee Monster | Pokemon |
 | [GATE II~Sekai o Koete~](https://youtu.be/zvx76J2x3DM) | KISIDA KYODAN & THE AKEBOSI ROCKETS | Gate: Jieitai Kanochi nite, Kaku Tatakaeri |
 | [GATE OF STEINER](https://youtu.be/G9YX0pO9qfM) | Eri Sasaki | Steins;Gate 0 |
 | [GATE~Sore wa Akatsuki no You ni~](https://youtu.be/JX5vgvcQLQk) | KISIDA KYODAN & THE AKEBOSI ROCKETS | Gate: Jieitai Kanochi nite, Kaku Tatakaeri |
@@ -920,9 +934,11 @@ Click a letter to open it. Each song title links to YouTube.
 | [Genjou Destruction](https://youtu.be/I8mKdGUI_eo) | SPYAIR | Gintama |
 | [Genki no Shower](https://youtu.be/Qg8eaJUVD38) | Aki Maeda | Yu☆Gi☆Oh! Duel Monsters |
 | [GET BACK](https://youtu.be/sWU2TJ1IJ9A) | FLOW | Kikansha no Mahou wa Tokubetsu desu |
+| [GET BACK](https://youtu.be/S-i8NrZ-9J0) | Yuzu | Pokemon |
 | [Get No Satisfied !](https://youtu.be/kVkgXt4l9k4) | JAM Project feat.BABYMETAL | One Punch Man |
 | [Get up! Shout!](https://youtu.be/MEqgAMKBtZY) | Nana Mizuki | Shaman King |
 | [GET9](https://youtu.be/V4XN_C3bXd8) | jillmax | Koukaku Kidoutai: Stand Alone Complex |
+| [Getta Banban](https://youtu.be/W9SIGeMYLSA) | Tomohisa Sako | Pokemon |
 | [Gift](https://youtu.be/gdcP-s7zXio) | Masayoshi Oishi | Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken |
 | [Gimmme!](https://youtu.be/Yul78MVocq8) | ORESAMA | Maou-jou de Oyasumi |
 | [Gin no Kisei](https://youtu.be/EKiNTg-M9XE) | Soraru | Goblin Slayer |
@@ -994,7 +1010,7 @@ Click a letter to open it. Each song title links to YouTube.
 
 </details>
 
-<details><summary><b>H</b> (192)</summary>
+<details><summary><b>H</b> (194)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
@@ -1009,6 +1025,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Hajimari no Shirushi](https://youtu.be/oBFBKfbkYs4) | Chima | Zero kara Hajimeru Mahou no Sho |
 | [Hajimari no Sokudo](https://youtu.be/aylMQKwqZeo) | Sangatsu no Phantasia | Kiznaiver |
 | [Hajimari no Sora](https://youtu.be/nk_4c5SQ2KA) | +Plus | Fairy Tail |
+| [Hajimari no Uta](https://youtu.be/faE8KAVitlQ) | PUFFY | Pokemon |
 | [Hajimatteiku Takamatteiku](https://youtu.be/EMRq5fnP0mk) | Sambomaster | Boruto: Naruto Next Generations |
 | [Hajime no Uta](https://youtu.be/YyNzM7j2k8s) | DracoVirgo | Arifureta Shokugyou de Sekai Saikyou |
 | [Hajimete Kimi to Shabetta](https://youtu.be/KGiK_44feDk) | Gagaga SP | Naruto |
@@ -1017,6 +1034,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Hajimete no SEASON](https://youtu.be/8OjsytZRtRQ) | Junjou no Afilia | Hajimete no Gal |
 | [Ψ Hakkenden!](https://youtu.be/Dj7tbkVcahU) | Dempagumi.inc | Saiki Kusuo no Psi-nan |
 | [Hakushu Kassai Utaawase](https://youtu.be/JqU5b8u4ctg) | supercell | Katanagatari |
+| [Halo](https://youtu.be/ReDoSl4F9qA) | yama, BotchiBoromaru | Pokemon |
 | [Hamduche](https://youtu.be/W-RE5fHkNs0) | Seatbelts featuring Hassan Bohmide | Cowboy Bebop: Tengoku no Tobira |
 | [Hamidashimono](https://youtu.be/vmQIXFFPZhs) | Tomori Kusunoki | Maou Gakuin no Futekigousha |
 | [Hana](https://youtu.be/nZ1hmwEi8Gg) | ORANGE RANGE | ReLIFE |
@@ -1193,7 +1211,7 @@ Click a letter to open it. Each song title links to YouTube.
 
 </details>
 
-<details><summary><b>I</b> (91)</summary>
+<details><summary><b>I</b> (93)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
@@ -1221,6 +1239,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [I'mpossible?](https://youtu.be/rx9uKIALHEs) | Luce Twinkle Wink☆ | Tatoeba Last Dungeon Mae no Mura no Shounen ga Joban no Machi de Kurasu You na Monogatari |
 | [I, Ai, Ai](https://youtu.be/zKsiLU0JHxU) | ghostnote | Gintama |
 | [I-BULL](https://youtu.be/pvXTPiRjw5w) | jo0ji | Bleach: Sennen Kessen-hen |
+| [Ice Cream Syndrome](https://youtu.be/0EwwybXUl4U) | Sukima Switch | Pokemon |
 | [Ichiban no Takaramono](https://youtu.be/HUp7l2Xji0c) | karuta | Angel Beats! |
 | [Ichiban no Takaramono](https://youtu.be/XQWWS8f6X9I) | LiSA | Angel Beats! |
 | [Ichijiku Kemuri](https://youtu.be/lPHThxD3pP0) | Zutto Mayonaka de Ii no ni. | Super no Ura de Yani Suu Futari |
@@ -1264,6 +1283,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Intaglio](https://youtu.be/iALRv9llObs) | Kana Hanazawa | Dark Gathering |
 | [Into the Fire](https://youtu.be/24OtESIN76o) | CHANSUNG(2PM) & AK-69 feat.CHANGMIN(2AM) | Re:Monster |
 | [Invisible Sensation](https://youtu.be/7VLFarT7GQY) | UNISON SQUARE GARDEN | Ballroom e Youkoso |
+| [Iolite](https://youtu.be/l96CCKCktOU) | Eve | Pokemon |
 | [Iolite](https://youtu.be/MIjnwp82la4) | Inori Minase | Dead Mount Death Play |
 | [Ippun Ichibyou Kimi to Boku no](https://youtu.be/Acjr179P5U8) | HoneyWorks meets Sphere | Zutto Mae kara Suki Deshita. Kokuhaku Jikkou Iinkai |
 | [Iris](https://youtu.be/mmeDg1gtj1Y) | Eir Aoi | Sword Art Online: Alicization |
@@ -1291,12 +1311,13 @@ Click a letter to open it. Each song title links to YouTube.
 
 </details>
 
-<details><summary><b>J</b> (24)</summary>
+<details><summary><b>J</b> (25)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
 | [Jaa ne, Mata ne.](https://youtu.be/nemEFeoSnd8) | riria. | Bubble |
 | [JANE DOE](https://youtu.be/zuO2fClon98) | Kenshi Yonezu | Chainsaw Man |
+| [Jari Boy Jari Girl](https://youtu.be/WpSuuJn_LDY) | Taiiku Okazaki | Pokemon |
 | [Jekyll & Hyde](https://youtu.be/KaZkcxebysI) | EverdreaM | Boushoku no Berserk |
 | [JINGO JUNGLE](https://youtu.be/w4saikdG9pQ) | MYTH & ROID | Youjo Senki |
 | [Jinsei Easy?](https://youtu.be/0_ytFe0hVqI) | DIALOGUE+ | Jaku-Chara Tomozaki-kun |
@@ -1322,7 +1343,7 @@ Click a letter to open it. Each song title links to YouTube.
 
 </details>
 
-<details><summary><b>K</b> (237)</summary>
+<details><summary><b>K</b> (240)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
@@ -1395,6 +1416,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Kaze no Tsuyoi Hi wa Kirai ka? FranChouChou cover](https://youtu.be/7kKfhzL-HV4) | FranChouChou | Zombie Land Saga Revenge |
 | [Kaze no Uta](https://youtu.be/phjJEQp0678) | FLOW | Tales of Zestiria the X |
 | [Kaze no Yukue](https://youtu.be/3HuyRf6tV4E) | Ado | One Piece Film: Red |
+| [Kaze to Issho ni](https://youtu.be/SDUEluI-jP4) | Sachiko Kobayashi | Pokemon |
 | [Kaze Tsuyoku, Kimi Atsuku.](https://youtu.be/wWs-acF53vA) | Q-MHz feat. Mitsuhiro Hidaka a.k.a. SKY-HI | Kaze ga Tsuyoku Fuiteiru |
 | [Kaze wa Mirai ni Fuku](https://youtu.be/ESxGy5ErOZQ) | AKIMA & NEOS | Trigun |
 | [Kaze-tachi no Koe (Movie edit)](https://youtu.be/0HVbR8eP3k4) | RADWIMPS | Tenki no Ko |
@@ -1431,6 +1453,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Kimi Monogatari](https://youtu.be/n5EiVGT3oQM) | little by little | Naruto Shippuuden |
 | [Kimi ni Fureru dake de](https://youtu.be/61wLLiFVpCU) | CURIO | Rurouni Kenshin: Meiji Kenkaku Romantan |
 | [Kimi ni Todoke...](https://youtu.be/eHDs4OjZpyo) | MAY'S | Kimi ni Todoke 2nd Season |
+| [Kimi no Bouken](https://youtu.be/iHBT9615seg) | Taiiku Okazaki | Pokemon |
 | [Kimi no Gin no Niwa](https://youtu.be/1mix2ls0wE0) | Kalafina | Gekijouban Mahou Shoujo Madoka★Magica Shinpen: Hangyaku no Monogatari |
 | [Kimi no Ichiban ni...](https://youtu.be/bgHY0ia7ilU) | LINDBERG | Byousoku 5 Centimeter |
 | [Kimi no Mama de](https://youtu.be/VeV-9HaTlIA) | azusa | Amagami SS |
@@ -1492,6 +1515,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [know me...](https://youtu.be/hC_j_fejk1U) | Kairi Yagi | Undead Unluck |
 | [Kodou](https://youtu.be/QRjD85OqL9g) | Kagura Nana | Tantei wa Mou, Shindeiru. |
 | [KOE](https://youtu.be/qUD-gBP5RX8) | ASCA | Fate/Apocrypha |
+| [Koe](https://youtu.be/qd5KGyP5Xaw) | Every Little Thing | Pokemon |
 | [Koe?](https://youtu.be/BDS4T-iqQfs) | Hatena | Dr. Stone: Stone Wars |
 | [Kogarashi ni Dakarete](https://youtu.be/IHucXnIgPoY) | Aya Hirano | Lucky☆Star |
 | [Koi Kogare](https://youtu.be/QRVCYznn3J4) | milet x MAN WITH A MISSION | Demon Slayer |
@@ -1566,7 +1590,7 @@ Click a letter to open it. Each song title links to YouTube.
 
 </details>
 
-<details><summary><b>L</b> (93)</summary>
+<details><summary><b>L</b> (95)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
@@ -1598,6 +1622,8 @@ Click a letter to open it. Each song title links to YouTube.
 | [Leap of faith](https://youtu.be/I4R8jWToFKY) | fripSide | Shikkakumon no Saikyou Kenja |
 | [LEO](https://youtu.be/mJwsbGpYYcA) | tacica | Haikyuu!! |
 | [LET IT OUT](https://youtu.be/D1Cx8Zr3tfg) | Miho Fukuhara | Hagane no Renkinjutsushi: Brotherhood |
+| [Let me battle](https://youtu.be/zkT97TqVNXw) | 9Lana | Pokemon |
+| [Let me battle (feat. Tug, Wakabayashi, Myomyo)](https://youtu.be/zHrwEhD0IUI) | 9Lana | Pokemon |
 | [Let Me Be With You](https://youtu.be/dWmFeYA9Nj4) | ROUND TABLE featuring Nino | Chobits |
 | [Let Me Hear](https://youtu.be/4dOw3TpoHtk) | Fear, and Loathing in Las Vegas | Parasyte |
 | [LET YOU DOWN](https://youtu.be/yBuHEV44s3Y) | DAWID PODSIADŁO | Cyberpunk: Edgerunners |
@@ -1666,7 +1692,7 @@ Click a letter to open it. Each song title links to YouTube.
 
 </details>
 
-<details><summary><b>M</b> (143)</summary>
+<details><summary><b>M</b> (149)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
@@ -1691,10 +1717,12 @@ Click a letter to open it. Each song title links to YouTube.
 | [Makeinu-tachi no Requiem](https://youtu.be/VXRT9ZdBB9A) | Hakuryuu | Gyakkyou Burai Kaiji |
 | [Makoto Period](https://youtu.be/y_bD48Pcc-0) | Aika Kobayashi | Koroshi Ai |
 | [Mamoritai Mono](https://youtu.be/v7FApIxb4Y8) | Yuiko Ohara | Mushoku Tensei II: Isekai Ittara Honki Dasu |
+| [Mamorubeki Mono](https://youtu.be/aczr0bLdIJU) | Sowelu | Pokemon |
 | [Manten](https://youtu.be/VYNvIQrtSsU) | Kalafina | Fate/Zero |
 | [Many Stories-epilogue-](https://youtu.be/q3RqX-LIWgI) | Chica | Beastars |
 | [Maou](https://youtu.be/mfMc1nAIVfc) | BURNOUT SYNDROMES×Nao Toyama | Maou Gakuin no Futekigousha II |
 | [Marble](https://youtu.be/cZJPv6y4oUI) | YURiKA | Beastars |
+| [Marching March](https://youtu.be/Nd5eJlBIOjs) | HALCALI | Pokemon |
 | [Marutsuke](https://youtu.be/ZzOuunm6Vow) | Given | Given |
 | [MASAYUME CHASING](https://youtu.be/K2ucNVlMeUk) | BoA | Fairy Tail |
 | [Mashi Mashi](https://youtu.be/MxYdEpvMdmk) | NICO Touches the Walls | Haikyuu!!: Karasuno Koukou vs Shiratorizawa Gakuen Koukou |
@@ -1714,6 +1742,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Mayonaka no Orchestra](https://youtu.be/XH2izKVM0hY) | Aqua Timez | Naruto Shippuuden |
 | [Maze](https://youtu.be/v-pVf1EM8WQ) | savage genius feat. Tomoe Ohmi | Pandora Hearts |
 | [Mebuki no Uta](https://youtu.be/ARKWdKzLCvA) | Yuiko Ohara | Mushoku Tensei III: Isekai Ittara Honki Dasu |
+| [Mega V (Volt)](https://youtu.be/JnGM0wrB5ps) | Yusuke | Pokemon |
 | [Megane o Hazushite](https://youtu.be/EMVOdIYcbFU) | noa | Seihantai na Kimi to Boku |
 | [Megumi no Ame](https://youtu.be/kFEN7uCd5to) | yanaginagi | Yahari Ore no Seishun Love Come wa Machigatteiru. Kan |
 | [Meguru Mono](https://youtu.be/jYDLbuxWIu0) | Takuma Terashima | Tensei shitara Slime Datta Ken |
@@ -1733,6 +1762,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Method](https://youtu.be/UEJsQAEPsmc) | Kroi | Sakamoto Days |
 | [Mezame RETURNER (Electric Returner)](https://youtu.be/5juinZSj7Ys) | FranChouChou | Zombie Land Saga |
 | [Mezamero! Yasei](https://youtu.be/urRWj16KwWs) | MATCHY with QUESTION? | Naruto Shippuuden |
+| [Mezase Pokemon Master -with my friends-](https://youtu.be/7j9s5-JkRO8) | Rica Matsumoto | Pokemon |
 | [Michi](https://youtu.be/SJdr0kCWqdo) | Taichi Mukai | Kaze ga Tsuyoku Fuiteiru |
 | [Michi ~to you all](https://youtu.be/PPUdFkkyVlw) | aluto | Naruto Shippuuden |
 | [Michishirube](https://youtu.be/VnIWMxnr7WU) | Minori Chihara | Violet Evergarden |
@@ -1750,6 +1780,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Miracle soup](https://youtu.be/3DE_PN_pGZI) | MindaRyn | Tensei shitara Slime Datta Ken |
 | [Mirage](https://youtu.be/jH5bSmaXwzE) | Creepy Nuts | Yofukashi no Uta Season 2 |
 | [Mirai](https://youtu.be/CDltCz41WiA) | Kobukuro | Orange |
+| [Mirai Connection](https://youtu.be/HlG8PNu1ttI) | ReaL | Pokemon |
 | [Mirai no Hero-tachi e](https://youtu.be/HkWjFjaG1cY) | Syou Takeyaki | Kumichou Musume to Sewagakari |
 | [Mirai no Hito e](https://youtu.be/kCR4Pz1j8tk) | TRUE | Gekijouban Violet Evergarden |
 | [Mirai wa Bokura no Te no Naka](https://youtu.be/ru-r6ZZJzbg) | Kaiji with Red Bonchiris | Gyakkyou Burai Kaiji |
@@ -1765,6 +1796,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Modern Crusaders](https://youtu.be/F48mtaFOccg) | Enigma | JoJo no Kimyou na Bouken: Ougon no Kaze |
 | [Modokashii Sekai no Ue de](https://youtu.be/rXc6PrKNc9w) | Yui Makino | NHK ni Youkoso! |
 | [Moeagare](https://youtu.be/Wo5HQjRwVe0) | Kouhei Amasaki, Makoto Furukawa, Ai Kakuma, Takanori Ooyama, Ayaka Suwa | Kokoro ga Sakebitagatterun Da. |
+| [Moeyo Giza Mimi Pichu!](https://youtu.be/jX7i3RQfDEU) | Shoko Nakagawa | Pokemon |
 | [Momo-iro Typhoon](https://youtu.be/oNLpWzuFm10) | Luna Haruna | Yuragi-sou no Yuuna-san |
 | [MONOCHROME](https://youtu.be/Ueawj0ST2jw) | suisoh | Bleach: Sennen Kessen-hen |
 | [Mononoke in the Fiction](https://youtu.be/I3xLuSXNJT8) | Uso to Chameleon | Kyokou Suiri |
@@ -1816,7 +1848,7 @@ Click a letter to open it. Each song title links to YouTube.
 
 </details>
 
-<details><summary><b>N</b> (92)</summary>
+<details><summary><b>N</b> (94)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
@@ -1853,6 +1885,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Natsu no Hana](https://youtu.be/9tmcOccV4KI) | JUJU | Mononoke |
 | [Natsu Yuuzora](https://youtu.be/mjmxrKoUq_g) | Kousuke Atari | Natsume Yuujinchou |
 | [Natsumatsuri](https://youtu.be/K3cb3SLBdsM) | Whiteberry | ReLIFE |
+| [Natsumeku Sakamichi](https://youtu.be/9KPfMTJ1yuc) | Daisuke | Pokemon |
 | [Natsuyume Noisy](https://youtu.be/symoNlVe_no) | Asaka | Summertime Render |
 | [Naughty Love](https://youtu.be/ne56W3ql4b0) | Megami-ryousei | Megami-ryou no Ryoubo-kun |
 | [NAVIGATOR](https://youtu.be/-oIJTSh-cm0) | SixTONES | Fugou Keiji Balance: Unlimited |
@@ -1861,6 +1894,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Nemure](https://youtu.be/5A6CClKu7QQ) | Creepy Nuts | Yofukashi no Uta Season 2 |
 | [Nemureru Honnou](https://youtu.be/xhSgrAEqd8k) | YURiKA | Beastars |
 | [Nero](https://youtu.be/wjlIt2r8T6Y) | Sou | Dead Mount Death Play |
+| [Nete mo Samete mo](https://youtu.be/1I97KBnFNmk) | Polkadot Stingray | Pokemon |
 | [Netsujou no Spectrum](https://youtu.be/cU22947XIYo) | Ikimonogakari | The Seven Deadly Sins |
 | [Never Change](https://youtu.be/5XFBRikGwqw) | SHUN feat.Lyu:Lyu | Naruto Shippuuden |
 | [Never ever](https://youtu.be/_S5oxzbpq0g) | TOKYO GIRLS' STYLE | Fairy Tail |
@@ -1915,7 +1949,7 @@ Click a letter to open it. Each song title links to YouTube.
 
 </details>
 
-<details><summary><b>O</b> (63)</summary>
+<details><summary><b>O</b> (65)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
@@ -1934,6 +1968,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Omoide Shiritori](https://youtu.be/iUHA-G_1rC8) | DIALOGUE+ | Hige o Soru. Soshite Joshikousei o Hirou. |
 | [Omokage Warp](https://youtu.be/byfzJFossuo) | nano.RIPE | Hanasaku Iroha |
 | [On the Frontline](https://youtu.be/HOiG8xfhadI) | HITORIE | Mushoku Tensei II: Isekai Ittara Honki Dasu |
+| [ONE](https://youtu.be/NM06YTTNbZI) | Crystal Kay | Pokemon |
 | [One](https://youtu.be/XSDpRWg1xp4) | Snow Man | Blue Lock vs. U-20 Japan |
 | [One Day](https://youtu.be/NoV8XEOjmTM) | SPYAIR | Haikyuu!!: To the Top |
 | [One day](https://youtu.be/-hd3xTneN2w) | THE ROOTLESS | One Piece |
@@ -1946,6 +1981,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [One Room Sugar Life](https://youtu.be/6UGho1UN8J4) | Akari Nanao | Happy Sugar Life |
 | [One Step Closer](https://youtu.be/IYpwAaI8IVk) | INTERSECTION | Fruits Basket |
 | [only my railgun](https://youtu.be/RPqLIZw3M98) | fripSide | Toaru Kagaku no Railgun |
+| [Only One Story](https://youtu.be/uNoR45UFooE) | ZEROBASEONE | Pokemon |
 | [Only you ~Kimi to no Kizuna~](https://youtu.be/Uh1W-lKMwks) | Lc5 | Beelzebub |
 | [Ookami Heart](https://youtu.be/4cHM_Ytaf6E) | ORESAMA | Ookami Shoujo to Kuro Ouji |
 | [Orange](https://youtu.be/O48gok_FLCg) | 7!! | Your Lie in April |
@@ -1985,7 +2021,7 @@ Click a letter to open it. Each song title links to YouTube.
 
 </details>
 
-<details><summary><b>P</b> (78)</summary>
+<details><summary><b>P</b> (81)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
@@ -2020,6 +2056,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [PHOENIX](https://youtu.be/uLI89gp8bk0) | BURNOUT SYNDROMES | Haikyu |
 | [PIECES OF A DREAM](https://youtu.be/HFPbBokCeMU) | CHEMISTRY | ReLIFE |
 | [Pierce](https://youtu.be/enrhtQ0GHgw) | EMPiRE | Fairy Tail: Final Season |
+| [Pikkaan!](https://youtu.be/KAGp6ZwbhtM) | Giga & TeddyLoid | Pokemon |
 | [PINK BLOOD](https://youtu.be/y9h6S5v4kQw) | Hikaru Utada | Fumetsu no Anata e |
 | [Pinky Hook](https://youtu.be/E_vA4suRt90) | Momo Asakura | Kanojo mo Kanojo |
 | [Pinky Jones](https://youtu.be/0pmsvwgR_MA) | Momoiro Clover | Yosuga no Sora |
@@ -2035,7 +2072,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Pleasure](https://youtu.be/FnTrR-V47CQ) | WARPs UP | Fruits Basket The Final |
 | [PLEDGE](https://youtu.be/JtRMmDoLA7c) | ASCA | Grancrest Senki |
 | [Plunderer](https://youtu.be/cBazOlSSNlA) | Miku Ito | Plunderer |
-| [Pocket ni Fantasy](https://youtu.be/wAC_J_EqIpE) | Sachi & Juri | Pocket Monsters |
+| [Pocket ni Fantasy](https://youtu.be/wAC_J_EqIpE) | Sachi & Juri | Pokemon |
 | [Poker Face](https://youtu.be/g71N5ViefSQ) | amyuri | Meitantei Conan |
 | [Polaris](https://youtu.be/fMU6nclDzNs) | BLUE ENCOUNT | My Hero Academia |
 | [Polaris](https://youtu.be/b8j8uCFdzHg) | HITORIE | Boruto: Naruto Next Generations |
@@ -2046,6 +2083,8 @@ Click a letter to open it. Each song title links to YouTube.
 | [POPPY PAPPY DAY](https://youtu.be/f59lkmVNoPA) | Kenji Akabane & Shunsuke Takeuchi | Poputepipikku |
 | [POPPY PAPPY DAY](https://youtu.be/bwwADh4cP50) | Toshiki Masuda & Wataru Hatano | Poputepipikku |
 | [POPPY PAPPY DAY (Route66 Mix)](https://youtu.be/htE3IeG3ml8) | Yui Makino & Yui Watanabe | Poputepipikku |
+| [Pose](https://youtu.be/5z_wSRnTT1E) | Taiiku Okazaki | Pokemon |
+| [Post ni Koe wo Nageirete](https://youtu.be/gWR_xsOvv_s) | YUKI | Pokemon |
 | [power of the dream](https://youtu.be/WeNfI9Giqk0) | lol | Fairy Tail: Final Season |
 | [Pray](https://youtu.be/q6rj0VSGHwg) | Tommy heavenly6 | Gintama |
 | [Prayer](https://youtu.be/io4uwSu4WAE) | Who-ya Extended | Hametsu no Oukoku |
@@ -2081,7 +2120,7 @@ Click a letter to open it. Each song title links to YouTube.
 
 </details>
 
-<details><summary><b>R</b> (121)</summary>
+<details><summary><b>R</b> (123)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
@@ -2114,6 +2153,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Re:member](https://youtu.be/0FRnEHwZroM) | FLOW | Naruto |
 | [Re:pray](https://youtu.be/JGJSdgX1DtU) | Aimer | Bleach |
 | [Ready](https://youtu.be/sV_5rLEcp_I) | UraShimaSakataSen | Akudama Drive |
+| [Ready Go](https://youtu.be/zfJgkr6Kmeo) | ME:I | Pokemon |
 | [Ready Steady Go](https://youtu.be/8gE7LxbxvZY) | L'Arc-en-Ciel | Fullmetal Alchemist |
 | [Real Force](https://youtu.be/kVUDqLjq55c) | ELISA | Toaru Kagaku no Railgun |
 | [REAL-EYES](https://youtu.be/Qbbx3iOvNVw) | Inori Minase | Genjitsu Shugi Yuusha no Oukoku Saikenki |
@@ -2203,13 +2243,14 @@ Click a letter to open it. Each song title links to YouTube.
 | [Rubicon](https://youtu.be/RtBBFdQxGFU) | Sangatsu no Phantasia | Re:Creators |
 | [Ruler](https://youtu.be/uQEGKnAuWTA) | Mayu Maeshima | Clevatess: Majuu no Ou to Akago to Shikabane no Yuusha |
 | [RUN! RUN! RUN!](https://youtu.be/2wVPyo_hnWw) | Maki Otsuki | One Piece |
+| [RVR (Rising Volt Tacklers Rap)](https://youtu.be/BSMbppMh_ow) | Minori Suzuki, Yuka Terasaki | Pokemon |
 | [Ryuusei](https://youtu.be/TuFBgo-hnMI) | Eir Aoi | Sword Art Online Alternative: Gun Gale Online |
 | [Ryuusei](https://youtu.be/jBjxYNyipBs) | TiA | Naruto |
 | [Ryuusei Chinkonka](https://youtu.be/9qv3Y4bbQno) | Konomi Suzuki | Madan no Ou to Vanadis |
 
 </details>
 
-<details><summary><b>S</b> (339)</summary>
+<details><summary><b>S</b> (343)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
@@ -2232,6 +2273,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [sakura](https://youtu.be/7pbBLUW3zXw) | NIRGILIS | Koukyoushihen Eureka Seven |
 | [Sakura Biyori](https://youtu.be/OooxmU5CA4g) | Mai Hoshimura | Bleach |
 | [SAKURA BURST](https://youtu.be/rdryKml2YXI) | Cö shu Nie | Code Geass: Hangyaku no Lelouch |
+| [Sakura Go Round](https://youtu.be/BNC193Sw9nk) | Shiritsu Ebisu Chugaku | Pokemon |
 | [Sakura Kiss](https://youtu.be/7wX_nUApNx4) | Chieko Kawabe | Ouran Koukou Host Club |
 | [Sakura Mitsutsuki](https://youtu.be/ozPtL1R6mZ8) | SPYAIR | Gintama |
 | [Sakura Rock](https://youtu.be/LIQ9HlgWCAQ) | CHERRYBLOSSOM | Katekyou Hitman Reborn! |
@@ -2295,6 +2337,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Seize The Day](https://youtu.be/hJqGuLfglNw) | Asaka | Yuru Camp△ Season 2 |
 | [Sekai no Himitsu](https://youtu.be/Hp4p98IeG8M) | Sayuri | Edens Zero |
 | [Sekai no Tsuzuki](https://youtu.be/3ZJQ041XKig) | Ado | One Piece Film: Red |
+| [Sekai Tsunagare](https://youtu.be/TmOOC5ZZiz8) | HoneyWorks | Pokemon |
 | [Sekai wa Koi ni Ochiteiru](https://youtu.be/PwzmIDwbpc8) | CHiCO with HoneyWorks | Ao Haru Ride |
 | [Senbon Sennyo no Hamari Uta](https://youtu.be/MGBp-PJYDdw) | Aki Hata | Katanagatari |
 | [Senjou no Hana](https://youtu.be/qYpK36ZIEeU) | CHiCO with HoneyWorks | Saigo ni Hitotsu dake Onegai Shite mo Yoroshii Deshou ka |
@@ -2370,6 +2413,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Shounen Heart](https://youtu.be/jOdSIMnX57s) | HOME MADE Kazoku | Koukyoushihen Eureka Seven |
 | [Shounen Shoujo](https://youtu.be/XU7f1Lo75zw) | Ging Nang BOYZ | Sonny Boy |
 | [Shout Baby](https://youtu.be/YOnqT1xVTM0) | Ryokuoushoku Shakai | Boku no Hero Academia |
+| [Show Window](https://youtu.be/qtWt6CrnrXk) | Taiiku Okazaki | Pokemon |
 | [Shuffle](https://youtu.be/Zh332VFYZjg) | Masami Okui | Yu☆Gi☆Oh! Duel Monsters |
 | [Shufu no Michi](https://youtu.be/RzA4hqgdNUE) | Uchikubi Gokumon Doukoukai | Gokushufudou |
 | [Shukufuku](https://youtu.be/2eNEQ0cQtkI) | YOASOBI | Kidou Senshi Gundam: Suisei no Majo |
@@ -2429,6 +2473,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Sonna Koto Ura no Mata Urabanashi Desho?](https://youtu.be/SGRv-qAuvpY) | Megumi Nakajima | Kotoura-san |
 | [Sono Koe o Oboeteru](https://youtu.be/4PYI37KrmC4) | Marina Kawano | Monogatari Series Second Season |
 | [Sono Mirai](https://youtu.be/J0txr8Qh04Q) | Jisoku 36km | One Piece |
+| [Sora](https://youtu.be/wqzNMDt6BgI) | Every Little Thing | Pokemon |
 | [Sora ni Shime Yuu](https://youtu.be/zOgsJYEF5Cs) | Watashi Kobayashi | Ragna Crimson |
 | [Sora ni Utaeba](https://youtu.be/MUGYErw8QU0) | amazarashi | My Hero Academia |
 | [Sora to Kimi no Message](https://youtu.be/sefCtCaXS0A) | ChouCho | Suisei no Gargantia |
@@ -2555,7 +2600,7 @@ Click a letter to open it. Each song title links to YouTube.
 
 </details>
 
-<details><summary><b>T</b> (181)</summary>
+<details><summary><b>T</b> (185)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
@@ -2569,6 +2614,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Tada Hitori](https://youtu.be/kboaffQRIic) | Bakudan Johnny | Ping Pong The Animation |
 | [Tada Utsukushii Noroi](https://youtu.be/nNRue6R6ObE) | Hak Nakamura | Tongari Boushi no Atelier |
 | [Tada, Kimi no Mama de](https://youtu.be/xI4gNPWjVlM) | Sou | Zenshuu. |
+| [Tadaima to Okaeri](https://youtu.be/MWMjCF_FK84) | Taiiku Okazaki, Kaela Kimura | Pokemon |
 | [TAIDADA](https://youtu.be/WVBDFqBom7Q) | ZUTOMAYO | Dandadan |
 | [Taiga yo Tomo ni Naite Kure](https://youtu.be/tYSDYQxu630) | FranChouChou | Zombie Land Saga Revenge |
 | [Taisetsu no Tsukurikata](https://youtu.be/MS4UYzd-a1I) | Nao Toyama & Kana Hanazawa | Nisekoi |
@@ -2584,6 +2630,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Tasogare no Starlight](https://youtu.be/C3jr3YbaEFE) | Yoshino Nanjo | Grisaia no Rakuen |
 | [Tatoeba Sore wa Yuuki no Mahou](https://youtu.be/ofcT8VdZxjU) | Haruka Yamazaki | Tatoeba Last Dungeon Mae no Mura no Shounen ga Joban no Machi de Kurasu You na Monogatari |
 | [Tayutau Mama ni](https://youtu.be/8aPy-O9wBcI) | Misaki | Mizu Zokusei no Mahoutsukai |
+| [Te wo Tsunagou](https://youtu.be/ZhHlp1OORHo) | Shiritsu Ebisu Chugaku | Pokemon |
 | [Teenage Blue](https://youtu.be/PjuFk62s1N4) | Eve | Ao no Hako |
 | [Teenage Dream](https://youtu.be/Pzk3e3EWBbA) | miwa | Boruto: Naruto Next Generations |
 | [Tell me](https://youtu.be/Ge_YTVsefO8) | milet | Fate/Grand Order: Zettai Majuu Sensen Babylonia |
@@ -2734,12 +2781,14 @@ Click a letter to open it. Each song title links to YouTube.
 | [Tsuyogaru Girl](https://youtu.be/HZgpZCk_tbc) | BotchiBoromaru feat. Mossa (from Necry Talkie) | Make Heroine ga Oosugiru! |
 | [Turing Love](https://youtu.be/npSw6gt4PqI) | Akari Nanao feat. Sou | Rikei ga Koi ni Ochita node Shoumei Shitemita. |
 | [Tutti!](https://youtu.be/3Fv9q5uDEDE) | Kitauji Quartet | Hibike! Euphonium |
+| [Tweedia](https://youtu.be/sF94kFAq0qU) | Rei Yasuda | Pokemon |
 | [Twilight Fuzz](https://youtu.be/bgKRNWqqeoA) | THIS IS JAPAN | Boruto: Naruto Next Generations |
 | [twilight little star](https://youtu.be/Va_9I-jXQ6Y) | ChouCho | Masamune-kun no Revenge R |
 | [Twilight ni Kienaide](https://youtu.be/pG73Xg6dAxs) | Yumi Hara | Ore ga Ojou-sama Gakkou ni "Shomin Sample" toshite Gets♥Sareta Ken |
 | [Twinkle Snow '13](https://youtu.be/qG74e8MaiCY) | Akari Tsuda | White Album 2 |
 | [Twinkling star](https://youtu.be/aSt26XTBj0E) | Dropstars | Poputepipikku |
 | [Two souls -toward the truth-](https://youtu.be/q1bOcZelrlY) | fripSide | Owari no Seraph: Nagoya Kessen-hen |
+| [Type: Wild](https://youtu.be/GDj0v8HMmus) | Shoko Nakagawa | Pokemon |
 
 </details>
 
@@ -2794,10 +2843,11 @@ Click a letter to open it. Each song title links to YouTube.
 
 </details>
 
-<details><summary><b>V</b> (20)</summary>
+<details><summary><b>V</b> (22)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
+| [V (Volt)](https://youtu.be/AE_35FPXZ-Q) | Yusuke | Pokemon |
 | [V.I.P](https://youtu.be/ZKAxYKc_GeI) | SID | Magi |
 | [Vanilla Salt](https://youtu.be/wBQPW6lxQZM) | Yui Horie | Toradora! |
 | [veil](https://youtu.be/xj-4fxPo2JQ) | Keina Suda | Fire Force |
@@ -2816,12 +2866,13 @@ Click a letter to open it. Each song title links to YouTube.
 | [VIVID VICE](https://youtu.be/DEZd8I6QMIM) | Who-ya Extended | Jujutsu Kaisen |
 | [voice](https://youtu.be/nNWpq5QlYyo) | CLOUD | Yu☆Gi☆Oh! Duel Monsters |
 | [VOICE](https://youtu.be/cnYEO7irGOg) | ZAQ | Chu-2 Byou demo Koi ga Shitai! Ren |
+| [Volt Tackle](https://youtu.be/qINKPKmJ59g) | DECO\*27 feat. Hatsune Miku | Pokemon |
 | [VOLTAGE](https://youtu.be/P51M2a1biGE) | Anly | Boruto: Naruto Next Generations |
 | [VORACITY](https://youtu.be/UhazA6PvjHA) | MYTH & ROID | Overlord |
 
 </details>
 
-<details><summary><b>W</b> (69)</summary>
+<details><summary><b>W</b> (70)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
@@ -2870,6 +2921,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Who's Theme](https://youtu.be/2loY-oxBE64) | MINMI | Samurai Champloo |
 | [Why? RED induction](https://youtu.be/pqb4m84RsLE) | MYTH & ROID | Youjo Senki II |
 | [Wild Side](https://youtu.be/u5heWZ9occg) | ALI | Beastars |
+| [Will](https://youtu.be/Wwy3f3GZ_UA) | IVE | Pokemon |
 | [WILL](https://youtu.be/kzFO0Vj4Uu4) | TRUE | Gekijouban Violet Evergarden |
 | [will-ill](https://youtu.be/WkIpCKfOO8A) | TK from Ling tosite sigure | Code Geass: Hangyaku no Lelouch |
 | [WIN](https://youtu.be/rSHbV5010kw) | CIX | The God of High School |
@@ -2906,7 +2958,7 @@ Click a letter to open it. Each song title links to YouTube.
 
 </details>
 
-<details><summary><b>Y</b> (63)</summary>
+<details><summary><b>Y</b> (65)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
@@ -2928,6 +2980,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [Yellow Moon](https://youtu.be/9PG7r1hNWkE) | Akeboshi | Naruto |
 | [YELL~Kagayaku Tame no Mono~](https://youtu.be/PNbqEGwaehE) | Sata Andagi | Fairy Tail |
 | [Yesterday (Movie ver.)](https://youtu.be/xtFAmapbTbY) | Official HIGE DANdism | Hello World |
+| [Yoake no Ryuuseigun](https://youtu.be/oWcxjN5RFdk) | SCANDAL | Pokemon |
 | [Yoake no Uta](https://youtu.be/WmSgZLY8ZaI) | jo0ji | Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen |
 | [Yoake Umare Kuru Shoujo](https://youtu.be/OpZ1m82hCn8) | Yoko Takahashi | Shakugan no Shana |
 | [Yofukashi no Uta](https://youtu.be/zArhnXbh3Yc) | Creepy Nuts | Call of the Night |
@@ -2968,6 +3021,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [#Yume wa Mijikashi Koiseyo Otome](https://youtu.be/XL0_Yl3waf0) | Akiho Suzumoto | Yumemiru Danshi wa Genjitsushugisha |
 | [Yume-iro Compass](https://youtu.be/PkbGvf3Qsb0) | fourfolium | New Game!! |
 | [Yura Yura](https://youtu.be/et63MxFi6mU) | Hearts Grow | Naruto |
+| [Yuu](https://youtu.be/kn-0CEAi-gg) | Yuzu | Pokemon |
 | [Yuugure no Tori](https://youtu.be/akKQ3N6Lk2I) | Shinsei Kamattechan | Attack on Titan |
 | [Yuukei Yesterday](https://youtu.be/FYDhRZZf0dk) | Jin ft. LiSA | Mekakucity Actors |
 | [Yuukyou Seishunka](https://youtu.be/FtGL1UJ2PM8) | ALI PROJECT | Code Geass: Hangyaku no Lelouch |
