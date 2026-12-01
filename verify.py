@@ -5,7 +5,7 @@ Run with the GPU environment:  .venv\\Scripts\\python verify.py <calibrate | run
 Each song's audio is downloaded to a temporary folder, force aligned with the lyrics (torchaudio MMS_FA,
 with Demucs vocal separation for hard mixes), then deleted. Results go to data/checks.json.
 """
-import ctypes, json, queue, re, shutil, statistics, subprocess, sys, threading, time, unicodedata
+import ctypes, os, json, queue, re, shutil, statistics, subprocess, sys, threading, time, unicodedata
 from pathlib import Path
 import numpy as np
 import torch, torchaudio
@@ -253,9 +253,9 @@ def run():
     done = 0
     while True:
         try:
-            vid, audio = ready.get(timeout=1800)
+            vid, audio = ready.get(timeout=int(os.environ.get("UTALONG_IDLE", 1800)))
         except queue.Empty:
-            break  # nothing new for 30 minutes: the library is fully checked
+            break  # nothing new for a while (UTALONG_IDLE seconds): the library is fully checked
         song = read(DATA / "catalog.json", None)["songs"][vid]
         path = DATA / "lyrics" / f"{vid}.json"
         try:

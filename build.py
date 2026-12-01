@@ -77,6 +77,12 @@ def same_artist(a, names):
     words = lambda s: sorted(spoken(w) for w in re.split(r"[\s\-_.]+", s) if spoken(w))
     return similar(a, names) or any(words(a) and words(a) == words(n) for n in names)
 
+def name_sounds(heard, name):
+    """Japanese uploads write the family name first, credits often the other way round."""
+    words = [w for w in re.split(r"[\s\-_.]+", name) if w]
+    return any(difflib.SequenceMatcher(None, spoken(heard), spoken("".join(w))).ratio() >= 0.8
+               for w in (words, words[::-1]) if w)
+
 def credits(artist):
     """"A feat. B (CV: C), D" -> every name that could appear on the upload."""
     cv = re.findall(r"\(CV[.:：]?\s*([^)]+)\)", artist)
@@ -187,6 +193,11 @@ def words(line):
         for k in range(len(t)):
             times.append((s + (e - s) * k / len(t), s + (e - s) * (k + 1) / len(t)))
         text += t
+    if unicodedata.normalize("NFKC", text) != text and len(unicodedata.normalize("NFKC", text)) == len(text):
+        text = unicodedata.normalize("NFKC", text)
+    elif re.search(r"[\uff66-\uff9f]", text):  # folding changes the length: keep the timing per character
+        wide = [(unicodedata.normalize("NFKC", c), at) for c, at in zip(text, times) if c not in "\uff9e\uff9f"]
+        text, times = "".join(c for c, _ in wide), [at for c, at in wide for _ in c]
     out = []  # [char_a, char_b, romaji, is_japanese]
     for m in re.finditer(r"[A-Za-z0-9À-ɏ'’\-]+|[^A-Za-z0-9À-ɏ'’\-\s　]+", text):
         run = m[0]
@@ -391,9 +402,9 @@ def sounds_like(ja_hits, vid, title, artist_names):
         return False, False
     with LOCK:
         t = spoken(kk.romaji(bare(j["title"])))
-        names = [spoken(kk.romaji(a["name"])) for a in j["artists"]]
+        names = [kk.romaji(a["name"]) for a in j.get("artists", [])]
     title_ok = difflib.SequenceMatcher(None, t, spoken(bare(title))).ratio() >= 0.75
-    artist_ok = any(difflib.SequenceMatcher(None, n, spoken(a)).ratio() >= 0.75 for n in names for a in artist_names)
+    artist_ok = any(name_sounds(n, a) for n in names for a in artist_names)
     return title_ok, artist_ok
 
 def match(en, ja, title, artist):
@@ -401,7 +412,7 @@ def match(en, ja, title, artist):
     q, names = f"{artist} {title}", credits(artist)
     hits = [x for x in en.search(q, filter="songs", limit=10) if x.get("videoId") and 100 <= (x.get("duration_seconds") or 0) <= 420
             and (not BAD.search(x["title"]) or BAD.search(title))]
-    by_artist = {x["videoId"] for x in hits if any(same_artist(a["name"], names) for a in x["artists"])}
+    by_artist = {x["videoId"] for x in hits if any(same_artist(a["name"], names) for a in x.get("artists", []))}
     for x in hits:
         if x["videoId"] in by_artist and same_title(x["title"], title):
             return x, None
@@ -418,11 +429,11 @@ def lyrics_for(ja, hit, jhits, title, artist, vid, dur):
     """Searches under the Japanese names of the upload first, then under the names we were given."""
     jhits = jhits or ja.search(f"{artist} {title}", filter="songs", limit=10)
     j = next((x for x in jhits if x.get("videoId") == vid), None) or official(jhits, dur) or hit
-    names = credits(artist) + [a["name"] for x in (hit, j) if x for a in x["artists"]]
+    names = credits(artist) + [a["name"] for x in (hit, j) if x for a in x.get("artists", [])]
     titles = [title.split(" - ")[0]] + [bare(x["title"]) for x in (hit, j) if x]
     if j:
         try:
-            return lyrics(j["artists"][0]["name"], j["title"], dur, titles, names)
+            return lyrics((j.get("artists") or [{"name": artist}])[0]["name"], j["title"], dur, titles, names)
         except LookupError:
             pass
     return lyrics(artist, titles[0], dur, titles, names)
@@ -655,6 +666,8 @@ def readme():
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
+    assert name_sounds("Oohara yuiko", "Yuiko Ohara") and not name_sounds("Kana Nishino", "Junko Takeuchi")
+    assert words([("ｶﾞﾝﾀﾞﾑ", 0, 5, "")])[1]
     assert same_title("Shoujo S (TV ver.)", "Shojo S") and not same_title("Orange", "Orange Days")
     assert same_title("紅蓮華 - Gurenge", "Gurenge") and not same_title("Alka Tale", "Redo")
     assert same_artist("Hiroyuki Sawano", ["Sawano Hiroyuki"]) and "Rie Kugimiya" in credits("Taiga (CV: Rie Kugimiya)")
