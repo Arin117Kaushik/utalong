@@ -548,7 +548,7 @@ def export():
         if not passed and vid not in cat["playlist"]:
             continue
         lines = read(DATA / "lyrics" / f"{vid}.json", [])
-        keep = {k: s[k] for k in ("title", "artist", "anime", "en", "dur", "rank") if s.get(k)}
+        keep = {k: s[k] for k in ("title", "artist", "anime", "en", "dur", "rank", "alt") if s.get(k)}
         times = [round(x * 100) for l in lines for w in l["w"] for x in w[:2]]  # hundredths of a second
         out.append({"id": vid, **keep, "timing": c.get("timing", s["timing"]), "status": c["status"] if passed else "unchecked",
                     "key": fingerprint(lines), "t": times})
@@ -585,10 +585,10 @@ def setup(limit=0, show=True):
             try:
                 hits = local.en.search(f"{artist} {title}", filter="songs", limit=10)
                 hit = next((x for x in hits if x.get("videoId") == vid), None)
-                lines, src = lyrics_for(local.ja, hit, None, title, artist, vid, dur)
+                lines, src = checked_lyrics(local.ja, hit, s)
                 exact = apply_timing(lines, s)
                 store(local.en, vid, title, artist, dur, hit, lines, src,
-                      **{k: s[k] for k in ("anime", "en", "rank") if k in s}, seed=f"{title}|{artist}")
+                      **{k: s[k] for k in ("anime", "en", "rank", "alt") if k in s}, seed=f"{title}|{artist}")
                 with SAVE:
                     checks = read(checks_path, {})
                     checks[vid] = {"ok": True, "status": s["status"] if exact else "differs",
@@ -612,6 +612,45 @@ def setup(limit=0, show=True):
         list(pool.map(one, [s for s in todo if s["id"] not in first]))
     print(f"Done: {len(done)} fetched, {len(skipped)} skipped. Run setup again to retry the skipped ones.")
 
+def other_lyrics(title, artist, dur, key=None):
+    """Line-timed lyrics from LRCLIB: the upload whose words match `key`, else the first usable one."""
+    found = get("https://lrclib.net/api/search", q=f"{artist} {title}")
+    found = [x for x in found if x.get("syncedLyrics") and abs((x.get("duration") or 0) - dur) <= 3
+             and same_title(x.get("trackName", ""), title)]
+    found.sort(key=lambda x: not JA.search(x["syncedLyrics"]))
+    first = None
+    for x in found:
+        lines = []
+        with LOCK:
+            for line in lrc_lines(x["syncedLyrics"]):
+                text, w = words(line)
+                if w and not CREDIT.match(text):
+                    lines.append({"jp": text, "w": [[round(v["s"], 3), round(v["e"], 3), v["r"]] for v in w]})
+        if len(lines) < 8:
+            continue
+        if key is None or fingerprint(lines) == key:
+            return lines
+        first = first or lines
+    if not first:
+        raise LookupError("no other lyrics")
+    return first
+
+def checked_lyrics(ja, hit, s):
+    """The same lyrics the shared timing was checked on, as far as the lyric services still allow."""
+    title, artist, dur = s["title"], s["artist"], s["dur"]
+    if s.get("alt"):  # the usual source failed the audio check for this song: never fall back to it
+        return other_lyrics(title, artist, dur, s["key"]), "estimated"
+    best = lyrics_for(ja, hit, None, title, artist, s["id"], dur)
+    if fingerprint(best[0]) != s["key"]:  # playlist and hand-added songs were searched under their plain names
+        for names in ((), ([title], [artist])):
+            try:
+                other = lyrics(artist, title if names else title.split(" - ")[0], dur, *names)
+            except LookupError:
+                continue
+            if fingerprint(other[0]) == s["key"]:
+                return other
+    return best
+
 def retry():
     """Songs that failed the audio check get one more try with lyrics from another source (verify.py rechecks them)."""
     cat, checks = load_catalog(), read(DATA / "checks.json", {})
@@ -619,20 +658,7 @@ def retry():
         if checks.get(vid, {}).get("status") != "rejected" or s.get("alt"):
             continue
         try:
-            found = get("https://lrclib.net/api/search", q=f'{s["artist"]} {s["title"]}')
-            found = [x for x in found if x.get("syncedLyrics") and abs((x.get("duration") or 0) - s["dur"]) <= 3
-                     and same_title(x.get("trackName", ""), s["title"])]
-            found.sort(key=lambda x: not JA.search(x["syncedLyrics"]))
-            if not found:
-                raise LookupError("no other lyrics")
-            with LOCK:
-                lines = []
-                for line in lrc_lines(found[0]["syncedLyrics"]):
-                    text, w = words(line)
-                    if w and not CREDIT.match(text):
-                        lines.append({"jp": text, "w": [[round(x["s"], 3), round(x["e"], 3), x["r"]] for x in w]})
-            if len(lines) < 8:
-                raise LookupError("too short")
+            lines = other_lyrics(s["title"], s["artist"], s["dur"])
             with SAVE:
                 c = load_catalog()
                 write(DATA / "lyrics" / f"{vid}.json", lines)
