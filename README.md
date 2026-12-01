@@ -30,9 +30,8 @@ Double-click the **Utalong** icon on your desktop, or go to [localhost:8585](htt
 | `/` | Search by song, artist or anime |
 | `J` | Show the Japanese text |
 | `V` | Show the video |
+| `L` | Hide or show the song list |
 | `F` | Full screen |
-
-The **+** next to a song adds it to **My playlist**.
 
 ## Common questions
 

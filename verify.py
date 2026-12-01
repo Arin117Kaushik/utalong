@@ -212,8 +212,7 @@ def check(ears, audio, lines, timing):
 # ---- commands
 def pending(cat, checks, skip):
     ids = [v for v, s in cat["songs"].items() if checks.get(v, {}).get("rev") != s["rev"] and v not in skip]
-    pl = {v: i for i, v in enumerate(cat["playlist"])}
-    return sorted(ids, key=lambda v: (v not in pl, pl.get(v, 0), cat["songs"][v].get("rank", 0), -cat["songs"][v]["views"]))
+    return sorted(ids, key=lambda v: (cat["songs"][v].get("rank", 0), -cat["songs"][v]["views"]))
 
 def run():
     if sys.platform == "win32":  # no sleep while this runs; Windows forgets it when the process ends
@@ -286,7 +285,7 @@ def run():
 def calibrate():
     """Right lyrics against wrong lyrics on the same audio, to prove the checker can tell them apart."""
     ears, cat = Ears(), read(DATA / "catalog.json", None)
-    ids = cat["playlist"]
+    ids = sorted(cat["songs"], key=lambda v: -cat["songs"][v]["views"])[:15]
     for n, vid in enumerate(ids):
         song = cat["songs"][vid]
         audio = download(vid)
@@ -307,9 +306,6 @@ def report():
         k = checks.get(v, {}).get("status", "pending")
         count[k] = count.get(k, 0) + 1
     print("songs:", len(cat["songs"]), count)
-    for v in cat["playlist"]:
-        c = checks.get(v, {})
-        print(f"  playlist {c.get('status', 'pending'):9} within={c.get('within')} conf={c.get('conf')} off={c.get('med')} {cat['songs'][v]['title']}")
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")

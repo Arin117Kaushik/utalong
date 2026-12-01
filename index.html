@@ -21,12 +21,13 @@ button:hover{background:#ffffff17}button:active{background:#ffffff2b}
 
 aside{position:fixed;inset:0 auto var(--bar) 0;width:var(--side);display:flex;flex-direction:column;gap:10px;padding:16px 12px 12px;background:#0000006b;transition:translate .3s,visibility .3s}
 .noside aside{translate:-100%;visibility:hidden}
-h1{font-size:20px;font-weight:900;padding:0 8px}
+h1{font-size:20px;font-weight:900;padding:0 8px;line-height:36px}
+/* one toggle: on the panel's edge while it is open, in the corner while it is hidden */
+#songs{position:fixed;top:14px;left:calc(var(--side) - 52px);z-index:4;transition:left .3s}
+.noside #songs{left:12px}
 #q{width:100%;height:44px;border-radius:8px;border:1px solid #ffffff26;background:#ffffff14;padding:0 14px}
 #q::placeholder{color:var(--soft)}
-#tabs{display:flex;gap:6px}
-#tabs button{min-height:40px;padding:0 14px;border-radius:20px;background:#ffffff14;font-weight:700;font-size:14px}
-#tabs button[aria-pressed=true]{background:#fff;color:#111}
+#count{padding:0 8px;font-size:13px;color:var(--soft)}
 #list{scrollbar-width:thin;scrollbar-color:#ffffff40 transparent;flex:1;overflow-y:auto;list-style:none;min-height:0}
 #list li{display:flex;align-items:center;content-visibility:auto;contain-intrinsic-size:auto 60px}
 .pick{flex:1;min-width:0;display:grid;grid-template-columns:44px 1fr;column-gap:12px;align-items:center;text-align:left;padding:8px}
@@ -34,8 +35,6 @@ h1{font-size:20px;font-weight:900;padding:0 8px}
 .pick span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:700;font-size:15px}
 .pick small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13px;color:var(--soft)}
 li[aria-current=true] .pick span{color:var(--accent)}
-.add{flex:none;width:44px;height:44px;display:grid;place-items:center;color:var(--soft)}
-.add[aria-pressed=true]{color:var(--accent)}
 #empty{padding:12px 8px;color:var(--soft);font-size:14px;line-height:1.5}
 /* the YouTube player supplies the sound: parked off screen unless asked for, or while an ad needs skipping */
 #video{position:fixed;left:-9999px;top:0;width:356px;height:200px;border-radius:12px;overflow:hidden;background:#000;z-index:2}
@@ -93,6 +92,8 @@ dialog button{min-height:44px;padding:0 18px;background:#ffffff1f;font-weight:70
  aside,.noside aside{translate:-100%;visibility:hidden;background:#101013f7;z-index:3}
  aside.open{translate:0;visibility:visible}
  main,.noside main{left:0}
+ #songs,.noside #songs{left:12px}
+ aside.open~#songs{left:calc(var(--side) - 52px)}
  footer{grid-template-columns:1fr;gap:0;align-content:center}
  #now{display:none}#extra{justify-content:center}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -104,10 +105,11 @@ dialog button{min-height:44px;padding:0 18px;background:#ffffff1f;font-weight:70
  <h1>Utalong</h1>
  <label class="sr" for="q">Search songs</label>
  <input id="q" type="search" placeholder="Search song, artist or anime" autocomplete="off">
- <div id="tabs"><button data-tab="mine" aria-pressed="true">My playlist</button><button data-tab="lib" aria-pressed="false">Anime library</button></div>
+ <p id="count"></p>
  <p id="empty" hidden></p>
  <ul id="list"></ul>
 </aside>
+<button class="ic" id="songs" aria-controls="side"></button>
 <div id="video"><div id="yt"></div></div>
 <main><div id="dots" aria-hidden="true"><i></i><i></i><i></i></div><div id="track"></div><p id="msg" role="status">Loading songs…</p></main>
 <footer>
@@ -123,7 +125,6 @@ dialog button{min-height:44px;padding:0 18px;background:#ffffff1f;font-weight:70
   <div class="prog"><span id="tcur">0:00</span><input id="seek" type="range" min="0" max="1000" value="0" aria-label="Seek"><span id="tdur">0:00</span></div>
  </div>
  <div id="extra">
-  <button class="ic" id="songs" aria-label="Show or hide songs" title="Songs (L)"></button>
   <button class="ic" id="vid" aria-label="Show video" title="Show video (V)" aria-pressed="false"></button>
   <button class="ic txt" id="early" aria-label="Show lyrics later" title="Lyrics running ahead ([)">−</button><span id="off" title="Lyric timing">0.0s</span><button class="ic txt" id="late" aria-label="Show lyrics earlier" title="Lyrics lagging (])">+</button>
   <button class="ic txt" id="jpb" title="Show Japanese (J)" aria-pressed="false">日本語</button>
@@ -145,54 +146,49 @@ const I={play:'M7 4.5v15l13-7.5z',pause:'M6 4h4.5v16H6zM13.5 4H18v16h-4.5z',prev
  shuffle:'M16 3h5v5h-2V6.4l-4.3 4.3-1.4-1.4L17.6 5H16zM3 6.4 4.4 5 19 19.6V18h2v3h-5v-2h1.6zM3 17.6 9.3 11.3l1.4 1.4L4.4 19z',
  repeat:'M7 6h10v-3l5 4-5 4V8H7v3H5V8a2 2 0 0 1 2-2zm10 12H7v3l-5-4 5-4v3h10v-3h2v3a2 2 0 0 1-2 2z',
  one:'M7 6h10v-3l5 4-5 4V8H7v3H5V8a2 2 0 0 1 2-2zm10 12H7v3l-5-4 5-4v3h10v-3h2v3a2 2 0 0 1-2 2zM11 10h2.5v5H12v-3.5h-1z',
- list:'M4 5h16v2H4zM4 11h16v2H4zM4 17h16v2H4z',vol:'M4 9v6h4l5 5V4L8 9zm12-1.5v9a5 5 0 0 0 0-9z',muted:'M4 9v6h4l5 5V4L8 9zm11.3 0L17 10.7 18.7 9 20 10.3 18.3 12l1.7 1.7-1.3 1.3-1.7-1.7-1.7 1.7-1.3-1.3 1.7-1.7-1.7-1.7z',
- full:'M4 4h6v2H6v4H4zm10 0h6v6h-2V6h-4zM4 14h2v4h4v2H4zm14 0h2v6h-6v-2h4z',plus:'M11 5h2v6h6v2h-6v6h-2v-6H5v-2h6z',check:'M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.5 8l-1.4-1.4z',
+ list:'M4 5h16v2H4zM4 11h16v2H4zM4 17h16v2H4z',back:'M15.4 7.4 14 6l-6 6 6 6 1.4-1.4-4.6-4.6z',vol:'M4 9v6h4l5 5V4L8 9zm12-1.5v9a5 5 0 0 0 0-9z',muted:'M4 9v6h4l5 5V4L8 9zm11.3 0L17 10.7 18.7 9 20 10.3 18.3 12l1.7 1.7-1.3 1.3-1.7-1.7-1.7 1.7-1.3-1.3 1.7-1.7-1.7-1.7z',
+ full:'M4 4h6v2H6v4H4zm10 0h6v6h-2V6h-4zM4 14h2v4h4v2H4zm14 0h2v6h-6v-2h4z',
  tv:'M3 5h18v14H3zm2 2v10h14V7zm5 1.5 6 3.5-6 3.5z'};
-for(const [id,k] of [['shuffle','shuffle'],['prev','prev'],['play','play'],['next','next'],['repeat','repeat'],['songs','list'],['mute','vol'],['full','full'],['vid','tv']])$(id).innerHTML=svg(I[k]);
+for(const [id,k] of [['shuffle','shuffle'],['prev','prev'],['play','play'],['next','next'],['repeat','repeat'],['mute','vol'],['full','full'],['vid','tv']])$(id).innerHTML=svg(I[k]);
 
-let cat={playlist:[],songs:{}}, checks={}, odd=0, tab='mine', queue='mine', cur=null, player, ready=false, lines=[], active=-2, offset=0, last=0, stamp=0, token=0, seeking=false;
+let cat={songs:{}}, checks={}, odd=0, starting=false, tries=0, cur=null, player, ready=false, lines=[], active=-2, offset=0, last=0, stamp=0, token=0, seeking=false;
 let shuffle=store('shuffle',false), repeat=store('repeat','all'), volume=store('volume',80);
-const added=new Set(store('added',[])), removed=new Set(store('removed',[]));
 
-// ---- song lists
-const mine=()=>[...new Set([...cat.playlist,...added])].filter(i=>cat.songs[i]&&!removed.has(i));
+// ---- song list
 // the library only offers songs whose lyrics were confirmed against the audio (verify.py)
 const library=()=>Object.keys(cat.songs).filter(i=>checks[i]?.ok).sort((a,b)=>cat.songs[b].views-cat.songs[a].views);
-function note(id){const c=checks[id];if(c?.ok)return c.status==='differs'?'timing not confirmed':'';return c?'timing may be off':cat.songs[id].timing==='word'?'':'timing estimated'}
+function note(id){const c=checks[id];if(c?.ok)return c.status==='differs'?'timing not confirmed':c.status==='unchecked'?'timing not checked':'';return c?'timing may be off':cat.songs[id].timing==='word'?'':'timing estimated'}
 async function loadData(){
  const get=async f=>{const r=await fetch('data/'+f,{cache:'no-store'});if(!r.ok)throw 0;return r.json()};
  cat=await get('catalog.json');try{checks=await get('checks.json')}catch{}
 }
-const ids=name=>name==='mine'?mine():library();
 const norm=s=>s.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,'');
 function render(){
- const q=norm($('q').value), have=new Set(mine()), frag=document.createDocumentFragment();
- // searching looks through everything, so a song can be found from either tab
- const shown=(q?library():ids(tab)).filter(i=>{const s=cat.songs[i];return !q||norm(s.title+s.artist+s.anime+(s.en||'')).includes(q)});
+ const q=norm($('q').value), all=library(), frag=document.createDocumentFragment();
+ const shown=all.filter(i=>{const s=cat.songs[i];return !q||norm(s.title+s.artist+s.anime+(s.en||'')).includes(q)});
  for(const id of shown){
-  const s=cat.songs[id], li=document.createElement('li'), pick=document.createElement('button'), add=document.createElement('button');
+  const s=cat.songs[id], li=document.createElement('li'), pick=document.createElement('button');
   li.dataset.id=id;li.setAttribute('aria-current',id===cur);pick.className='pick';
   const img=new Image();img.loading='lazy';img.alt='';img.width=img.height=44;img.src=s.art;
   const t=document.createElement('span');t.textContent=s.title;
   const m=document.createElement('small');m.textContent=[s.artist,s.anime,note(id)].filter(Boolean).join(' · ');
   pick.title=`${s.title}, ${m.textContent}`;pick.append(img,t,m);
-  pick.onclick=()=>{queue=q?'lib':tab;play(id,true);if($('side').classList.contains('open'))side()};
-  add.className='add';add.innerHTML=svg(have.has(id)?I.check:I.plus);add.setAttribute('aria-pressed',have.has(id));
-  add.setAttribute('aria-label',(have.has(id)?'Remove from':'Add to')+' my playlist: '+s.title);add.title=have.has(id)?'Remove from my playlist':'Add to my playlist';
-  add.onclick=()=>{const on=have.has(id);(on?removed:added).add(id);(on?added:removed).delete(id);keep('added',[...added]);keep('removed',[...removed]);
-   const top=$('list').scrollTop;render();$('list').scrollTop=top;$('list').querySelector(`[data-id="${CSS.escape(id)}"] .add`)?.focus()};
-  li.append(pick,add);frag.append(li);
+  pick.onclick=()=>{play(id,true);if($('side').classList.contains('open'))side()};
+  li.append(pick);frag.append(li);
  }
  $('list').replaceChildren(frag);
+ $('count').textContent=q?`${shown.length} of ${all.length} songs`:`${all.length} songs`;
  $('empty').hidden=shown.length>0;
- $('empty').textContent=q?`No songs match "${$('q').value}". Try an anime name or an artist.`:tab==='mine'?'Your playlist is empty. Open the anime library and press + on a song.':'No songs here yet. If setup is still running, click this tab again in a minute.';
- $('tabs').children[0].textContent=`My playlist ${have.size}`;$('tabs').children[1].textContent=`Anime library ${library().length}`;
+ $('empty').textContent=q?`No songs match "${$('q').value}". Try an anime name or an artist.`:'No songs here yet. While setup runs, they appear on their own.';
 }
+// setup and verify.py add songs while the page is open
+async function refresh(){const n=library().length;try{await loadData()}catch{return}
+ if(library().length!==n){const top=$('list').scrollTop;render();$('list').scrollTop=top}}
 
 // ---- playing
 async function play(id,autoplay){
  const s=cat.songs[id];if(!s)return;
- const me=++token;cur=id;keep('song',id);active=-2;last=0;lines=[];$('track').replaceChildren();$('msg').textContent='Loading lyrics…';
+ const me=++token;cur=id;starting=autoplay;tries=0;keep('song',id);active=-2;last=0;lines=[];$('track').replaceChildren();$('msg').textContent='Loading lyrics…';
  offset=+localStorage['off2:'+id]||0;showOff();odd=0;
  document.documentElement.style.setProperty('--h',s.hue);backdrop(s.art);
  $('art').src=s.art;$('ntitle').textContent=s.title;$('nartist').textContent=s.anime?`${s.artist} · ${s.anime}`:s.artist;document.title=s.title+' | Utalong';
@@ -209,15 +205,23 @@ async function play(id,autoplay){
  }catch{if(me===token)$('msg').textContent='Could not load these lyrics. Run python build.py again, then reload.'}
 }
 function step(dir,auto){
- let q=ids(queue);if(!q.includes(cur))q=mine().length?mine():library();if(!q.length)return;
+ const q=library();if(!q.length)return;
  let i=q.indexOf(cur);
  if(shuffle&&q.length>1){let j;do j=Math.random()*q.length|0;while(j===i);i=j}
  else{if(auto&&repeat==='off'&&i===q.length-1)return;i=(i+dir+q.length)%q.length}
  play(q[i],true);$('list').querySelector('[aria-current=true]')?.scrollIntoView({block:'nearest'});
 }
-const toggle=()=>{if(ready)player[player.getPlayerState()===1?'pauseVideo':'playVideo']()};
+const toggle=()=>{starting=false;if(ready)player[player.getPlayerState()===1?'pauseVideo':'playVideo']()};
 const back=()=>{if(ready&&player.getCurrentTime()>3)jump(0);else step(-1)};
 function jump(t){if(!ready)return;player.seekTo(Math.max(0,t),true);lines.forEach(l=>l.words.forEach(w=>w.p=-1))}
+
+// a load can be dropped (clicked before YouTube was ready) or left paused: check that it took
+function ensure(){
+ if(!starting||!ready)return;const s=player.getPlayerState();
+ if(s===1){if(player.getCurrentTime()>3)starting=false;return}
+ if(s===3)return;
+ if(++tries>8){starting=false;$('msg').textContent='Press Space to start the song.';return}
+ player.playVideo()}
 
 // ---- lyric motion
 function soften(){lines.forEach((l,i)=>{const d=Math.abs(i-Math.max(active,0));l.el.style.filter=d&&d<7?`blur(${Math.min(d*.5,2.2)}px)`:''})}
@@ -275,13 +279,16 @@ function mute(){if(!ready)return;const m=!player.isMuted();player[m?'mute':'unMu
 function modes(){$('shuffle').setAttribute('aria-pressed',shuffle);$('repeat').setAttribute('aria-pressed',repeat!=='off');$('repeat').innerHTML=svg(repeat==='one'?I.one:I.repeat);$('repeat').setAttribute('aria-label','Repeat '+repeat)}
 const doShuffle=()=>{shuffle=!shuffle;keep('shuffle',shuffle);modes()};
 const doRepeat=()=>{repeat={off:'all',all:'one',one:'off'}[repeat];keep('repeat',repeat);modes()};
-function side(){if(matchMedia('(max-width:900px)').matches)$('side').classList.toggle('open');else document.body.classList.toggle('noside');setTimeout(centre,320)}
+const narrow=matchMedia('(max-width:900px)');
+const sideOpen=()=>narrow.matches?$('side').classList.contains('open'):!document.body.classList.contains('noside');
+function sideButton(){const on=sideOpen(),label=on?'Hide song list':'Show song list';$('songs').innerHTML=svg(on?I.back:I.list);
+ $('songs').setAttribute('aria-expanded',on);$('songs').setAttribute('aria-label',label);$('songs').title=label+' (L)'}
+function side(){if(narrow.matches)$('side').classList.toggle('open');else keep('noside',document.body.classList.toggle('noside'));sideButton();setTimeout(centre,320)}
+narrow.onchange=sideButton;
 function jpToggle(){$('jpb').setAttribute('aria-pressed',document.body.classList.toggle('showjp'));centre()}
 function videoToggle(){$('vid').setAttribute('aria-pressed',document.body.classList.toggle('show-video'))}
 const full=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
 for(const [id,fn] of [['play',toggle],['prev',back],['next',()=>step(1)],['shuffle',doShuffle],['repeat',doRepeat],['songs',side],['early',()=>nudge(-.1)],['late',()=>nudge(.1)],['jpb',jpToggle],['mute',mute],['full',full],['vid',videoToggle],['keys',()=>$('help').showModal()]])$(id).onclick=fn;
-for(const b of $('tabs').children)b.onclick=async()=>{tab=b.dataset.tab;$('q').value='';for(const o of $('tabs').children)o.setAttribute('aria-pressed',o===b);render();$('list').scrollTop=0;
- try{await loadData();render()}catch{}}; // newly checked songs appear without a reload
 let wait;$('q').oninput=()=>{clearTimeout(wait);wait=setTimeout(render,150)};
 $('vol').oninput=e=>setVolume(+e.target.value);
 $('seek').oninput=e=>{seeking=true;e.target.style.setProperty('--pct',e.target.value/10+'%')};
@@ -299,27 +306,25 @@ addEventListener('keydown',e=>{
  if(e.code==='Space'){e.preventDefault();if(!e.repeat)toggle();return}
  if(k.startsWith('Arrow')){if(e.target.type==='range')return;e.preventDefault();
   if(k==='ArrowLeft'||k==='ArrowRight'){if(ready)jump(player.getCurrentTime()+(k==='ArrowLeft'?-5:5))}else setVolume(volume+(k==='ArrowUp'?5:-5));return}
- const act={s:doShuffle,r:doRepeat,j:jpToggle,l:side,m:mute,f:full,v:videoToggle,'[':()=>nudge(-.1),']':()=>nudge(.1),'/':()=>{if(matchMedia('(max-width:900px)').matches)$('side').classList.add('open');else document.body.classList.remove('noside');$('q').focus()},
+ const act={s:doShuffle,r:doRepeat,j:jpToggle,l:side,m:mute,f:full,v:videoToggle,'[':()=>nudge(-.1),']':()=>nudge(.1),'/':()=>{if(!sideOpen())side();$('q').focus()},
   Escape:()=>{if($('side').classList.contains('open'))side()}}[k.length===1?k.toLowerCase():k];
  if(act){e.preventDefault();act()}});
 addEventListener('keyup',e=>{if(e.code==='Space'&&!typing(e)&&!$('help').open)e.preventDefault()});
 
 // ---- start
-modes();setVolume(volume);
+modes();setVolume(volume);if(store('noside',false))document.body.classList.add('noside');sideButton();
 (async()=>{
- try{await loadData()}
- catch{$('msg').textContent='No songs yet. Run setup.cmd, then reload this page.';return}
+ try{await loadData()}catch{}
  render();
- const first=cat.songs[store('song')]?store('song'):mine()[0]||library()[0];
- if(mine().length===0)tab='lib';
- if(!first){$('msg').textContent='No songs yet. Run setup.cmd, then reload this page.';return}
- play(first,false);
+ const first=library().includes(store('song'))?store('song'):library()[0];
+ if(!first){$('msg').textContent='No songs yet. While setup.cmd runs they appear here in a minute.';setTimeout(()=>location.reload(),15000);return}
+ play(first,false);setInterval(refresh,30000);setInterval(ensure,1000);
  window.onYouTubeIframeAPIReady=()=>{player=new YT.Player('yt',{width:'100%',height:'100%',videoId:cur,playerVars:{playsinline:1,rel:0},events:{
-  onReady:()=>{ready=true;setVolume(volume)},
+  onReady:()=>{ready=true;setVolume(volume);player[starting?'loadVideoById':'cueVideoById'](cur)},
   onStateChange:e=>{const on=e.data===1;$('play').innerHTML=svg(on?I.pause:I.play);$('play').setAttribute('aria-label',on?'Pause':'Play');
    if(on&&lines.length)$('msg').textContent='';
    if(e.data===0){if(repeat==='one'){jump(0);player.playVideo()}else step(1,true)}},
-  onError:e=>{$('msg').textContent=`YouTube will not play this song here (error ${e.data}). Press Ctrl + Right for the next one.`}}})};
+  onError:e=>{starting=false;$('msg').textContent=`YouTube will not play this song here (error ${e.data}). Press Ctrl + Right for the next one.`}}})};
  const sc=document.createElement('script');sc.src='https://www.youtube.com/iframe_api';sc.onerror=()=>$('msg').textContent='Could not reach YouTube. Check the internet and reload.';document.head.append(sc);
 })();
 requestAnimationFrame(frame);

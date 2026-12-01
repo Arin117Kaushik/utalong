@@ -1,7 +1,6 @@
 """Builds data/: word-timed romaji lyrics matched to official YouTube Music audio.
 
 build.py seeds            list openings and endings of the most popular anime (seeds.tsv)
-build.py playlist         your Spotify playlist
 build.py library          every song in seed.txt and seeds.tsv (resumable)
 build.py add <link>       one YouTube link
 build.py setup            fetch every shared song with its checked timing (songs.json)
@@ -91,11 +90,6 @@ def credits(artist):
 
 def letters(s):
     return re.sub(r"[^a-z0-9]", "", s.lower())
-
-def playlist(pid):
-    t = requests.get(f"https://open.spotify.com/embed/playlist/{pid}", headers=H, timeout=30).text
-    d = json.loads(re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', t, re.S)[1])
-    return d["props"]["pageProps"]["state"]["data"]["entity"]["trackList"]
 
 # ---- parsers: each returns [[(text, start_s, end_s, human_romaji), ...], ...]
 def parse_krc(txt):
@@ -303,7 +297,7 @@ def write(path, obj):
     tmp.replace(path)
 
 def load_catalog():
-    return read(CATALOG, {"playlist": [], "songs": {}})
+    return read(CATALOG, {"songs": {}})
 
 def cover(vid, hit):
     """Saves the album art locally (hotlinked images get rate limited) and returns its path and accent hue."""
@@ -365,31 +359,6 @@ def add(yt, link, label="", anime=""):
     hit = official(yt.search(f"{artist} {title}", filter="songs", limit=5))
     store(yt, vid, title, artist, dur, hit, lines, src, **({"anime": anime} if anime else {}))
     return vid
-
-def from_playlist(yt):
-    cfg = read(ROOT / "config.json", None)
-    ids = []
-    for t in playlist(cfg["playlist"]):
-        title, artist, dur = t["title"], t["subtitle"].replace("\xa0", " "), t["duration"] / 1000
-        try:
-            swap = cfg.get("replace", {}).get(title)
-            if swap:  # a video picked by hand beats the automatic match
-                vid = add(yt, swap["yt"], f'{swap["artist"]} - {title}', swap.get("anime", ""))
-            else:
-                lines, src = lyrics(artist, title.split(" - ")[0], dur)
-                hit = official(yt.search(f"{artist} {title}", filter="songs", limit=8), dur)
-                if not hit:
-                    raise LookupError("no official YouTube Music upload")
-                vid = hit["videoId"]
-                store(yt, vid, title, artist, dur, hit, lines, src)
-            ids.append(vid)
-            print(f"OK   {title}", flush=True)
-        except Exception as e:
-            print(f"FAIL {title}: {e!r}", flush=True)
-    cat = load_catalog()
-    cat["playlist"] = ids
-    write(CATALOG, cat)
-    print(f"playlist: {len(ids)} songs")
 
 # other recordings of a song: their timing would not match the lyrics
 BAD = re.compile(r"instrumental|karaoke|off.?vocal|remix|\blive\b|\bcover|tv.?(size|edit|ver)|anime.?ver|game.?size|short.?ver|"
@@ -505,7 +474,7 @@ def from_library(limit=0):
             vid, dur = hit["videoId"], hit["duration_seconds"]
             with SAVE:
                 cat = load_catalog()
-                if vid in cat["songs"]:  # already there from the playlist or another anime
+                if vid in cat["songs"]:  # already there from another anime
                     song = cat["songs"][vid]
                     song.update(anime=song.get("anime") or s["anime"], en=song.get("en") or s["en"], seed=song.get("seed") or key)
                     write(CATALOG, cat)
@@ -539,21 +508,20 @@ def fingerprint(lines):
     return hashlib.sha1("|".join(w[2] for l in lines for w in l["w"]).encode()).hexdigest()[:12]
 
 def export():
-    """Writes songs.json from the songs that passed the audio check, plus the playlist."""
+    """Writes songs.json from the songs that passed the audio check."""
     cat, checks = load_catalog(), read(DATA / "checks.json", {})
     out = []
     for vid, s in cat["songs"].items():
         c = checks.get(vid, {})
-        passed = bool(c.get("ok") and c.get("rev") == s["rev"])
-        if not passed and vid not in cat["playlist"]:
+        if not (c.get("ok") and c.get("rev") == s["rev"]):
             continue
         lines = read(DATA / "lyrics" / f"{vid}.json", [])
         keep = {k: s[k] for k in ("title", "artist", "anime", "en", "dur", "rank", "alt") if s.get(k)}
         times = [round(x * 100) for l in lines for w in l["w"] for x in w[:2]]  # hundredths of a second
-        out.append({"id": vid, **keep, "timing": c.get("timing", s["timing"]), "status": c["status"] if passed else "unchecked",
+        out.append({"id": vid, **keep, "timing": c.get("timing", s["timing"]), "status": c["status"],
                     "key": fingerprint(lines), "t": times})
     out.sort(key=lambda s: (s.get("rank", 0), s["id"]))
-    write(SHARED, {"playlist": [v for v in cat["playlist"] if v in cat["songs"]], "songs": out})
+    write(SHARED, {"songs": out})
     print(f"songs.json: {len(out)} songs, {SHARED.stat().st_size / 1e6:.1f} MB")
 
 def apply_timing(lines, shared):
@@ -568,12 +536,9 @@ def apply_timing(lines, shared):
 def setup(limit=0, show=True):
     """For a new computer: fetches every song in songs.json and applies the timing that was checked against the audio."""
     shared, checks_path = read(SHARED, None), DATA / "checks.json"
-    first = {v: i for i, v in enumerate(shared["playlist"])}
     cat = load_catalog()
-    cat["playlist"] = cat["playlist"] or shared["playlist"]
     write(CATALOG, cat)
-    todo = sorted(shared["songs"], key=lambda s: (s["id"] not in first, first.get(s["id"], 0), s.get("rank", 0)))
-    todo = [s for s in todo if s["id"] not in cat["songs"]][:limit or None]
+    todo = sorted((s for s in shared["songs"] if s["id"] not in cat["songs"]), key=lambda s: s.get("rank", 0))[:limit or None]
     print(f"{len(todo)} songs to fetch.", flush=True)
     local, done, skipped = threading.local(), [], []
 
@@ -604,12 +569,11 @@ def setup(limit=0, show=True):
         skipped.append(vid)
         print(f"[{len(done) + len(skipped)}/{len(todo)}] skipped: {title}", flush=True)
 
-    head = [s for s in todo if s["id"] in first]
     with ThreadPoolExecutor(5) as pool:
-        list(pool.map(one, head))
+        list(pool.map(one, todo[:12]))  # enough to start singing
         if show:
             webbrowser.open("http://localhost:8585")
-        list(pool.map(one, [s for s in todo if s["id"] not in first]))
+        list(pool.map(one, todo[12:]))
     print(f"Done: {len(done)} fetched, {len(skipped)} skipped. Run setup again to retry the skipped ones.")
 
 def other_lyrics(title, artist, dur, key=None):
@@ -641,7 +605,7 @@ def checked_lyrics(ja, hit, s):
     if s.get("alt"):  # the usual source failed the audio check for this song: never fall back to it
         return other_lyrics(title, artist, dur, s["key"]), "estimated"
     best = lyrics_for(ja, hit, None, title, artist, s["id"], dur)
-    if fingerprint(best[0]) != s["key"]:  # playlist and hand-added songs were searched under their plain names
+    if fingerprint(best[0]) != s["key"]:  # some songs were searched under their plain names
         for names in ((), ([title], [artist])):
             try:
                 other = lyrics(artist, title if names else title.split(" - ")[0], dur, *names)
@@ -700,8 +664,6 @@ if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "seeds":
         make_seeds()
-    elif cmd == "playlist":
-        from_playlist(YTMusic())
     elif cmd == "library":
         from_library(int(sys.argv[2]) if len(sys.argv) > 2 else 0)
     elif cmd == "setup":
@@ -713,9 +675,10 @@ if __name__ == "__main__":
         retry()
     elif cmd == "add" and len(sys.argv) > 2:
         vid = add(YTMusic(), sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else "")
-        cat = load_catalog()
-        cat["playlist"] += [vid] if vid not in cat["playlist"] else []
-        write(CATALOG, cat)
-        print(f'Added {cat["songs"][vid]["title"]}. Run verify.py to check its timing.')
+        song, checks = load_catalog()["songs"][vid], read(DATA / "checks.json", {})
+        # listed straight away; rev 0 makes verify.py check it on its next run
+        checks[vid] = {"ok": True, "status": "unchecked", "timing": song["timing"], "rev": 0}
+        write(DATA / "checks.json", checks)
+        print(f'Added {song["title"]}. Reload the page to see it.')
     else:
         print(__doc__)
