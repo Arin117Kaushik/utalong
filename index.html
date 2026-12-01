@@ -158,7 +158,7 @@ const added=new Set(store('added',[])), removed=new Set(store('removed',[]));
 const mine=()=>[...new Set([...cat.playlist,...added])].filter(i=>cat.songs[i]&&!removed.has(i));
 // the library only offers songs whose lyrics were confirmed against the audio (verify.py)
 const library=()=>Object.keys(cat.songs).filter(i=>checks[i]?.ok).sort((a,b)=>cat.songs[b].views-cat.songs[a].views);
-function note(id){const c=checks[id];if(c?.ok)return '';return c?'timing may be off':cat.songs[id].timing==='word'?'':'timing estimated'}
+function note(id){const c=checks[id];if(c?.ok)return c.status==='differs'?'timing not confirmed':'';return c?'timing may be off':cat.songs[id].timing==='word'?'':'timing estimated'}
 async function loadData(){
  const get=async f=>{const r=await fetch('data/'+f,{cache:'no-store'});if(!r.ok)throw 0;return r.json()};
  cat=await get('catalog.json');try{checks=await get('checks.json')}catch{}
@@ -185,7 +185,7 @@ function render(){
  }
  $('list').replaceChildren(frag);
  $('empty').hidden=shown.length>0;
- $('empty').textContent=q?`No songs match "${$('q').value}". Try an anime name or an artist.`:tab==='mine'?'Your playlist is empty. Open the anime library and press + on a song.':'No checked songs yet. Run build.py library, then verify.py run.';
+ $('empty').textContent=q?`No songs match "${$('q').value}". Try an anime name or an artist.`:tab==='mine'?'Your playlist is empty. Open the anime library and press + on a song.':'No songs here yet. If setup is still running, click this tab again in a minute.';
  $('tabs').children[0].textContent=`My playlist ${have.size}`;$('tabs').children[1].textContent=`Anime library ${library().length}`;
 }
 
@@ -308,11 +308,11 @@ addEventListener('keyup',e=>{if(e.code==='Space'&&!typing(e)&&!$('help').open)e.
 modes();setVolume(volume);
 (async()=>{
  try{await loadData()}
- catch{$('msg').textContent='No songs yet. Run: python build.py playlist';return}
+ catch{$('msg').textContent='No songs yet. Run setup.cmd, then reload this page.';return}
  render();
  const first=cat.songs[store('song')]?store('song'):mine()[0]||library()[0];
  if(mine().length===0)tab='lib';
- if(!first){$('msg').textContent='No songs yet. Run: python build.py playlist';return}
+ if(!first){$('msg').textContent='No songs yet. Run setup.cmd, then reload this page.';return}
  play(first,false);
  window.onYouTubeIframeAPIReady=()=>{player=new YT.Player('yt',{width:'100%',height:'100%',videoId:cur,playerVars:{playsinline:1,rel:0},events:{
   onReady:()=>{ready=true;setVolume(volume)},

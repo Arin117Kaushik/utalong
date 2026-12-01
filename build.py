@@ -4,9 +4,11 @@ build.py seeds            list openings and endings of the most popular anime (s
 build.py playlist         your Spotify playlist
 build.py library          every song in seed.txt and seeds.tsv (resumable)
 build.py add <link>       one YouTube link
-build.py readme           refresh the song list in README.md
+build.py setup            fetch every shared song with its checked timing (songs.json)
+build.py retry            try other lyrics for songs that failed the audio check
+build.py export           write songs.json and the song list in README.md
 """
-import base64, colorsys, difflib, io, json, re, sys, threading, time, unicodedata, zlib
+import base64, colorsys, difflib, hashlib, io, json, re, sys, threading, time, unicodedata, webbrowser, zlib
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import cutlet, requests
@@ -412,6 +414,19 @@ def match(en, ja, title, artist):
             return x, jhits
     raise LookupError("no upload matching both title and artist")
 
+def lyrics_for(ja, hit, jhits, title, artist, vid, dur):
+    """Searches under the Japanese names of the upload first, then under the names we were given."""
+    jhits = jhits or ja.search(f"{artist} {title}", filter="songs", limit=10)
+    j = next((x for x in jhits if x.get("videoId") == vid), None) or official(jhits, dur) or hit
+    names = credits(artist) + [a["name"] for x in (hit, j) if x for a in x["artists"]]
+    titles = [title.split(" - ")[0]] + [bare(x["title"]) for x in (hit, j) if x]
+    if j:
+        try:
+            return lyrics(j["artists"][0]["name"], j["title"], dur, titles, names)
+        except LookupError:
+            pass
+    return lyrics(artist, titles[0], dur, titles, names)
+
 def seeds():
     out, seen = [], set()
     manual = [[0, a, a, "", t, ar] for a, t, ar in
@@ -487,14 +502,7 @@ def from_library(limit=0):
                         failed[key] = "same recording as another entry"
                         write(FAILED, failed)
                     return
-            jhits = jhits or ja.search(f'{s["artist"]} {s["title"]}', filter="songs", limit=10)
-            j = next((x for x in jhits if x.get("videoId") == vid), None) or official(jhits, dur) or hit
-            names = credits(s["artist"]) + [a["name"] for a in hit["artists"] + j["artists"]]
-            titles = [s["title"], bare(hit["title"]), bare(j["title"])]
-            try:
-                lines, src = lyrics(j["artists"][0]["name"], j["title"], dur, titles, names)
-            except LookupError:
-                lines, src = lyrics(s["artist"], s["title"], dur, titles, names)
+            lines, src = lyrics_for(ja, hit, jhits, s["title"], s["artist"], vid, dur)
             store(en, vid, s["title"], s["artist"], dur, hit, lines, src, anime=s["anime"], en=s["en"], seed=key, rank=s["rank"])
             print(f'OK   {s["anime"]}: {s["title"]} ({src})', flush=True)
         except LookupError as e:
@@ -513,18 +521,137 @@ def from_library(limit=0):
         list(pool.map(one, todo))
     print(f"library: {len(load_catalog()['songs'])} songs")
 
-def readme():
-    """Song list in README.md: every song the player shows, A to Z, with its YouTube link."""
+# ---- sharing: songs.json holds the checked song list and timings (numbers only, never lyric text)
+SHARED = ROOT / "songs.json"
+
+def fingerprint(lines):
+    return hashlib.sha1("|".join(w[2] for l in lines for w in l["w"]).encode()).hexdigest()[:12]
+
+def export():
+    """Writes songs.json from the songs that passed the audio check, plus the playlist."""
     cat, checks = load_catalog(), read(DATA / "checks.json", {})
-    shown = {v: s for v, s in cat["songs"].items() if v in cat["playlist"] or checks.get(v, {}).get("ok")}
-    esc = lambda t: t.replace("|", "\\|").replace("[", "\\[").replace("]", "\\]")
-    rows = sorted(shown.items(), key=lambda kv: (norm(kv[1]["title"]), norm(kv[1]["artist"])))
-    table = [f"## Songs ({len(rows)})", "", "| Song | Artist | Anime |", "|---|---|---|"]
-    table += [f"| [{esc(s['title'])}](https://www.youtube.com/watch?v={v}) | {esc(s['artist'])} | {esc(s.get('anime', ''))} |" for v, s in rows]
+    out = []
+    for vid, s in cat["songs"].items():
+        c = checks.get(vid, {})
+        passed = bool(c.get("ok") and c.get("rev") == s["rev"])
+        if not passed and vid not in cat["playlist"]:
+            continue
+        lines = read(DATA / "lyrics" / f"{vid}.json", [])
+        keep = {k: s[k] for k in ("title", "artist", "anime", "en", "dur", "rank") if s.get(k)}
+        times = [round(x * 100) for l in lines for w in l["w"] for x in w[:2]]  # hundredths of a second
+        out.append({"id": vid, **keep, "timing": c.get("timing", s["timing"]), "status": c["status"] if passed else "unchecked",
+                    "key": fingerprint(lines), "t": times})
+    out.sort(key=lambda s: (s.get("rank", 0), s["id"]))
+    write(SHARED, {"playlist": [v for v in cat["playlist"] if v in cat["songs"]], "songs": out})
+    print(f"songs.json: {len(out)} songs, {SHARED.stat().st_size / 1e6:.1f} MB")
+
+def apply_timing(lines, shared):
+    """Puts the checked timings onto freshly fetched lyrics. False if the lyrics differ from the checked ones."""
+    found = [w for l in lines for w in l["w"]]
+    if len(found) * 2 != len(shared["t"]):
+        return False
+    for k, w in enumerate(found):
+        w[0], w[1] = shared["t"][2 * k] / 100, shared["t"][2 * k + 1] / 100
+    return True
+
+def setup(limit=0, show=True):
+    """For a new computer: fetches every song in songs.json and applies the timing that was checked against the audio."""
+    shared, checks_path = read(SHARED, None), DATA / "checks.json"
+    first = {v: i for i, v in enumerate(shared["playlist"])}
+    cat = load_catalog()
+    cat["playlist"] = cat["playlist"] or shared["playlist"]
+    write(CATALOG, cat)
+    todo = sorted(shared["songs"], key=lambda s: (s["id"] not in first, first.get(s["id"], 0), s.get("rank", 0)))
+    todo = [s for s in todo if s["id"] not in cat["songs"]][:limit or None]
+    print(f"{len(todo)} songs to fetch.", flush=True)
+    local, done, skipped = threading.local(), [], []
+
+    def one(s):
+        vid, title, artist, dur = s["id"], s["title"], s["artist"], s["dur"]
+        if not hasattr(local, "en"):
+            local.en, local.ja = YTMusic(), YTMusic(language="ja")
+        for attempt in range(3):
+            try:
+                hits = local.en.search(f"{artist} {title}", filter="songs", limit=10)
+                hit = next((x for x in hits if x.get("videoId") == vid), None)
+                lines, src = lyrics_for(local.ja, hit, None, title, artist, vid, dur)
+                exact = apply_timing(lines, s)
+                store(local.en, vid, title, artist, dur, hit, lines, src,
+                      **{k: s[k] for k in ("anime", "en", "rank") if k in s}, seed=f"{title}|{artist}")
+                with SAVE:
+                    checks = read(checks_path, {})
+                    checks[vid] = {"ok": True, "status": s["status"] if exact else "differs",
+                                   "timing": s["timing"] if exact else src, "rev": load_catalog()["songs"][vid]["rev"]}
+                    write(checks_path, checks)
+                done.append(vid)
+                print(f"[{len(done) + len(skipped)}/{len(todo)}] {title}", flush=True)
+                return
+            except LookupError:
+                break
+            except Exception:
+                time.sleep(5)
+        skipped.append(vid)
+        print(f"[{len(done) + len(skipped)}/{len(todo)}] skipped: {title}", flush=True)
+
+    head = [s for s in todo if s["id"] in first]
+    with ThreadPoolExecutor(5) as pool:
+        list(pool.map(one, head))
+        if show:
+            webbrowser.open("http://localhost:8585")
+        list(pool.map(one, [s for s in todo if s["id"] not in first]))
+    print(f"Done: {len(done)} fetched, {len(skipped)} skipped. Run setup again to retry the skipped ones.")
+
+def retry():
+    """Songs that failed the audio check get one more try with lyrics from another source (verify.py rechecks them)."""
+    cat, checks = load_catalog(), read(DATA / "checks.json", {})
+    for vid, s in cat["songs"].items():
+        if checks.get(vid, {}).get("status") != "rejected" or s.get("alt"):
+            continue
+        try:
+            found = get("https://lrclib.net/api/search", q=f'{s["artist"]} {s["title"]}')
+            found = [x for x in found if x.get("syncedLyrics") and abs((x.get("duration") or 0) - s["dur"]) <= 3
+                     and same_title(x.get("trackName", ""), s["title"])]
+            found.sort(key=lambda x: not JA.search(x["syncedLyrics"]))
+            if not found:
+                raise LookupError("no other lyrics")
+            with LOCK:
+                lines = []
+                for line in lrc_lines(found[0]["syncedLyrics"]):
+                    text, w = words(line)
+                    if w and not CREDIT.match(text):
+                        lines.append({"jp": text, "w": [[round(x["s"], 3), round(x["e"], 3), x["r"]] for x in w]})
+            if len(lines) < 8:
+                raise LookupError("too short")
+            with SAVE:
+                c = load_catalog()
+                write(DATA / "lyrics" / f"{vid}.json", lines)
+                c["songs"][vid].update(alt=True, timing="estimated", rev=int(time.time()))
+                write(CATALOG, c)
+            print(f"AGAIN {s['title']}", flush=True)
+        except Exception as e:
+            print(f"NONE  {s['title']}: {e}", flush=True)
+
+def readme():
+    """Song list at the end of README.md: everything in songs.json, A to Z, with its YouTube link."""
+    songs = read(SHARED, None)["songs"]
+    esc = lambda t: re.sub(r"([\\|\[\]*_<>`])", r"\\\1", t)
+    def key(s):  # Japanese titles are filed under how they are read
+        title = kk.romaji(s["title"]) if JA.search(s["title"]) else s["title"]
+        plain = unicodedata.normalize("NFKD", title).encode("ascii", "ignore").decode().lower()
+        return re.sub(r"^[^a-z0-9]+", "", plain) or "~"
+    groups = {}
+    for s in sorted(songs, key=lambda s: (key(s), s["artist"].lower())):
+        c = key(s)[0]
+        groups.setdefault(c.upper() if "a" <= c <= "z" else "0-9" if c.isdigit() else "Other", []).append(s)
+    out = [f"## All {len(songs)} songs, A to Z", "", "Click a letter to open it. Each song title links to YouTube.", ""]
+    for g in sorted(groups, key=lambda g: (g == "Other", g != "0-9", g)):
+        out += [f"<details><summary><b>{g}</b> ({len(groups[g])})</summary>", "", "| Song | Artist | Anime |", "|---|---|---|"]
+        out += [f"| [{esc(s['title'])}](https://youtu.be/{s['id']}) | {esc(s['artist'])} | {esc(s.get('anime', ''))} |" for s in groups[g]]
+        out += ["", "</details>", ""]
     path = ROOT / "README.md"
     head = path.read_text(encoding="utf-8").split("<!-- songs -->")[0].rstrip()
-    path.write_text(head + "\n\n<!-- songs -->\n" + "\n".join(table) + "\n", encoding="utf-8", newline="\n")
-    print(f"README.md lists {len(rows)} songs")
+    path.write_text(head + "\n\n<!-- songs -->\n" + "\n".join(out), encoding="utf-8", newline="\n")
+    print(f"README.md lists {len(songs)} songs, {path.stat().st_size // 1024} KB")
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
@@ -538,8 +665,13 @@ if __name__ == "__main__":
         from_playlist(YTMusic())
     elif cmd == "library":
         from_library(int(sys.argv[2]) if len(sys.argv) > 2 else 0)
-    elif cmd == "readme":
+    elif cmd == "setup":
+        setup(int(sys.argv[2]) if len(sys.argv) > 2 and sys.argv[2].isdigit() else 0, "--quiet" not in sys.argv)
+    elif cmd == "export":
+        export()
         readme()
+    elif cmd == "retry":
+        retry()
     elif cmd == "add" and len(sys.argv) > 2:
         vid = add(YTMusic(), sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else "")
         cat = load_catalog()

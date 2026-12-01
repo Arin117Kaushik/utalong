@@ -1,10 +1,10 @@
 """Serves the player on http://localhost:8585. Runs silently with pythonw at Windows login (see install.ps1)."""
-import sys
+import os, sys
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
-PORT = 8585
+PORT = int(os.environ.get("UTALONG_PORT", 8585))
 
 class Handler(SimpleHTTPRequestHandler):
     def send_head(self):
