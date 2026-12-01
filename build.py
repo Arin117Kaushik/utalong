@@ -302,6 +302,15 @@ def from_playlist(yt):
 
 BAD = re.compile(r"instrumental|karaoke|off vocal|remix|\blive\b|cover|tv.?size|english ver|piano|acoustic", re.I)
 
+def sounds_like(ja, q, hit, title):
+    """Same artist is not enough: the Japanese title, read aloud, must match the song we asked for."""
+    j = next((x for x in ja.search(q, filter="songs", limit=10) if x.get("videoId") == hit["videoId"]), None)
+    if not j:
+        return False
+    with LOCK:
+        said = letters(kk.romaji(j["title"]))
+    return difflib.SequenceMatcher(None, said, letters(title)).ratio() >= 0.6
+
 def from_library():
     en, ja = YTMusic(), YTMusic(language="ja")
     seeds = [[p.strip() for p in l.split("|")] for l in (ROOT / "seed.txt").read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")]
@@ -319,8 +328,10 @@ def from_library():
             hits = [x for x in en.search(q, filter="songs", limit=10) if x.get("videoId") and 80 <= (x.get("duration_seconds") or 0) <= 420
                     and (not BAD.search(x["title"]) or BAD.search(title))]
             mine = [x for x in hits if any(similar(a["name"], names) for a in x["artists"])]
-            hit = next((x for x in mine if similar(x["title"], [title])), None) or (mine or [None])[0] \
-                or next((x for x in hits if similar(x["title"], [title])), None)
+            hit = next((x for x in mine if similar(x["title"], [title])), None)
+            if not hit and mine and sounds_like(ja, q, mine[0], title):  # listed under a translated title
+                hit = mine[0]
+            hit = hit or next((x for x in hits if similar(x["title"], [title])), None)
             if not hit:
                 raise LookupError("no official upload")
             vid, dur = hit["videoId"], hit["duration_seconds"]
