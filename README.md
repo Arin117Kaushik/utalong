@@ -46,6 +46,7 @@ Likes and recent songs are saved in your own browser.
 | `X` | Slow the song to 0.75x or 0.5x |
 | Click an anime name | Show every song from that anime |
 | Scroll on the lyrics | Read ahead or back. They return to the song after 4 seconds |
+| `T` | Lyric tools: timing, speed, loop, size, Japanese, video |
 | `-` or `=` | Smaller or bigger lyrics |
 | `F` | Full screen |
 
