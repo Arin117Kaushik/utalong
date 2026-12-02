@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Utalong</string>
+    <string name="title_activity_main">Utalong</string>
+    <string name="package_name">com.utalong.app</string>
+    <string name="custom_url_scheme">com.utalong.app</string>
+</resources>

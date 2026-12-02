@@ -5,3 +5,11 @@ songs.js
 __pycache__/
 .venv/
 .app/
+app/node_modules/
+app/www/
+app/icon-preview.png
+app/android/local.properties
+app/android/.gradle/
+app/android/build/
+app/android/app/build/
+app/android/capacitor-cordova-android-plugins/build/

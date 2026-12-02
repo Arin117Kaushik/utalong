@@ -1,0 +1,18 @@
+{
+  "name": "utalong-app",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Android app around the Utalong player",
+  "scripts": {
+    "www": "node build-www.mjs",
+    "test": "node test-engine.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/app": "^9.0.2",
+    "@capacitor/cli": "^9.0.0",
+    "@capacitor/core": "^9.0.0",
+    "kuromoji": "^0.1.2",
+    "wanakana": "^5.3.1"
+  }
+}

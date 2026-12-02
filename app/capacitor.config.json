@@ -1,0 +1,17 @@
+{
+  "appId": "com.utalong.app",
+  "appName": "Utalong",
+  "webDir": "www",
+  "backgroundColor": "#0b0b0d",
+  "android": {
+    "allowMixedContent": true
+  },
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": false
+    }
+  },
+  "server": {
+    "androidScheme": "http"
+  }
+}

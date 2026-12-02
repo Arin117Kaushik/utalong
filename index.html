@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Utalong</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- Figtree: closest free face to the Circular used for Spotify lyrics; Apple devices get SF Pro -->
@@ -19,11 +19,11 @@ button:hover{background:#ffffff17}button:active{background:#ffffff2b}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 
-aside{position:fixed;inset:0 auto var(--bar) 0;width:var(--side);display:flex;flex-direction:column;gap:10px;padding:16px 12px 12px;background:#0000006b;transition:translate .3s,visibility .3s}
+aside{position:fixed;inset:0 auto var(--bar) 0;width:var(--side);display:flex;flex-direction:column;gap:10px;padding:calc(16px + env(safe-area-inset-top,0px)) 12px 12px;background:#0000006b;transition:translate .3s,visibility .3s}
 .noside aside{translate:-100%;visibility:hidden}
 h1{font-size:20px;font-weight:900;padding:0 8px;line-height:36px}
 /* one toggle: on the panel's edge while it is open, in the corner while it is hidden */
-#songs{position:fixed;top:14px;left:calc(var(--side) - 52px);z-index:4;transition:left .3s}
+#songs{position:fixed;top:calc(14px + env(safe-area-inset-top,0px));left:calc(var(--side) - 52px);z-index:4;transition:left .3s}
 .noside #songs{left:12px}
 #q{width:100%;height:44px;border-radius:8px;border:1px solid #ffffff26;background:#ffffff14;padding:0 14px}
 #q::placeholder{color:var(--soft)}
@@ -96,11 +96,11 @@ main{position:fixed;inset:0 0 var(--bar) var(--side);overflow:hidden;mask-image:
 .gap svg{width:1.05em;height:1.05em;color:#fff;opacity:.28;transition:opacity .3s}
 .gap.on svg{filter:drop-shadow(0 0 .25em hsl(var(--h) 95% 72% / .6))}
 .free .gap{opacity:.75}
-#clock{position:fixed;top:18px;right:22px;font-size:18px;font-weight:800;letter-spacing:-.015em;font-variant-numeric:tabular-nums;color:#ffffff80;pointer-events:none}
+#clock{position:fixed;top:calc(18px + env(safe-area-inset-top,0px));right:22px;font-size:18px;font-weight:800;letter-spacing:-.015em;font-variant-numeric:tabular-nums;color:#ffffff80;pointer-events:none}
 #clock small{font-size:.65em;margin-left:.3em}
 #msg{position:absolute;top:42%;width:100%;text-align:center;padding:0 24px;font-weight:700}
 
-footer{position:fixed;inset:auto 0 0;height:var(--bar);display:grid;grid-template-columns:minmax(0,1fr) clamp(300px,44vw,520px) minmax(0,1fr);align-items:center;gap:16px;padding:0 16px;background:#000000c7}
+footer{position:fixed;inset:auto 0 0;height:var(--bar);display:grid;grid-template-columns:minmax(0,1fr) clamp(300px,44vw,520px) minmax(0,1fr);align-items:center;gap:16px;padding:0 16px env(safe-area-inset-bottom,0px);background:#000000c7}
 #now{display:flex;align-items:center;gap:12px;min-width:0}
 #art{width:60px;height:60px;border-radius:6px;object-fit:cover;background:#ffffff14}
 #now div{min-width:0;white-space:nowrap;overflow:hidden}
@@ -221,7 +221,7 @@ const I={play:'M7 4.5v15l13-7.5z',pause:'M6 4h4.5v16H6zM13.5 4H18v16h-4.5z',prev
  one:'M7 6h10v-3l5 4-5 4V8H7v3H5V8a2 2 0 0 1 2-2zm10 12H7v3l-5-4 5-4v3h10v-3h2v3a2 2 0 0 1-2 2zM11 10h2.5v5H12v-3.5h-1z',
  list:'M4 5h16v2H4zM4 11h16v2H4zM4 17h16v2H4z',back:'M15.4 7.4 14 6l-6 6 6 6 1.4-1.4-4.6-4.6z',vol:'M4 9v6h4l5 5V4L8 9zm12-1.5v9a5 5 0 0 0 0-9z',muted:'M4 9v6h4l5 5V4L8 9zm11.3 0L17 10.7 18.7 9 20 10.3 18.3 12l1.7 1.7-1.3 1.3-1.7-1.7-1.7 1.7-1.3-1.3 1.7-1.7-1.7-1.7z',
  full:'M4 4h6v2H6v4H4zm10 0h6v6h-2V6h-4zM4 14h2v4h4v2H4zm14 0h2v6h-6v-2h4z',
- note:'<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M17.5 12.6 41.5 7v7.4L17.5 20z"/><path fill="currentColor" d="M16 12h3.4v22H16zM38.6 7H42v21h-3.4z"/><ellipse fill="currentColor" cx="12.4" cy="35.6" rx="6.6" ry="5" transform="rotate(-24 12.4 35.6)"/><ellipse fill="currentColor" cx="35" cy="29.6" rx="6.6" ry="5" transform="rotate(-24 35 29.6)"/></svg>',
+ note:'<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M16 12.95 42 6.88v7.4L16 20.35z"/><path fill="currentColor" d="M16 14h3.4v20H16zM38.6 10H42v18h-3.4z"/><ellipse fill="currentColor" cx="12.4" cy="35.6" rx="6.6" ry="5" transform="rotate(-24 12.4 35.6)"/><ellipse fill="currentColor" cx="35" cy="29.6" rx="6.6" ry="5" transform="rotate(-24 35 29.6)"/></svg>',
  tv:'M3 5h18v14H3zm2 2v10h14V7zm5 1.5 6 3.5-6 3.5z',
  tune:'M3 17v2h6v-2H3zM3 5v2h10V5H3zm10 16v-2h8v-2h-8v-2h-2v6h2zM7 9v2H3v2h4v2h2V9H7zm14 4v-2H11v2h10zm-6-4h2V7h4V5h-4V3h-2v6z',
  heart:'M12 20.5 4.3 12.9a5 5 0 0 1 7.1-7.1l.6.6.6-.6a5 5 0 0 1 7.1 7.1z'};
@@ -236,7 +236,11 @@ let size=SIZES.includes(store('size',1))?store('size',1):1, recent=store('recent
 // the library only offers songs whose lyrics were confirmed against the audio (verify.py)
 const library=()=>Object.keys(cat.songs).filter(i=>checks[i]?.ok).sort((a,b)=>cat.songs[b].views-cat.songs[a].views);
 function note(id){const c=checks[id];if(c?.ok)return c.status==='differs'?'timing not confirmed':c.status==='unchecked'?'timing not checked':'';return c?'timing may be off':cat.songs[id].timing==='word'?'':'timing estimated'}
+const APP=!!(window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform());
+if(APP)document.documentElement.classList.add('app');
 async function loadData(){
+ if(APP){if(!window.AppData)await new Promise((ok,no)=>{const s=document.createElement('script');s.src='app.js';s.onload=ok;s.onerror=no;document.head.append(s)});
+  ({cat,checks}=await AppData.catalog());return}
  const get=async f=>{const r=await fetch('data/'+f,{cache:'no-store'});if(!r.ok)throw 0;return r.json()};
  cat=await get('catalog.json');try{checks=await get('checks.json')}catch{}
 }
@@ -299,12 +303,12 @@ async function play(id,autoplay){
  const s=cat.songs[id];if(!s)return;
  const me=++token;cur=id;starting=autoplay;tries=0;loop=-1;loopUI();keep('song',id);active=-2;gapAt=-1;gaps=[];last=0;lines=[];$('track').replaceChildren();held=0;$('scroll').classList.remove('free');$('scroll').scrollTop=0;$('msg').textContent='Loading lyrics…';
  offset=+localStorage['off2:'+id]||0;showOff();odd=0;
- document.documentElement.style.setProperty('--h',s.hue);backdrop(s.art);
+ document.documentElement.style.setProperty('--h',s.hue);backdrop(s.art);if(APP)AppData.hue(id).then(h=>{if(h!=null&&cur===id)document.documentElement.style.setProperty('--h',h)});
  $('art').src=s.art;$('ntitle').textContent=s.title;$('nartist').replaceChildren();credit($('nartist'),s);likeUI();document.title=s.title+' | Utalong';
  for(const li of $('list').children)li.setAttribute('aria-current',li.dataset.id===id);
  if(ready)player[autoplay?'loadVideoById':'cueVideoById'](id);
  try{
-  const r=await fetch(`data/lyrics/${id}.json`);if(!r.ok)throw 0;const data=await r.json();if(me!==token)return;
+  let data;if(APP)data=await AppData.lyrics(id);else{const r=await fetch(`data/lyrics/${id}.json`);if(!r.ok)throw 0;data=await r.json()}if(me!==token)return;
   lines=data.map(l=>{const el=document.createElement('button');el.className='line';const words=l.w.map(([a,b,t],k)=>{
     const w=document.createElement('span');w.className='w';w.textContent=t;if(k)el.append(' ');el.append(w);return{el:w,s:a,e:b,p:-1}});
    const jp=document.createElement('div');jp.className='jp';jp.lang='ja';jp.textContent=l.jp;el.append(jp);
@@ -312,7 +316,7 @@ async function play(id,autoplay){
    $('track').append(el);return{el,words,s:words[0].s,e:Math.max(...words.map(w=>w.e))}});
   buildGaps(s.dur);
   $('msg').textContent='';soften();centre();
- }catch{if(me===token)$('msg').textContent='Could not load these lyrics. Run python build.py again, then reload.'}
+ }catch{if(me===token)$('msg').textContent=''+(APP?"Could not fetch these lyrics. Check the connection, then pick the song again.":'Could not load these lyrics. Run python build.py again, then reload.')}
 }
 function step(dir,auto){
  const q=queue?.includes(cur)?queue:library();if(!q.length)return;
@@ -454,9 +458,9 @@ addEventListener('keyup',e=>{if(e.code==='Space'&&!typing(e)&&!$('help').open)e.
 
 // ---- share the Liked list: a link that adds the same songs to anyone's own Utalong
 async function shareLiked(){
- const link=location.origin+'/#liked='+[...liked].join(',');
+ const link=(APP?'':location.origin+'/#')+'liked='+[...liked].join(','); // in the app it is text to paste into search
  try{await navigator.clipboard.writeText(link);$('share').textContent='Link copied';setTimeout(()=>$('share').textContent='Share list',2000)}
- catch{prompt('Copy this link and send it to a friend',link)}}
+ catch{prompt('Copy this and send it to a friend',link)}}
 function importLiked(text){
  const m=/liked=([\w,-]+)/.exec(text||'');if(!m)return false;
  const ids=[...new Set(m[1].split(',').filter(i=>checks[i]?.ok&&cat.songs[i]))], fresh=ids.filter(i=>!liked.has(i)), total=m[1].split(',').length;
@@ -471,6 +475,11 @@ addEventListener('hashchange',()=>importLiked(location.hash));
 // ---- lyric tools panel
 function tools(open=$('tools').hidden){$('tools').hidden=!open;$('toolsb').setAttribute('aria-expanded',open)}
 addEventListener('pointerdown',e=>{if(!$('tools').hidden&&!e.target.closest('#tools,#toolsb'))tools(false)});
+
+// ---- phone: the back button closes what is open before it leaves the app
+if(APP)Capacitor.Plugins.App.addListener('backButton',()=>{
+ if($('help').open)$('help').close();else if($('inbox').open)$('inbox').close();else if(!$('tools').hidden)tools(false);
+ else if(narrow.matches&&$('side').classList.contains('open'))side();else Capacitor.Plugins.App.minimizeApp()});
 
 // ---- clock, 12 hour
 function clockNow(){const [time,half]=new Date().toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'}).split(/\s/);

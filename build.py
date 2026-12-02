@@ -25,6 +25,8 @@ CREDIT = re.compile(r"^\s*(词|詞|曲|编|編|作|制|歌|唱|Lyric|Music|Compo
 kk = cutlet.Cutlet()
 kk.use_foreign_spelling = False
 
+META = threading.local()  # which lyric sources the last lookup used, so another app can ask them directly
+
 class Busy(Exception):
     """A lyric service asked us to slow down: try this song again on a later run."""
 
@@ -152,7 +154,7 @@ def netease(artist, title, dur, titles=(), artists=()):
     for s in songs[:4]:
         r = get("https://music.163.com/api/song/lyric/v1", id=s["id"], lv=0, yv=0, rv=0, yrv=0, tv=0, cp="false")
         d = {k: r.get(k, {}).get("lyric", "") for k in ("lrc", "yrc", "romalrc", "yromalrc")}
-        d["name"], d["artist"] = s["name"], s["artists"][0]["name"]
+        d["name"], d["artist"], d["id"] = s["name"], s["artists"][0]["name"], s["id"]
         if not parse_lrc(d["lrc"]) and not d["yrc"]:
             continue
         if not best or (bool(d["yrc"]), bool(d["romalrc"])) > (bool(best["yrc"]), bool(best["romalrc"])):
@@ -176,7 +178,10 @@ def kugou(ne, dur):
                 continue  # wrong song or wrong language version
             roma = any(u[3] for l in lines for u in l)
             if roma:
+                META.kg = {"q": q, "id": x["id"], "ak": x["accesskey"], "dur": int(dur * 1000)}
                 return lines, True
+            if not found:
+                META.kg = {"q": q, "id": x["id"], "ak": x["accesskey"], "dur": int(dur * 1000)}
             found = found or lines
     return found, False
 
@@ -213,7 +218,7 @@ def words(line):
             else:
                 out.append([a, b, r.surface, True])
             first = False
-    res = [{"s": times[a][0], "e": times[b - 1][1], "r": r.strip(), "ja": j} for a, b, r, j in out if r.strip()]
+    res = [{"s": times[a][0], "e": times[b - 1][1], "r": r.strip(), "ja": j, "a": a, "b": b} for a, b, r, j in out if r.strip()]
     return text.strip(), res
 
 def humanise(lines, human):
@@ -241,7 +246,9 @@ def humanise(lines, human):
 
 def lyrics(artist, title, dur, titles=(), artists=()):
     """Timed romaji lines for a song, and whether word timing is real ("word") or "estimated"."""
+    META.kg = META.lr = None
     ne = netease(artist, title, dur, titles, artists)
+    META.ne = ne.get("id") if ne else None
     klines, kroma = kugou(ne, dur) if ne else (None, False)
     if klines and kroma:
         raw, src = klines, "word"
@@ -258,17 +265,18 @@ def lyrics(artist, title, dur, titles=(), artists=()):
             # prefer the Japanese-script upload: its readings can be generated, romanised ones vary
             found.sort(key=lambda x: not JA.search(x["syncedLyrics"]))
             lrc = found[0]["syncedLyrics"] if found else None
+            META.lr = found[0]["id"] if found else None
         if not lrc:
             raise LookupError("no timed lyrics")
         with LOCK:
             raw, src = lrc_lines(lrc), "estimated"
     with LOCK:  # the Japanese tokenizer is shared between threads
         lines = []
-        for line in raw:
+        for k, line in enumerate(raw):
             text, w = words(line)
             if not w or CREDIT.match(text) or (w[0]["s"] < 20 and " - " in text and title.lower() in text.lower()):
                 continue
-            lines.append({"jp": text, "w": w})
+            lines.append({"jp": text, "w": w, "k": k})
         if kroma:
             human = " ".join(u[3] for l in klines for u in l)
         else:
@@ -279,6 +287,7 @@ def lyrics(artist, title, dur, titles=(), artists=()):
     if len(JA.findall("".join(l["jp"] for l in lines))) and not re.search(r"[぀-ヿ]", "".join(l["jp"] for l in lines)):
         raise LookupError("lyrics are Chinese, not Japanese")
     lines.sort(key=lambda l: l["w"][0]["s"])
+    META.sp = [[l["k"]] + [x for w in l["w"] for x in (w["a"], w["b"])] for l in lines]  # where each word sits in its source line
     return [{"jp": l["jp"], "w": [[round(w["s"], 3), round(max(w["s"], w["e"]), 3), w["r"]] for w in l["w"]]} for l in lines], src
 
 # ---- storage: data/catalog.json (index), data/lyrics/<id>.json, data/art/<id>.jpg
@@ -520,7 +529,7 @@ def export():
         if not (c.get("ok") and c.get("rev") == s["rev"]):
             continue
         lines = read(DATA / "lyrics" / f"{vid}.json", [])
-        keep = {k: s[k] for k in ("title", "artist", "anime", "en", "dur", "rank", "alt", "ja", "theme") if s.get(k)}
+        keep = {k: s[k] for k in ("title", "artist", "anime", "en", "dur", "rank", "alt", "ja", "theme", "views") if s.get(k)}
         times = [round(x * 100) for l in lines for w in l["w"] for x in w[:2]]  # hundredths of a second
         out.append({"id": vid, **keep, "timing": c.get("timing", s["timing"]), "status": c["status"],
                     "key": fingerprint(lines), "h": "".join(tag(w[2]) for l in lines for w in l["w"]), "t": times})
@@ -613,14 +622,16 @@ def other_lyrics(title, artist, dur, key=None):
     found.sort(key=lambda x: not JA.search(x["syncedLyrics"]))
     first = None
     for x in found:
-        lines = []
+        lines, sp = [], []
         with LOCK:
-            for line in lrc_lines(x["syncedLyrics"]):
+            for k, line in enumerate(lrc_lines(x["syncedLyrics"])):
                 text, w = words(line)
                 if w and not CREDIT.match(text):
                     lines.append({"jp": text, "w": [[round(v["s"], 3), round(v["e"], 3), v["r"]] for v in w]})
+                    sp.append([k] + [n for v in w for n in (v["a"], v["b"])])
         if len(lines) < 8:
             continue
+        META.sp, META.lr, META.ne, META.kg = sp, x["id"], None, None
         if key is None or fingerprint(lines) == key:
             return lines
         first = first or lines
