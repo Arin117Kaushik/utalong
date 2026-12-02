@@ -13,7 +13,7 @@ public class MainActivity extends BridgeActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
-        requestPermissions(new String[] { "android.permission.POST_NOTIFICATIONS" }, 1);
+        if (android.os.Build.VERSION.SDK_INT >= 33) requestPermissions(new String[] { "android.permission.POST_NOTIFICATIONS" }, 1);
         startForegroundService(new Intent(this, KeepAlive.class));
     }
 

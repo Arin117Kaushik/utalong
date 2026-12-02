@@ -15,7 +15,8 @@ public class KeepAlive extends Service {
         NotificationManager nm = getSystemService(NotificationManager.class);
         nm.createNotificationChannel(new NotificationChannel("play", "Playing", NotificationManager.IMPORTANCE_LOW));
         Notification n = new Notification.Builder(this, "play").setSmallIcon(R.mipmap.ic_launcher).setContentTitle("Utalong").setContentText("Playing").setOngoing(true).build();
-        startForeground(1, n, ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PLAYBACK);
+        if (android.os.Build.VERSION.SDK_INT >= 29) startForeground(1, n, ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PLAYBACK);
+        else startForeground(1, n);
         return START_STICKY;
     }
 
