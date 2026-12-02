@@ -6,7 +6,7 @@ const out = path.join(import.meta.dirname, "www");
 fs.rmSync(out, { recursive: true, force: true });
 fs.mkdirSync(path.join(out, "vendor"), { recursive: true });
 const copy = (from, to) => fs.cpSync(from, path.join(out, to), { recursive: true });
-for (const f of ["index.html", "engine.js", "app.js", "home.js", "songs.json"]) copy(path.join(root, f), f);
+for (const f of ["index.html", "engine.js", "app.js", "home.js", "now.js", "songs.json"]) copy(path.join(root, f), f);
 // Android unpacks and renames *.gz assets, so the dictionary ships as .dz and kuromoji is told to ask for that
 fs.writeFileSync(path.join(out, "vendor/kuromoji.js"), fs.readFileSync(path.join(import.meta.dirname, "node_modules/kuromoji/build/kuromoji.js"), "utf8").replaceAll(".dat.gz", ".dat.dz"));
 copy(path.join(import.meta.dirname, "node_modules/wanakana/wanakana.min.js"), "vendor/wanakana.min.js");

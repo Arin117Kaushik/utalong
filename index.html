@@ -241,7 +241,8 @@ if(APP)document.documentElement.classList.add('app');
 async function loadData(){
  if(APP){if(!window.AppData)await new Promise((ok,no)=>{const s=document.createElement('script');s.src='app.js';s.onload=ok;s.onerror=no;document.head.append(s)});
   ({cat,checks}=await AppData.catalog());
-  if(!window.Home)await new Promise(ok=>{const s=document.createElement('script');s.src='home.js';s.onload=ok;s.onerror=ok;document.head.append(s)});return}
+  if(!window.Home)await new Promise(ok=>{const s=document.createElement('script');s.src='home.js';s.onload=ok;s.onerror=ok;document.head.append(s)});
+  if(!window.Now)await new Promise(ok=>{const s=document.createElement('script');s.src='now.js';s.onload=ok;s.onerror=ok;document.head.append(s)});return}
  const get=async f=>{const r=await fetch('data/'+f,{cache:'no-store'});if(!r.ok)throw 0;return r.json()};
  cat=await get('catalog.json');try{checks=await get('checks.json')}catch{}
 }
@@ -281,7 +282,7 @@ function render(){
   const info=document.createElement('div'),t=document.createElement('span'),m=document.createElement('small');info.className='info';
   t.textContent=s.title;credit(m,s,note(id));info.append(t,m);
   // next and previous stay inside a liked, recent or anime list; otherwise they run through everything
-  pick.onclick=()=>{queue=!q&&(anime||view!=='all')?shown:null;play(id,true);if($('side').classList.contains('open'))side()};
+  pick.onclick=()=>{queue=!q&&(anime||view!=='all')?shown:null;play(id,true);if($('side').classList.contains('open'))side();if(APP&&window.Now)Now.open(q?'Search':anime?anime.label:view==='liked'?'Liked songs':view==='recent'?'Recent':'Your library')};
   like.className='like';like.innerHTML=svg(I.heart);heart(like,id,s.title);like.onclick=()=>toggleLike(id);
   li.append(pick,img,info,like);frag.append(li);
  }
@@ -487,7 +488,7 @@ if(APP&&Capacitor.Plugins.MediaControl)Capacitor.Plugins.MediaControl.addListene
 // ---- phone: the back button closes what is open before it leaves the app
 if(APP&&Capacitor.Plugins.App)Capacitor.Plugins.App.addListener('backButton',()=>{
  if($('help').open)$('help').close();else if($('inbox').open)$('inbox').close();else if(!$('tools').hidden)tools(false);
- else if(narrow.matches&&$('side').classList.contains('open'))side();else if(window.Home&&!Home.shown())Home.show();else Capacitor.Plugins.App.minimizeApp()});
+ else if(narrow.matches&&$('side').classList.contains('open'))side();else if(window.Now&&Now.state()!=='home')Now.back();else Capacitor.Plugins.App.minimizeApp()});
 
 // ---- clock, 12 hour
 function clockNow(){const [time,half]=new Date().toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'}).split(/\s/);

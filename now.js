@@ -1,0 +1,188 @@
+// Phone player screens, loaded only by the Android app:
+//   mini player on the home screen -> Now Playing (cover, controls, lyrics card) -> full-screen lyrics.
+// It drives the same player and functions as the desktop page; it only adds screens.
+(function () {
+  const css = `
+html.app{--bar:0px;--mini:calc(72px + env(safe-area-inset-bottom,0px));--lyrtop:calc(68px + env(safe-area-inset-top,0px));--lyrbot:calc(138px + env(safe-area-inset-bottom,0px));--mh:calc(100dvh - var(--lyrtop) - var(--lyrbot))}
+html.app footer,html.app #clock,html.app #dim{display:none}
+html.app #songs{display:none;z-index:21}
+html.app aside.open~#songs{display:grid}
+html.app aside{z-index:20}
+html.app #home{bottom:0;padding-bottom:calc(var(--mini) + 24px)}
+html.app #tools{z-index:30;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));width:auto;translate:none}
+
+/* mini player */
+#mini{position:fixed;left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom,0px));z-index:7;display:flex;align-items:center;gap:10px;height:56px;padding:0 6px 0 8px;overflow:hidden;border-radius:8px;background:hsl(var(--h) 38% 22%);color:#fff;cursor:pointer}
+body.np #mini,body.lyr #mini{visibility:hidden}
+#mini .cv{width:40px;height:40px;overflow:hidden;border-radius:4px;flex:none;background:#1d1d22}
+#mini .cv img{display:block;width:100%;height:100%;object-fit:cover;scale:1.34}
+#mini .t{flex:1;min-width:0}
+#mini .t b,#mini .t span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#mini .t b{font-size:14px;line-height:1.3}
+#mini .t span{font-size:12px;color:var(--soft)}
+#mini .ic{color:#fff}
+#mini .ic svg{width:26px;height:26px;fill:currentColor}
+#mini .bar{position:absolute;left:8px;right:8px;bottom:0;height:2px;border-radius:1px;background:#ffffff40}
+#mini .bar i{display:block;height:100%;width:var(--pct,0%);background:#fff}
+
+/* shared bits */
+.npbtns{display:flex;align-items:center;justify-content:space-between}
+.npbtns .ic{width:48px;height:48px;color:#fff}
+.npbtns .ic svg{width:26px;height:26px;fill:currentColor}
+.npbtns .ic[aria-pressed=false]{color:#ffffffb8}
+.npbtns .ic[aria-pressed=true]{color:var(--accent)}
+.npbtns .play{width:64px;height:64px;border-radius:50%;background:#fff;color:#111!important}
+.npbtns .play svg{width:30px;height:30px}
+.npbtns .play:active{background:#e8e8e8}
+.seekw input{display:block;width:100%;height:28px;margin:0;background:none;-webkit-appearance:none;appearance:none}
+.seekw input::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:linear-gradient(90deg,#fff var(--pct,0%),#ffffff4d var(--pct,0%))}
+.seekw input::-webkit-slider-thumb{-webkit-appearance:none;width:12px;height:12px;margin-top:-4px;border-radius:50%;background:#fff}
+.seekw .times{display:flex;justify-content:space-between;margin-top:2px;font-size:12px;color:var(--soft);font-variant-numeric:tabular-nums}
+
+/* now playing */
+#np{position:fixed;inset:0;z-index:8;display:flex;flex-direction:column;background:linear-gradient(hsl(var(--h) 46% 26%),hsl(var(--h) 50% 12%) 70%);color:#fff;transform:translateY(100%);visibility:hidden;transition:transform .4s cubic-bezier(.22,1,.36,1),visibility 0s .4s}
+body.np #np{transform:none;visibility:visible;transition:transform .4s cubic-bezier(.22,1,.36,1),visibility 0s}
+#np .nptop{display:flex;align-items:center;justify-content:space-between;padding:calc(8px + env(safe-area-inset-top,0px)) 8px 4px;flex:none}
+#np .nptop .ic{width:48px;height:48px;color:#fff}
+#np .nptop svg,#lyrbar svg{width:28px;height:28px;fill:currentColor}
+#np .from{text-align:center;min-width:0}
+#np .from small{display:block;font-size:11px;letter-spacing:.08em;color:var(--soft)}
+#np .from b{display:block;overflow:hidden;font-size:14px;text-overflow:ellipsis;white-space:nowrap}
+#np .sp{width:48px}
+#np .npscroll{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:8px 24px calc(28px + env(safe-area-inset-bottom,0px));scrollbar-width:none}
+#np .npscroll::-webkit-scrollbar{display:none}
+#np .npart{width:100%;max-width:56vh;aspect-ratio:1;margin:0 auto;overflow:hidden;border-radius:8px;background:#1d1d22;box-shadow:0 12px 32px #00000066}
+#np .npart img{display:block;width:100%;height:100%;object-fit:cover;scale:1.34}
+#np .npsnip{min-height:2.5em;margin:18px 0 10px;font-size:18px;font-weight:800;line-height:1.25;color:#fff}
+#np .npmeta{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px}
+#np .npmeta>div{min-width:0}
+#np .npmeta b,#np .npmeta span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#np .npmeta b{font-size:22px;font-weight:800;line-height:1.25}
+#np .npmeta span{font-size:16px;color:var(--soft)}
+#np .npmeta .like{color:#fff}
+#np .npmeta .like[aria-pressed=true]{color:var(--accent)}
+#np .npmeta .like svg{width:28px;height:28px}
+#np .npbtns{margin-top:6px}
+#np .npcard{display:block;width:100%;margin-top:28px;padding:16px 18px 20px;border-radius:12px;background:hsl(var(--h) 44% 34%);color:#fff;text-align:left}
+#np .npcard:active{background:hsl(var(--h) 44% 30%)}
+#np .cardh{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+#np .cardh b{font-size:16px}
+#np .cardh svg{width:22px;height:22px;fill:currentColor}
+#np .cardl span{display:block;margin:2px 0;font-size:19px;font-weight:800;line-height:1.3;color:#ffffff8c}
+#np .cardl span.on{color:#fff}
+#np .cardl .none{font-size:15px;font-weight:500}
+
+/* full-screen lyrics */
+#lyrbg{position:fixed;inset:0;z-index:9;background:linear-gradient(hsl(var(--h) 46% 26%),hsl(var(--h) 50% 14%));display:none}
+body.lyr #lyrbg{display:block}
+html.app main{display:none}
+html.app body.lyr main{display:block;z-index:10;inset:var(--lyrtop) 0 var(--lyrbot) 0}
+html.app #track{width:calc(100% - 44px);padding:calc(var(--mh)*.4) 0 calc(var(--mh)*.6)}
+html.app .line{text-align:left;transform-origin:left center;padding:.28em 0;font-size:calc(clamp(30px,8.6vw,38px)*var(--fs));line-height:1.16;opacity:.8;transform:scale(.9);filter:none!important}
+html.app .line.on{opacity:1;transform:scale(1)}
+html.app .gap{justify-content:flex-start;padding:.28em 0;font-size:calc(clamp(30px,8.6vw,38px)*var(--fs));transform-origin:left center}
+#lyrbar,#lyrctl{position:fixed;left:0;right:0;z-index:11;display:none;color:#fff}
+body.lyr #lyrbar{display:flex}
+body.lyr #lyrctl{display:block}
+#lyrbar{top:0;align-items:center;justify-content:space-between;height:var(--lyrtop);padding:env(safe-area-inset-top,0px) 8px 0;background:linear-gradient(hsl(var(--h) 46% 26%) 70%,#0000)}
+#lyrbar .ic{width:48px;height:48px;color:#fff}
+#lyrbar .lt{min-width:0;text-align:center}
+#lyrbar .lt b,#lyrbar .lt span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#lyrbar .lt b{font-size:15px}
+#lyrbar .lt span{font-size:13px;color:var(--soft)}
+#lyrctl{bottom:0;height:var(--lyrbot);padding:20px 24px calc(10px + env(safe-area-inset-bottom,0px));background:linear-gradient(#0000,hsl(var(--h) 50% 14%) 30%)}
+#lyrctl .npbtns{justify-content:center;gap:24px;margin-top:2px}`;
+  document.head.append(Object.assign(document.createElement("style"), { textContent: css }));
+
+  const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+  const btn = (cls, label, d) => { const b = el("button", cls); b.setAttribute("aria-label", label); b.innerHTML = svg(d); return b; };
+  const CHEV = "M7.4 8.6 12 13.2l4.6-4.6L18 10l-6 6-6-6z";
+  const EXPAND = "M14 4h6v6h-2V7.4l-4.3 4.3-1.4-1.4L16.6 6H14zM10 20H4v-6h2v2.6l4.3-4.3 1.4 1.4L7.4 18H10z";
+  const cls = (c, on) => document.body.classList.toggle(c, on);
+  const dur = () => (ready && player.getDuration()) || (cat.songs[cur] && cat.songs[cur].dur) || 0;
+  let src = "Your library", drag = false;
+
+  // a seek bar and a row of buttons, built twice: on Now Playing and on the lyrics screen
+  function seekbar() {
+    const w = el("div", "seekw"), r = el("input"), t = el("div", "times"), a = el("span", "", "0:00"), b = el("span", "", "0:00");
+    r.type = "range"; r.min = 0; r.max = 1000; r.value = 0; r.setAttribute("aria-label", "Seek"); t.append(a, b); w.append(r, t);
+    r.oninput = () => { drag = true; r.style.setProperty("--pct", r.value / 10 + "%"); a.textContent = clock(r.value / 1000 * dur()); };
+    r.onchange = () => { unloop(); jump(r.value / 1000 * dur()); drag = false; };
+    return { w, r, a, b };
+  }
+  function controls(short) {
+    const row = el("div", "npbtns"), sh = btn("ic", "Shuffle", I.shuffle), pv = btn("ic", "Previous song", I.prev), pl = btn("ic play", "Play", I.play), nx = btn("ic", "Next song", I.next), rp = btn("ic", "Repeat", I.repeat);
+    sh.onclick = doShuffle; pv.onclick = back; pl.onclick = toggle; nx.onclick = () => step(1); rp.onclick = doRepeat;
+    row.append(...(short ? [pv, pl, nx] : [sh, pv, pl, nx, rp]));
+    return { row, sh, pl, rp };
+  }
+
+  // ---- Now Playing
+  const np = el("div"); np.id = "np"; np.setAttribute("role", "dialog"); np.setAttribute("aria-label", "Now playing");
+  const down = btn("ic", "Close player", CHEV), fromB = el("b"), from = el("div", "from"), top = el("div", "nptop");
+  from.append(el("small", "", "PLAYING FROM"), fromB); top.append(down, from, el("span", "sp"));
+  const sc = el("div", "npscroll"), art = el("div", "npart"), img = new Image(); img.alt = ""; art.append(img);
+  const snip = el("p", "npsnip"), meta = el("div", "npmeta"), tt = el("div"), title = el("b"), artist = el("span"), like = el("button", "like");
+  tt.append(title, artist); like.innerHTML = svg(I.heart); like.onclick = () => toggleLike(cur); meta.append(tt, like);
+  const sk = seekbar(), c1 = controls(false);
+  const card = el("button", "npcard"), cardh = el("div", "cardh"), cardl = el("div", "cardl"), ex = el("span"); ex.innerHTML = svg(EXPAND);
+  cardh.append(el("b", "", "Lyrics"), ex); card.append(cardh, cardl); card.setAttribute("aria-label", "Open lyrics");
+  sc.append(art, snip, meta, sk.w, c1.row, card); np.append(top, sc); document.body.append(np);
+
+  // ---- mini player on the home screen
+  const mini = el("div"); mini.id = "mini"; mini.setAttribute("role", "button"); mini.setAttribute("aria-label", "Open player"); mini.tabIndex = 0;
+  const mcv = el("div", "cv"), mimg = new Image(), mt = el("div", "t"), mtitle = el("b"), martist = el("span"), mplay = btn("ic", "Play", I.play), mbar = el("div", "bar"), mfill = el("i");
+  mimg.alt = ""; mcv.append(mimg); mt.append(mtitle, martist); mbar.append(mfill); mini.append(mcv, mt, mplay, mbar); document.body.append(mini);
+  mplay.onclick = e => { e.stopPropagation(); toggle(); };
+  mini.onclick = () => open();
+  mini.onkeydown = e => { if (e.key === "Enter") open(); };
+
+  // ---- full-screen lyrics: the page's own lyric view, with a bar on top and the controls below
+  const lbg = el("div"); lbg.id = "lyrbg";
+  const lbar = el("div"); lbar.id = "lyrbar"; const lback = btn("ic", "Back to player", CHEV), lt = el("div", "lt"), ltitle = el("b"), lartist = el("span");
+  lt.append(ltitle, lartist); lbar.append(lback, lt, $("toolsb")); // the lyric tools button moves here
+  const lctl = el("div"); lctl.id = "lyrctl"; const lsk = seekbar(), c2 = controls(true); lctl.append(lsk.w, c2.row);
+  document.body.append(lbg, lbar, lctl);
+
+  // ---- moving between screens
+  function open(label) { if (label) src = label; fromB.textContent = src; cls("np", true); }
+  function close() { cls("np", false); if (window.Home) Home.refresh(); }
+  function lyr(on) { cls("lyr", on); if (on) setTimeout(() => { window.dispatchEvent(new Event("resize")); follow(); }, 60); }
+  const state = () => document.body.classList.contains("lyr") ? "lyr" : document.body.classList.contains("np") ? "np" : "home";
+  down.onclick = close; lback.onclick = () => lyr(false); card.onclick = () => lyr(true);
+  window.Now = { open, close, lyr, state, back: () => state() === "lyr" ? lyr(false) : close() };
+
+  // ---- keep everything in step with the player, four times a second
+  let seen = {};
+  const lineText = l => l.words.map(w => w.el.textContent).join(" ");
+  function sync() {
+    const s = cat.songs[cur]; if (!s) return;
+    if (seen.cur !== cur) {
+      seen.cur = cur; img.src = mimg.src = s.art; title.textContent = mtitle.textContent = ltitle.textContent = s.title;
+      artist.textContent = martist.textContent = lartist.textContent = s.artist + (s.anime ? " · " + s.anime : "");
+    }
+    const st = ready ? player.getPlayerState() : -1, playing = st === 1 || (st === 3 && want);
+    if (seen.playing !== playing) {
+      seen.playing = playing;
+      for (const b of [c1.pl, c2.pl, mplay]) { b.innerHTML = svg(playing ? I.pause : I.play); b.setAttribute("aria-label", playing ? "Pause" : "Play"); }
+    }
+    const lk = cur + liked.has(cur); if (seen.lk !== lk) { seen.lk = lk; heart(like, cur, s.title); }
+    const md = shuffle + repeat; if (seen.md !== md) {
+      seen.md = md; c1.sh.setAttribute("aria-pressed", shuffle); c1.rp.setAttribute("aria-pressed", repeat !== "off"); c1.rp.innerHTML = svg(repeat === "one" ? I.one : I.repeat);
+    }
+    const d = dur(), t = ready ? player.getCurrentTime() || 0 : 0, f = d ? Math.min(1, t / d) : 0;
+    mfill.style.setProperty("--pct", f * 100 + "%");
+    if (!drag) for (const k of [sk, lsk]) { k.r.value = f * 1000; k.r.style.setProperty("--pct", f * 100 + "%"); k.a.textContent = clock(t); }
+    for (const k of [sk, lsk]) k.b.textContent = clock(d);
+    const key = cur + ":" + lines.length + ":" + active + ":" + gapAt;
+    if (seen.key !== key) {
+      seen.key = key;
+      snip.textContent = gapAt >= 0 || active < 0 ? "" : lineText(lines[active]);
+      if (!lines.length) { cardl.replaceChildren(el("span", "none", "Loading lyrics…")); return; }
+      const from = Math.max(0, active), rows = [];
+      for (let i = from; i < Math.min(lines.length, from + 4); i++) rows.push(el("span", i === active ? "on" : "", lineText(lines[i])));
+      cardl.replaceChildren(...rows);
+    }
+  }
+  setInterval(sync, 250);
+})();

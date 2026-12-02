@@ -2,9 +2,7 @@
 (function () {
   const css = `
 #home{position:fixed;inset:0 0 var(--bar) 0;z-index:6;overflow-y:auto;overscroll-behavior:contain;padding:calc(18px + env(safe-area-inset-top,0px)) 0 28px;background:linear-gradient(hsl(var(--h) 36% 15%),#0b0b0d 380px),#0b0b0d}
-body:not(.home) #home,body.home #songs,body.home #clock,body.home main{display:none}
-#homeb{position:fixed;top:calc(14px + env(safe-area-inset-top,0px));left:60px;z-index:4}
-body.home #homeb,aside.open~#homeb{display:none}
+body:not(.home) #home{display:none}
 #home h1{margin:6px 20px 16px;font-size:28px;font-weight:800;line-height:1.15}
 #home .hs{display:block;width:calc(100% - 40px);height:46px;margin:0 20px 14px;padding:0 14px;border:1px solid #ffffff24;border-radius:8px;background:#ffffff12;color:#fff}
 #home .hs::placeholder{color:var(--soft)}
@@ -31,10 +29,8 @@ body.home #homeb,aside.open~#homeb{display:none}
 
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   const home = el("div"); home.id = "home"; document.body.append(home);
-  const homeb = el("button", "ic"); homeb.id = "homeb"; homeb.setAttribute("aria-label", "Home"); homeb.title = "Home";
-  homeb.innerHTML = svg("M12 3 3 10.5V21h6v-6h6v6h6V10.5z"); document.body.append(homeb);
 
-  const open = id => { queue = null; hide(); play(id, true); };
+  const open = id => { queue = null; play(id, true); Now.open("Search"); };
   const card = (id, onpick, big, small) => {
     const s = cat.songs[id], b = el("button", "card"), im = new Image();
     im.alt = ""; im.width = im.height = 140; im.loading = "lazy"; im.src = s.art;
@@ -42,7 +38,7 @@ body.home #homeb,aside.open~#homeb{display:none}
     b.append(cv, el("b", "", big || s.title), el("small", "", small != null ? small : s.artist)); b.onclick = onpick; return b;
   };
   const shelf = (title, nodes) => { if (!nodes.length) return null; const sec = el("section"), row = el("div", "row"); row.append(...nodes); sec.append(el("h2", "", title), row); return sec; };
-  const picks = (title, ids) => shelf(title, ids.map(id => card(id, () => { queue = ids; hide(); play(id, true); })));
+  const picks = (title, ids) => shelf(title, ids.map(id => card(id, () => { queue = ids; play(id, true); Now.open(title); })));
 
   // franchises, biggest first: a tile opens that anime's songs in the list
   function animeTiles(all) {
@@ -52,7 +48,7 @@ body.home #homeb,aside.open~#homeb{display:none}
       const e = g.get(key) || { key, label: s.anime || s.en, id, n: 0, v: 0 }; e.n++; e.v += s.views || 0; g.set(key, e);
     }
     return [...g.values()].sort((a, b) => b.v - a.v).slice(0, 16).map(e => card(e.id, () => {
-      anime = { label: e.label, names: [e.key] }; $("q").value = ""; render(); $("list").scrollTop = 0; hide(); if (!sideOpen()) side();
+      anime = { label: e.label, names: [e.key] }; $("q").value = ""; render(); $("list").scrollTop = 0; if (!sideOpen()) side();
     }, e.label, e.n + (e.n === 1 ? " song" : " songs")));
   }
 
@@ -75,9 +71,9 @@ body.home #homeb,aside.open~#homeb{display:none}
     const body = el("div"), quick = el("div", "quick");
     const liked$ = all.filter(i => liked.has(i)), recent$ = recent.filter(i => checks[i] && checks[i].ok && cat.songs[i]).slice(0, 12);
     const q1 = el("button"); q1.innerHTML = svg(I.heart); const t1 = el("span", "", "Liked songs"); t1.append(el("small", "", liked$.length + (liked$.length === 1 ? " song" : " songs"))); q1.append(t1);
-    q1.onclick = () => { view = "liked"; anime = null; $("q").value = ""; render(); $("list").scrollTop = 0; hide(); if (!sideOpen()) side(); };
+    q1.onclick = () => { view = "liked"; anime = null; $("q").value = ""; render(); $("list").scrollTop = 0; if (!sideOpen()) side(); };
     const q2 = el("button"); q2.innerHTML = svg(I.shuffle); const t2 = el("span", "", "Shuffle all"); t2.append(el("small", "", all.length + " songs")); q2.append(t2);
-    q2.onclick = () => { if (!shuffle) doShuffle(); queue = null; hide(); play(all[Math.floor(Math.random() * all.length)], true); };
+    q2.onclick = () => { if (!shuffle) doShuffle(); queue = null; play(all[Math.floor(Math.random() * all.length)], true); Now.open("Shuffle all"); };
     quick.append(q1, q2);
     const fill = () => {
       body.replaceChildren(...[picks("Jump back in", recent$), picks("Your liked songs", liked$.slice().reverse().slice(0, 15)), picks("Popular", all.slice(0, 15)), shelf("Browse by anime", animeTiles(all))].filter(Boolean));
@@ -88,8 +84,7 @@ body.home #homeb,aside.open~#homeb{display:none}
   }
 
   function show() { build(); document.body.classList.add("home"); home.scrollTop = 0; }
-  function hide() { document.body.classList.remove("home"); setTimeout(() => window.dispatchEvent(new Event("resize")), 50); }
-  homeb.onclick = show;
-  $("now").addEventListener("click", e => { if (document.body.classList.contains("home") && !e.target.closest(".like")) hide(); });
-  window.Home = { show, hide, shown: () => document.body.classList.contains("home") };
+  // coming back from the player: refresh the shelves without jumping to the top
+  function refresh() { const top = home.scrollTop; build(); home.scrollTop = top; }
+  window.Home = { show, refresh };
 })();
