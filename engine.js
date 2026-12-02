@@ -131,11 +131,21 @@
     const f = k => (r[k] && r[k].lyric) || "";
     return { lrc: f("lrc"), yrc: f("yrc"), romalrc: f("romalrc"), yromalrc: f("yromalrc") };
   }
-  async function kugou(kg) {
-    const d = await getJson("http://lyrics.kugou.com/download", { ver: 1, client: "pc", id: kg.id, accesskey: kg.ak, fmt: "krc", charset: "utf8" });
+  async function krc(kg, ak) {
+    const d = await getJson("http://lyrics.kugou.com/download", { ver: 1, client: "pc", id: kg.id, accesskey: ak, fmt: "krc", charset: "utf8" });
+    if (!d.content) throw new Error("kugou refused");
     const raw = Uint8Array.from(atob(d.content), c => c.charCodeAt(0)).slice(4);
     for (let i = 0; i < raw.length; i++) raw[i] ^= KRC_KEY[i % 16];
     return parseKrc(await inflate(raw));
+  }
+  async function kugou(kg) {
+    try { return await krc(kg, kg.ak); }
+    catch { // the access key may have expired: ask again for the same lyric
+      const s = await getJson("http://krcs.kugou.com/search", { ver: 1, man: "yes", client: "mobi", keyword: kg.q, duration: kg.dur, hash: "" });
+      const c = (s.candidates || []).find(x => String(x.id) === String(kg.id));
+      if (!c) throw new Error("kugou lyric gone");
+      return await krc(kg, c.accesskey);
+    }
   }
 
   // The same choice build.lyrics makes: word-timed Kugou with romaji, then Netease word timing, then Kugou, then line timing.

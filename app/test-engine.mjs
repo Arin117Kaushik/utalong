@@ -13,7 +13,7 @@ Engine.init({
   toRomaji: k => wanakana.toRomaji(k),
 });
 const songs = JSON.parse(fs.readFileSync("../songs.json", "utf8")).songs;
-const recs = JSON.parse(fs.readFileSync("../data/sources.json", "utf8"));
+const recs = JSON.parse(fs.readFileSync(`../data/${process.env.SRC || "sources"}.json`, "utf8"));
 const want = process.argv[2] ? process.argv[2].split(",") : Object.keys(recs).filter(i => recs[i].same && recs[i].sp).slice(0, +(process.env.N || 10));
 let sumAgree = 0, n = 0;
 for (const id of want) {

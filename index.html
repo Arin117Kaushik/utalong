@@ -477,7 +477,7 @@ function tools(open=$('tools').hidden){$('tools').hidden=!open;$('toolsb').setAt
 addEventListener('pointerdown',e=>{if(!$('tools').hidden&&!e.target.closest('#tools,#toolsb'))tools(false)});
 
 // ---- phone: the back button closes what is open before it leaves the app
-if(APP)Capacitor.Plugins.App.addListener('backButton',()=>{
+if(APP&&Capacitor.Plugins.App)Capacitor.Plugins.App.addListener('backButton',()=>{
  if($('help').open)$('help').close();else if($('inbox').open)$('inbox').close();else if(!$('tools').hidden)tools(false);
  else if(narrow.matches&&$('side').classList.contains('open'))side();else Capacitor.Plugins.App.minimizeApp()});
 
