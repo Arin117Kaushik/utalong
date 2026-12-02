@@ -14,6 +14,12 @@ The lyrics are written in English letters (romaji) and light up word by word whi
 
 Your browser opens after a minute or two and you can start singing. The rest of the songs keep arriving until the black window says **Done**. The full list takes a few hours. You can sing while it runs, and if you close the window, `setup.cmd` carries on where it stopped.
 
+## Android app
+
+Download `Utalong.apk` from the [latest release](https://github.com/Arin117Kaushik/utalong/releases/latest), open it on your phone and allow installs from your browser when asked. It fetches lyrics on the phone, like the desktop setup does, and keeps playing with the screen off. About 2500 songs work on the phone.
+
+To build it yourself: install Node and JDK 21, then `cd app`, `npm install`, `node build-www.mjs`, `npx cap sync android`, and `gradlew assembleDebug` inside `app/android`.
+
 ## Every day after that
 
 Double-click the **Utalong** icon on your desktop, or go to [localhost:8585](http://localhost:8585). Nothing else to run.

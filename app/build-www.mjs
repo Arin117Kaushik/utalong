@@ -7,9 +7,11 @@ fs.rmSync(out, { recursive: true, force: true });
 fs.mkdirSync(path.join(out, "vendor"), { recursive: true });
 const copy = (from, to) => fs.cpSync(from, path.join(out, to), { recursive: true });
 for (const f of ["index.html", "engine.js", "app.js", "songs.json"]) copy(path.join(root, f), f);
-copy(path.join(import.meta.dirname, "node_modules/kuromoji/build/kuromoji.js"), "vendor/kuromoji.js");
+// Android unpacks and renames *.gz assets, so the dictionary ships as .dz and kuromoji is told to ask for that
+fs.writeFileSync(path.join(out, "vendor/kuromoji.js"), fs.readFileSync(path.join(import.meta.dirname, "node_modules/kuromoji/build/kuromoji.js"), "utf8").replaceAll(".dat.gz", ".dat.dz"));
 copy(path.join(import.meta.dirname, "node_modules/wanakana/wanakana.min.js"), "vendor/wanakana.min.js");
 copy(path.join(import.meta.dirname, "node_modules/kuromoji/dict"), "dict");
+for (const f of fs.readdirSync(path.join(out, "dict"))) fs.renameSync(path.join(out, "dict", f), path.join(out, "dict", f.replace(/\.gz$/, ".dz")));
 // sources.json comes from verify-engine.mjs: only songs the phone reproduces faithfully
 copy(path.join(import.meta.dirname, "sources.json"), "sources.json");
 const keep = JSON.parse(fs.readFileSync(path.join(out, "sources.json"), "utf8"));
