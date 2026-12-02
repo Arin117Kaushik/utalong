@@ -90,9 +90,9 @@ main{position:fixed;inset:0 0 var(--bar) var(--side);overflow:hidden;mask-image:
 .on .w{filter:drop-shadow(0 0 .3em hsl(var(--h) 95% 72% / var(--g)))}
 .jp{display:none;font-size:.44em;font-weight:500;letter-spacing:0;color:var(--soft);margin-top:.3em}
 .showjp .on .jp{display:block}
-#dots{position:absolute;top:14%;left:50%;translate:-50%;display:flex;gap:12px;opacity:0;transition:opacity .3s}
+#dots{position:absolute;top:14%;left:50%;translate:-50%;display:flex;gap:10px;opacity:0;transition:opacity .3s}
 #dots.show{opacity:1}
-#dots i{width:12px;height:12px;border-radius:50%;background:var(--accent);opacity:.2}
+#dots svg{width:30px;height:30px;color:var(--accent);opacity:.2;transition:opacity .25s}
 #clock{position:fixed;top:18px;right:22px;font-size:18px;font-weight:800;letter-spacing:-.015em;font-variant-numeric:tabular-nums;color:#ffffff80;pointer-events:none}
 #clock small{font-size:.65em;margin-left:.3em}
 #msg{position:absolute;top:42%;width:100%;text-align:center;padding:0 24px;font-weight:700}
@@ -173,7 +173,7 @@ dialog button{min-height:44px;padding:0 18px;background:#ffffff1f;font-weight:70
 <button class="ic" id="songs" aria-controls="side"></button>
 <time id="clock"></time>
 <div id="video"><div id="yt"></div></div>
-<main><div id="dots" aria-hidden="true"><i></i><i></i><i></i></div><div id="scroll"><div id="track"></div></div><p id="msg" role="status">Loading songs…</p></main>
+<main><div id="dots" aria-hidden="true"></div><div id="scroll"><div id="track"></div></div><p id="msg" role="status">Loading songs…</p></main>
 <footer>
  <div id="now"><img id="art" alt=""><div><p id="ntitle"></p><p id="nartist"></p></div><button class="like" id="like" aria-label="Like this song" title="Like (H)" aria-pressed="false" hidden></button></div>
  <div id="transport">
@@ -218,6 +218,7 @@ const I={play:'M7 4.5v15l13-7.5z',pause:'M6 4h4.5v16H6zM13.5 4H18v16h-4.5z',prev
  one:'M7 6h10v-3l5 4-5 4V8H7v3H5V8a2 2 0 0 1 2-2zm10 12H7v3l-5-4 5-4v3h10v-3h2v3a2 2 0 0 1-2 2zM11 10h2.5v5H12v-3.5h-1z',
  list:'M4 5h16v2H4zM4 11h16v2H4zM4 17h16v2H4z',back:'M15.4 7.4 14 6l-6 6 6 6 1.4-1.4-4.6-4.6z',vol:'M4 9v6h4l5 5V4L8 9zm12-1.5v9a5 5 0 0 0 0-9z',muted:'M4 9v6h4l5 5V4L8 9zm11.3 0L17 10.7 18.7 9 20 10.3 18.3 12l1.7 1.7-1.3 1.3-1.7-1.7-1.7 1.7-1.3-1.3 1.7-1.7-1.7-1.7z',
  full:'M4 4h6v2H6v4H4zm10 0h6v6h-2V6h-4zM4 14h2v4h4v2H4zm14 0h2v6h-6v-2h4z',
+ note:'<svg viewBox="0 0 24 24"><path fill="currentColor" d="M9 18V6l11-2v12.2a3 3 0 1 1-2-2.8V7.3L11 8.5v9.7A3 3 0 1 1 9 18z"/></svg>',
  tv:'M3 5h18v14H3zm2 2v10h14V7zm5 1.5 6 3.5-6 3.5z',
  tune:'M3 17v2h6v-2H3zM3 5v2h10V5H3zm10 16v-2h8v-2h-8v-2h-2v6h2zM7 9v2H3v2h4v2h2V9H7zm14 4v-2H11v2h10zm-6-4h2V7h4V5h-4V3h-2v6z',
  heart:'M12 20.5 4.3 12.9a5 5 0 0 1 7.1-7.1l.6.6.6-.6a5 5 0 0 1 7.1 7.1z'};
@@ -373,8 +374,11 @@ function frame(now){
   const g=k===i&&p>0?(p<1?.35+.55*p:Math.max(.3,.9-(t-w.e)*1.5)):0;w.el.style.setProperty('--g',g.toFixed(2));
  }
  const end=i<0?0:lines[i].e,nx=lines[i+1],gap=nx?nx.s-end:0,show=gap>4&&t>end&&t<nx.s;
- $('dots').classList.toggle('show',show);
- if(show)[...$('dots').children].forEach((d,k)=>d.style.opacity=.2+.8*Math.min(1,Math.max(0,(t-end)/gap*3-k)));
+ const out=!nx&&i>=0&&t>end+2&&dur-t>1.5, span=nx?gap:dur-end, n=span>14?3:span>8?2:1; // the outro counts too
+ $('dots').classList.toggle('show',show||out);
+ if(show||out){if($('dots').children.length!==n)$('dots').innerHTML=(I.note).repeat(n);
+  const f=Math.min(1,Math.max(0,(t-end)/Math.max(1,span-(nx?0:1))));
+  [...$('dots').children].forEach((d,k)=>{d.style.opacity=.2+.8*Math.min(1,Math.max(0,f*n-k));d.style.translate=`0 ${(Math.sin(t*3+k*1.3)*3).toFixed(1)}px`})}
 }
 
 // ---- background: the album art, drifting slowly while the music plays
