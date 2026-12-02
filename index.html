@@ -90,9 +90,12 @@ main{position:fixed;inset:0 0 var(--bar) var(--side);overflow:hidden;mask-image:
 .on .w{filter:drop-shadow(0 0 .3em hsl(var(--h) 95% 72% / var(--g)))}
 .jp{display:none;font-size:.44em;font-weight:500;letter-spacing:0;color:var(--soft);margin-top:.3em}
 .showjp .on .jp{display:block}
-#dots{position:absolute;top:14%;left:50%;translate:-50%;display:flex;gap:10px;opacity:0;transition:opacity .3s}
-#dots.show{opacity:1}
-#dots svg{width:30px;height:30px;color:var(--accent);opacity:.2;transition:opacity .25s}
+/* an instrumental stretch is a line of its own, between the lyrics, with 1 to 3 notes that light up as it passes */
+.gap{display:flex;justify-content:center;align-items:center;gap:.28em;padding:.3em 8px;font-size:calc(clamp(28px,3.9vw,56px)*var(--fs));line-height:1.24;opacity:.5;transform:scale(.76);transition:opacity .5s,transform .65s cubic-bezier(.22,1,.36,1)}
+.gap.on{opacity:1;transform:scale(1)}
+.gap svg{width:1.05em;height:1.05em;color:#fff;opacity:.28;transition:opacity .3s}
+.gap.on svg{filter:drop-shadow(0 0 .25em hsl(var(--h) 95% 72% / .6))}
+.free .gap{opacity:.75}
 #clock{position:fixed;top:18px;right:22px;font-size:18px;font-weight:800;letter-spacing:-.015em;font-variant-numeric:tabular-nums;color:#ffffff80;pointer-events:none}
 #clock small{font-size:.65em;margin-left:.3em}
 #msg{position:absolute;top:42%;width:100%;text-align:center;padding:0 24px;font-weight:700}
@@ -146,7 +149,7 @@ dialog button{min-height:44px;padding:0 18px;background:#ffffff1f;font-weight:70
  #mute,#keys,.vidrow{display:none}
  #track{width:calc(100% - 24px)}}
 /* short screens, such as a phone on its side */
-@media(max-height:520px){.line{font-size:calc(clamp(20px,6.5vh,40px)*var(--fs))}#dots{top:8%}}
+@media(max-height:520px){.line,.gap{font-size:calc(clamp(20px,6.5vh,40px)*var(--fs))}}
 @media(max-width:900px) and (max-height:520px){
  :root{--bar:84px}
  aside{bottom:0}#count{display:none} /* the open list takes the full height */
@@ -173,7 +176,7 @@ dialog button{min-height:44px;padding:0 18px;background:#ffffff1f;font-weight:70
 <button class="ic" id="songs" aria-controls="side"></button>
 <time id="clock"></time>
 <div id="video"><div id="yt"></div></div>
-<main><div id="dots" aria-hidden="true"></div><div id="scroll"><div id="track"></div></div><p id="msg" role="status">Loading songs…</p></main>
+<main><div id="scroll"><div id="track"></div></div><p id="msg" role="status">Loading songs…</p></main>
 <footer>
  <div id="now"><img id="art" alt=""><div><p id="ntitle"></p><p id="nartist"></p></div><button class="like" id="like" aria-label="Like this song" title="Like (H)" aria-pressed="false" hidden></button></div>
  <div id="transport">
@@ -218,13 +221,13 @@ const I={play:'M7 4.5v15l13-7.5z',pause:'M6 4h4.5v16H6zM13.5 4H18v16h-4.5z',prev
  one:'M7 6h10v-3l5 4-5 4V8H7v3H5V8a2 2 0 0 1 2-2zm10 12H7v3l-5-4 5-4v3h10v-3h2v3a2 2 0 0 1-2 2zM11 10h2.5v5H12v-3.5h-1z',
  list:'M4 5h16v2H4zM4 11h16v2H4zM4 17h16v2H4z',back:'M15.4 7.4 14 6l-6 6 6 6 1.4-1.4-4.6-4.6z',vol:'M4 9v6h4l5 5V4L8 9zm12-1.5v9a5 5 0 0 0 0-9z',muted:'M4 9v6h4l5 5V4L8 9zm11.3 0L17 10.7 18.7 9 20 10.3 18.3 12l1.7 1.7-1.3 1.3-1.7-1.7-1.7 1.7-1.3-1.3 1.7-1.7-1.7-1.7z',
  full:'M4 4h6v2H6v4H4zm10 0h6v6h-2V6h-4zM4 14h2v4h4v2H4zm14 0h2v6h-6v-2h4z',
- note:'<svg viewBox="0 0 24 24"><path fill="currentColor" d="M9 18V6l11-2v12.2a3 3 0 1 1-2-2.8V7.3L11 8.5v9.7A3 3 0 1 1 9 18z"/></svg>',
+ note:'<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M17.5 12.6 41.5 7v7.4L17.5 20z"/><path fill="currentColor" d="M16 12h3.4v22H16zM38.6 7H42v21h-3.4z"/><ellipse fill="currentColor" cx="12.4" cy="35.6" rx="6.6" ry="5" transform="rotate(-24 12.4 35.6)"/><ellipse fill="currentColor" cx="35" cy="29.6" rx="6.6" ry="5" transform="rotate(-24 35 29.6)"/></svg>',
  tv:'M3 5h18v14H3zm2 2v10h14V7zm5 1.5 6 3.5-6 3.5z',
  tune:'M3 17v2h6v-2H3zM3 5v2h10V5H3zm10 16v-2h8v-2h-8v-2h-2v6h2zM7 9v2H3v2h4v2h2V9H7zm14 4v-2H11v2h10zm-6-4h2V7h4V5h-4V3h-2v6z',
  heart:'M12 20.5 4.3 12.9a5 5 0 0 1 7.1-7.1l.6.6.6-.6a5 5 0 0 1 7.1 7.1z'};
 for(const [id,k] of [['shuffle','shuffle'],['prev','prev'],['play','play'],['next','next'],['repeat','repeat'],['mute','vol'],['full','full'],['vid','tv'],['toolsb','tune']])$(id).innerHTML=svg(I[k]);
 
-let cat={songs:{}}, checks={}, odd=0, starting=false, tries=0, held=0, cur=null, player, ready=false, lines=[], active=-2, offset=0, last=0, stamp=0, token=0, seeking=false;
+let gaps=[], gapAt=-1, cat={songs:{}}, checks={}, odd=0, starting=false, tries=0, held=0, cur=null, player, ready=false, lines=[], active=-2, offset=0, last=0, stamp=0, token=0, seeking=false;
 let shuffle=store('shuffle',false), repeat=store('repeat','all'), volume=store('volume',80);
 const liked=new Set(store('liked',[])), SIZES=[.8,.9,1,1.15,1.3,1.5];
 let size=SIZES.includes(store('size',1))?store('size',1):1, recent=store('recent',[]), view='all', anime=null, queue=null, rate=1, loop=-1, looped=0;
@@ -294,7 +297,7 @@ async function refresh(){const n=library().length;try{await loadData()}catch{ret
 // ---- playing
 async function play(id,autoplay){
  const s=cat.songs[id];if(!s)return;
- const me=++token;cur=id;starting=autoplay;tries=0;loop=-1;loopUI();keep('song',id);active=-2;last=0;lines=[];$('track').replaceChildren();held=0;$('scroll').classList.remove('free');$('scroll').scrollTop=0;$('msg').textContent='Loading lyrics…';
+ const me=++token;cur=id;starting=autoplay;tries=0;loop=-1;loopUI();keep('song',id);active=-2;gapAt=-1;gaps=[];last=0;lines=[];$('track').replaceChildren();held=0;$('scroll').classList.remove('free');$('scroll').scrollTop=0;$('msg').textContent='Loading lyrics…';
  offset=+localStorage['off2:'+id]||0;showOff();odd=0;
  document.documentElement.style.setProperty('--h',s.hue);backdrop(s.art);
  $('art').src=s.art;$('ntitle').textContent=s.title;$('nartist').replaceChildren();credit($('nartist'),s);likeUI();document.title=s.title+' | Utalong';
@@ -307,6 +310,7 @@ async function play(id,autoplay){
    const jp=document.createElement('div');jp.className='jp';jp.lang='ja';jp.textContent=l.jp;el.append(jp);
    el.onclick=()=>{if(loop>=0){loop=lines.findIndex(l=>l.el===el)}if(ready){player.seekTo(Math.max(0,words[0].s-offset-.15),true);player.playVideo();follow()}};
    $('track').append(el);return{el,words,s:words[0].s,e:Math.max(...words.map(w=>w.e))}});
+  buildGaps(s.dur);
   $('msg').textContent='';soften();centre();
  }catch{if(me===token)$('msg').textContent='Could not load these lyrics. Run python build.py again, then reload.'}
 }
@@ -341,8 +345,13 @@ function loopLine(){loop=loop<0&&lines.length?Math.max(active,0):-1;loopUI();fol
 function unloop(){loop=-1;loopUI()}
 
 // ---- lyric motion
+// instrumental stretches of 4 s or more get their own line: before the first lyric, between lines, and after the last
+function buildGaps(total){
+ const spans=[[0,lines[0].s],...lines.slice(1).map((l,k)=>[lines[k].e,l.s]),[lines[lines.length-1].e,total]];
+ spans.forEach(([s,e],k)=>{if(e-s<4)return;const n=e-s>14?3:e-s>8?2:1,el=document.createElement('div');el.className='gap';el.setAttribute('aria-hidden','true');
+  el.innerHTML=I.note.repeat(n);lines[k]?el.dataset.before='':0;gaps.push({el,s,e,n});$('track').insertBefore(el,k<lines.length?lines[k].el:null)})}
 function soften(){lines.forEach((l,i)=>{const d=Math.abs(i-Math.max(active,0));l.el.style.filter=d&&d<7?`blur(${Math.min(d*.5,2.2)}px)`:''})}
-function centre(){const l=lines[Math.max(active,0)],box=$('scroll');
+function centre(){const l=gaps[gapAt]||lines[Math.max(active,0)],box=$('scroll');
  if(l&&!held)box.scrollTo({top:l.el.offsetTop+l.el.offsetHeight/2-box.clientHeight*.44,behavior:still.matches?'auto':'smooth'})}
 // scrolling by hand stops the lyrics following the song until it has been left alone for a while
 function hold(){held=performance.now();$('scroll').classList.add('free')}
@@ -366,19 +375,19 @@ function frame(now){
  let i=-1;while(i+1<lines.length&&lines[i+1].s-.25<=t)i++;
  if(lines[loop]){const l=lines[loop],end=Math.min(l.e+.3,dur-.5+offset);i=loop;
   if(t>end&&now-looped>800&&player.getPlayerState()===1){looped=now;jump(l.s-offset-.2)}}
- if(i!==active){lines[active]?.el.classList.remove('on');active=i;lines[i]?.el.classList.add('on');soften();centre()}
+ if(i!==active){lines[active]?.el.classList.remove('on');active=i;if(gapAt<0)lines[i]?.el.classList.add('on');soften();if(gapAt<0)centre()}
  // fill is cumulative: finished words stay lit, the live one fills left to right
  for(let k=Math.max(0,i-1);k<lines.length;k++)for(const w of lines[k].words){
   const p=k>i?0:Math.min(1,Math.max(0,(t-w.s)/Math.max(.05,w.e-w.s)));
   if(p!==w.p){w.p=p;w.el.style.setProperty('--p',p.toFixed(3))}
   const g=k===i&&p>0?(p<1?.35+.55*p:Math.max(.3,.9-(t-w.e)*1.5)):0;w.el.style.setProperty('--g',g.toFixed(2));
  }
- const end=i<0?0:lines[i].e,nx=lines[i+1],gap=nx?nx.s-end:0,show=gap>4&&t>end&&t<nx.s;
- const out=!nx&&i>=0&&t>end+2&&dur-t>1.5, span=nx?gap:dur-end, n=span>14?3:span>8?2:1; // the outro counts too
- $('dots').classList.toggle('show',show||out);
- if(show||out){if($('dots').children.length!==n)$('dots').innerHTML=(I.note).repeat(n);
-  const f=Math.min(1,Math.max(0,(t-end)/Math.max(1,span-(nx?0:1))));
-  [...$('dots').children].forEach((d,k)=>{d.style.opacity=.2+.8*Math.min(1,Math.max(0,f*n-k));d.style.translate=`0 ${(Math.sin(t*3+k*1.3)*3).toFixed(1)}px`})}
+ // inside an instrumental stretch the notes take the highlight and the lyrics rest
+ let gi=-1;if(!lines[loop])gi=gaps.findIndex(g=>t>=g.s+.3&&t<g.e-.4);
+ if(gi!==gapAt){gaps[gapAt]?.el.classList.remove('on');gapAt=gi;gaps[gi]?.el.classList.add('on');
+  if(gi>=0){lines[active]?.el.classList.remove('on')}else lines[active]?.el.classList.add('on');soften();centre()}
+ if(gi>=0){const g=gaps[gi],f=Math.min(1,Math.max(0,(t-g.s)/Math.max(1,g.e-g.s-.8)));
+  [...g.el.children].forEach((d,k)=>{d.style.opacity=(.28+.72*Math.min(1,Math.max(0,f*g.n-k))).toFixed(2);d.style.translate=`0 ${(Math.sin(t*4+k*1.1)*.08).toFixed(3)}em`})}
 }
 
 // ---- background: the album art, drifting slowly while the music plays
