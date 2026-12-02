@@ -635,26 +635,46 @@ def retry():
             print(f"NONE  {s['title']}: {e}", flush=True)
 
 def readme():
-    """Song list at the end of README.md: everything in songs.json, A to Z, with its YouTube link."""
+    """Song list at the end of README.md: every song under its anime, anime A to Z, each song linked to YouTube."""
     songs = read(SHARED, None)["songs"]
     esc = lambda t: re.sub(r"([\\|\[\]*_<>`])", r"\\\1", t)
-    def key(s):  # Japanese titles are filed under how they are read
+    plain = lambda t: unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
+    words = lambda t: re.sub(r"[^a-z0-9]+", " ", plain(t)).strip()
+    name = lambda s: (s.get("en") or s.get("anime") or "").strip()
+    none = "Songs without an anime"
+    # seasons, movies and sequels go under the main title: "Bleach: Sennen Kessen-hen" joins "Bleach"
+    base, cur = {}, None
+    for n in sorted({name(s) for s in songs if name(s)}, key=lambda n: (words(n) or "~", n)):
+        if cur and len(words(cur)) > 3 and words(n).startswith(words(cur) + " "):
+            base[n] = cur
+        else:
+            base[n] = cur = n
+    shows = {}
+    for s in songs:
+        shows.setdefault(base.get(name(s), none), []).append(s)
+    def letter(n):
+        c = (words(n) or "~")[0]
+        return c.upper() if "a" <= c <= "z" else "0-9" if c.isdigit() else "Other"
+    def title_key(s):
         title = kk.romaji(s["title"]) if JA.search(s["title"]) else s["title"]
-        plain = unicodedata.normalize("NFKD", title).encode("ascii", "ignore").decode().lower()
-        return re.sub(r"^[^a-z0-9]+", "", plain) or "~"
-    groups = {}
-    for s in sorted(songs, key=lambda s: (key(s), s["artist"].lower())):
-        c = key(s)[0]
-        groups.setdefault(c.upper() if "a" <= c <= "z" else "0-9" if c.isdigit() else "Other", []).append(s)
-    out = [f"## All {len(songs)} songs, A to Z", "", "Click a letter to open it. Each song title links to YouTube.", ""]
-    for g in sorted(groups, key=lambda g: (g == "Other", g != "0-9", g)):
-        out += [f"<details><summary><b>{g}</b> ({len(groups[g])})</summary>", "", "| Song | Artist | Anime |", "|---|---|---|"]
-        out += [f"| [{esc(s['title'])}](https://youtu.be/{s['id']}) | {esc(s['artist'])} | {esc(s.get('anime', ''))} |" for s in groups[g]]
-        out += ["", "</details>", ""]
+        return words(title) or "~"
+    letters = {}
+    for n in sorted(shows, key=lambda n: (n == none, words(n) or "~", n)):
+        letters.setdefault("Other" if n == none else letter(n), []).append(n)
+    order = sorted(letters, key=lambda g: (g == "Other", g != "0-9", g))
+    out = ["## Songs by anime", "", f"{len(songs)} songs from {len(shows)} anime, A to Z. Each song links to YouTube.", "",
+           " · ".join(f"[{g}](#{g.lower()})" for g in order), ""]
+    for g in order:
+        out += [f"## {g}", ""]
+        for n in letters[g]:
+            out += [f"### {esc(n)}", ""]
+            out += [f"- [{esc(s['title'])}](https://youtu.be/{s['id']}) · {esc(s['artist'])}"
+                    for s in sorted(shows[n], key=lambda s: (title_key(s), s["artist"].lower()))]
+            out += [""]
     path = ROOT / "README.md"
     head = path.read_text(encoding="utf-8").split("<!-- songs -->")[0].rstrip()
     path.write_text(head + "\n\n<!-- songs -->\n" + "\n".join(out), encoding="utf-8", newline="\n")
-    print(f"README.md lists {len(songs)} songs, {path.stat().st_size // 1024} KB")
+    print(f"README.md lists {len(songs)} songs under {len(shows)} anime, {path.stat().st_size // 1024} KB")
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
