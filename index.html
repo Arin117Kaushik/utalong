@@ -8,7 +8,7 @@
 <!-- Figtree: closest free face to the Circular used for Spotify lyrics; Apple devices get SF Pro -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800;900&family=Noto+Sans+JP:wght@500;700&display=swap">
 <style>
-:root{--h:260;--accent:hsl(var(--h) 90% 74%);--side:340px;--bar:96px;--soft:#ffffffb8}
+:root{--fs:1;--h:260;--accent:hsl(var(--h) 90% 74%);--side:340px;--bar:96px;--soft:#ffffffb8}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#0b0b0d;color:#fff;font-family:Figtree,-apple-system,BlinkMacSystemFont,"Noto Sans JP",system-ui,sans-serif;height:100dvh;overflow:hidden}
 #bg{position:fixed;inset:0;width:100%;height:100%;z-index:-2}
@@ -55,6 +55,7 @@ li[aria-current=true] .info>span{color:var(--accent)}
 #filter{display:flex;align-items:center;gap:10px;justify-content:space-between;text-align:left}
 #filter span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 [hidden]{display:none!important}
+#share{min-height:36px;padding:0 14px;border-radius:18px;background:#ffffff14;font-weight:700;font-size:13px;align-self:flex-start}
 #empty{padding:12px 8px;color:var(--soft);font-size:14px;line-height:1.5}
 /* the YouTube player supplies the sound: parked off screen unless asked for, or while an ad needs skipping */
 #video{position:fixed;left:-9999px;top:0;width:356px;height:200px;border-radius:12px;overflow:hidden;background:#000;z-index:2}
@@ -65,7 +66,7 @@ main{position:fixed;inset:0 0 var(--bar) var(--side);overflow:hidden;mask-image:
 #scroll{position:absolute;inset:0;overflow:hidden auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#ffffff40 transparent}
 /* the padding lets the first and last lines reach the reading position */
 #track{position:relative;width:min(940px,100% - 48px);margin:0 auto;padding:calc((100dvh - var(--bar))*.44) 0 calc((100dvh - var(--bar))*.56)}
-.line{display:block;width:100%;text-align:center;padding:.34em 8px;font-size:clamp(28px,3.9vw,56px);font-weight:800;letter-spacing:-.015em;line-height:1.24;opacity:.5;transform:scale(.76);transition:opacity .5s,filter .5s,transform .65s cubic-bezier(.22,1,.36,1)}
+.line{display:block;width:100%;text-align:center;padding:.34em 8px;font-size:calc(clamp(28px,3.9vw,56px)*var(--fs));font-weight:800;letter-spacing:-.015em;line-height:1.24;opacity:.5;transform:scale(.76);transition:opacity .5s,filter .5s,transform .65s cubic-bezier(.22,1,.36,1)}
 .line:hover{opacity:.9;filter:none!important}
 .free .line{opacity:.75;filter:none!important}
 .line.on{opacity:1;transform:scale(1)}
@@ -110,9 +111,10 @@ dialog{margin:auto;border:1px solid #ffffff26;border-radius:12px;background:#171
 dialog::backdrop{background:#000a}
 dl{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;margin:16px 0}
 dt{font-weight:800}dd{color:var(--soft)}
+dialog form{display:flex;gap:10px}#inboxp{color:var(--soft);margin:12px 0 18px;line-height:1.5}
 dialog button{min-height:44px;padding:0 18px;background:#ffffff1f;font-weight:700}
 
-@media(min-width:1800px){#track{width:min(1600px,100% - 96px)}.line{font-size:3.3vw}}
+@media(min-width:1800px){#track{width:min(1600px,100% - 96px)}.line{font-size:calc(3.3vw*var(--fs))}}
 @media(max-width:1180px){#vol,#full{display:none}}
 /* small laptop windows: keep room for the song title */
 @media(min-width:901px) and (max-width:1060px){#keys{display:none}#art{width:44px;height:44px}.btns{gap:4px}
@@ -130,10 +132,10 @@ dialog button{min-height:44px;padding:0 18px;background:#ffffff1f;font-weight:70
  #extra{justify-content:center}}
 /* phones: volume and keyboard help belong to the device */
 @media(max-width:560px){
- #mute,#keys,#vid{display:none}
+ #mute,#keys,#vid,#smaller,#bigger{display:none}
  #track{width:calc(100% - 24px)}}
 /* short screens, such as a phone on its side */
-@media(max-height:520px){.line{font-size:clamp(20px,6.5vh,40px)}#dots{top:8%}}
+@media(max-height:520px){.line{font-size:calc(clamp(20px,6.5vh,40px)*var(--fs))}#dots{top:8%}}
 @media(max-width:900px) and (max-height:520px){
  :root{--bar:84px}
  aside{bottom:0}#count{display:none} /* the open list takes the full height */
@@ -151,6 +153,7 @@ dialog button{min-height:44px;padding:0 18px;background:#ffffff1f;font-weight:70
  <label class="sr" for="q">Search songs</label>
  <input id="q" type="search" placeholder="Search song, artist or anime" autocomplete="off">
  <div id="tabs" role="group" aria-label="Which songs"><button data-view="all" aria-pressed="true">All</button><button data-view="liked" aria-pressed="false">Liked</button><button data-view="recent" aria-pressed="false">Recent</button></div>
+ <button id="share" hidden>Share list</button>
  <button id="filter" hidden><span></span><b aria-hidden="true">✕</b></button>
  <p id="count"></p>
  <p id="empty" hidden></p>
@@ -177,14 +180,18 @@ dialog button{min-height:44px;padding:0 18px;background:#ffffff1f;font-weight:70
   <button class="ic txt" id="early" aria-label="Show lyrics later" title="Lyrics running ahead ([)">−</button><span id="off" title="Lyric timing">0.0s</span><button class="ic txt" id="late" aria-label="Show lyrics earlier" title="Lyrics lagging (])">+</button>
   <button class="ic txt" id="speed" aria-label="Playback speed" title="Slow the song down (X)" aria-pressed="false">1×</button>
   <button class="ic txt" id="loop" title="Repeat this line until switched off (P)" aria-pressed="false">Loop line</button>
+  <button class="ic txt" id="smaller" aria-label="Smaller lyrics" title="Smaller lyrics (-)">A−</button>
+  <button class="ic txt" id="bigger" aria-label="Bigger lyrics" title="Bigger lyrics (=)">A+</button>
   <button class="ic txt" id="jpb" title="Show Japanese (J)" aria-pressed="false">日本語</button>
   <button class="ic" id="mute" aria-label="Mute" title="Mute (M)" aria-pressed="false"></button><input id="vol" type="range" min="0" max="100" aria-label="Volume">
   <button class="ic" id="keys" aria-label="Keyboard shortcuts" title="Keyboard shortcuts">?</button>
   <button class="ic" id="full" aria-label="Full screen" title="Full screen (F)"></button>
  </div>
 </footer>
+<dialog id="inbox" aria-labelledby="inboxt"><h2 id="inboxt">Add shared songs?</h2><p id="inboxp"></p>
+ <form method="dialog"><button value="add" id="inboxadd">Add them</button><button value="no">Not now</button></form></dialog>
 <dialog id="help" aria-labelledby="helpt"><h2 id="helpt">Keyboard shortcuts</h2>
- <dl><dt>Space</dt><dd>Play or pause</dd><dt>Ctrl + ← →</dt><dd>Previous or next song</dd><dt>← →</dt><dd>Back or forward 5 seconds</dd><dt>↑ ↓</dt><dd>Volume</dd><dt>[ ]</dt><dd>Fix lyric timing</dd><dt>/</dt><dd>Search</dd><dt>H</dt><dd>Like this song</dd><dt>P</dt><dd>Repeat this line</dd><dt>X</dt><dd>Speed: 1×, 0.75×, 0.5×</dd><dt>S R J L M F V</dt><dd>Shuffle, repeat, Japanese, song list, mute, full screen, video</dd></dl>
+ <dl><dt>Space</dt><dd>Play or pause</dd><dt>Ctrl + ← →</dt><dd>Previous or next song</dd><dt>← →</dt><dd>Back or forward 5 seconds</dd><dt>↑ ↓</dt><dd>Volume</dd><dt>[ ]</dt><dd>Fix lyric timing</dd><dt>/</dt><dd>Search</dd><dt>- =</dt><dd>Smaller or bigger lyrics</dd><dt>H</dt><dd>Like this song</dd><dt>P</dt><dd>Repeat this line</dd><dt>X</dt><dd>Speed: 1×, 0.75×, 0.5×</dd><dt>S R J L M F V</dt><dd>Shuffle, repeat, Japanese, song list, mute, full screen, video</dd></dl>
  <form method="dialog"><button>Close</button></form></dialog>
 <script>
 // YouTube blocks official music (error 150) on pages opened by IP address
@@ -204,8 +211,8 @@ for(const [id,k] of [['shuffle','shuffle'],['prev','prev'],['play','play'],['nex
 
 let cat={songs:{}}, checks={}, odd=0, starting=false, tries=0, held=0, cur=null, player, ready=false, lines=[], active=-2, offset=0, last=0, stamp=0, token=0, seeking=false;
 let shuffle=store('shuffle',false), repeat=store('repeat','all'), volume=store('volume',80);
-const liked=new Set(store('liked',[]));
-let recent=store('recent',[]), view='all', anime=null, queue=null, rate=1, loop=-1, looped=0;
+const liked=new Set(store('liked',[])), SIZES=[.8,.9,1,1.15,1.3,1.5];
+let size=SIZES.includes(store('size',1))?store('size',1):1, recent=store('recent',[]), view='all', anime=null, queue=null, rate=1, loop=-1, looped=0;
 
 // ---- song list
 // the library only offers songs whose lyrics were confirmed against the audio (verify.py)
@@ -238,7 +245,7 @@ function toggleLike(id){
  const b=$('list').querySelector(`[data-id="${CSS.escape(id)}"] .like`);if(b)heart(b,id,cat.songs[id].title);tabsUI()}
 function tabsUI(){const has=new Set(library()),n=[...liked].filter(i=>has.has(i)).length;
  for(const b of $('tabs').children){b.setAttribute('aria-pressed',!anime&&b.dataset.view===view);if(b.dataset.view==='liked')b.textContent=n?`Liked ${n}`:'Liked'}
- $('filter').hidden=!anime;if(anime){$('filter').firstChild.textContent=anime.label;$('filter').setAttribute('aria-label',`Showing ${anime.label} only. Show all songs`)}}
+ $('share').hidden=!(view==='liked'&&!anime&&liked.size);$('filter').hidden=!anime;if(anime){$('filter').firstChild.textContent=anime.label;$('filter').setAttribute('aria-label',`Showing ${anime.label} only. Show all songs`)}}
 function render(){
  const q=norm($('q').value), all=library(), frag=document.createDocumentFragment();
  // searching looks through every song, whichever list is open
@@ -306,6 +313,10 @@ function ensure(){
  if(s===3)return;
  if(++tries>8){starting=false;$('msg').textContent='Press Space to start the song.';return}
  player.playVideo()}
+
+// ---- lyric size
+function resize(step){size=SIZES[Math.min(SIZES.length-1,Math.max(0,SIZES.indexOf(size)+step))];keep('size',size);sizeUI();setTimeout(centre,50)}
+function sizeUI(){document.documentElement.style.setProperty('--fs',size);$('smaller').disabled=size===SIZES[0];$('bigger').disabled=size===SIZES[SIZES.length-1]}
 
 // ---- practice: slow the song down, or go round one line until it sticks
 function speed(){rate={1:.75,.75:.5,.5:1}[rate];if(ready)player.setPlaybackRate(rate);$('speed').textContent=rate+'×';$('speed').setAttribute('aria-pressed',rate!==1)}
@@ -386,10 +397,10 @@ narrow.onchange=sideButton;
 function jpToggle(){$('jpb').setAttribute('aria-pressed',document.body.classList.toggle('showjp'));centre()}
 function videoToggle(){$('vid').setAttribute('aria-pressed',document.body.classList.toggle('show-video'))}
 const full=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
-for(const [id,fn] of [['play',toggle],['prev',back],['next',()=>step(1)],['shuffle',doShuffle],['repeat',doRepeat],['songs',side],['early',()=>nudge(-.1)],['late',()=>nudge(.1)],['jpb',jpToggle],['mute',mute],['full',full],['vid',videoToggle],['speed',speed],['loop',loopLine],['like',()=>toggleLike(cur)],['keys',()=>$('help').showModal()]])$(id).onclick=fn;
+for(const [id,fn] of [['play',toggle],['prev',back],['next',()=>step(1)],['shuffle',doShuffle],['repeat',doRepeat],['songs',side],['early',()=>nudge(-.1)],['late',()=>nudge(.1)],['jpb',jpToggle],['mute',mute],['full',full],['vid',videoToggle],['speed',speed],['loop',loopLine],['smaller',()=>resize(-1)],['bigger',()=>resize(1)],['share',shareLiked],['like',()=>toggleLike(cur)],['keys',()=>$('help').showModal()]])$(id).onclick=fn;
 for(const b of $('tabs').children)b.onclick=()=>{view=b.dataset.view;anime=null;$('q').value='';render();$('list').scrollTop=0};
 $('filter').onclick=()=>{anime=null;render();$('list').scrollTop=0};
-let wait;$('q').oninput=()=>{clearTimeout(wait);wait=setTimeout(render,150)};
+let wait;$('q').oninput=()=>{clearTimeout(wait);if(/liked=/.test($('q').value)){const v=$('q').value;$('q').value='';render();return importLiked(v)}wait=setTimeout(render,150)};
 $('vol').oninput=e=>setVolume(+e.target.value);
 $('seek').oninput=e=>{seeking=true;e.target.style.setProperty('--pct',e.target.value/10+'%')};
 $('seek').onchange=e=>{unloop();if(ready)jump(e.target.value/1000*(player.getDuration()||0));seeking=false};
@@ -401,7 +412,7 @@ $('scroll').addEventListener('scroll',()=>{if(held)hold()},{passive:true});
 addEventListener('blur',()=>setTimeout(()=>{if(document.activeElement?.tagName==='IFRAME'){document.activeElement.blur();focus()}},200));
 const typing=e=>e.target.id==='q';
 addEventListener('keydown',e=>{
- if($('help').open)return;
+ if($('help').open||$('inbox').open)return;
  if(typing(e)){if(e.key==='Escape'){e.target.value='';render();e.target.blur()}return}
  const k=e.key;
  if((e.ctrlKey||e.metaKey)&&(k==='ArrowLeft'||k==='ArrowRight')){e.preventDefault();step(k==='ArrowLeft'?-1:1);return}
@@ -409,10 +420,26 @@ addEventListener('keydown',e=>{
  if(e.code==='Space'){e.preventDefault();if(!e.repeat)toggle();return}
  if(k.startsWith('Arrow')){if(e.target.type==='range')return;e.preventDefault();
   if(k==='ArrowLeft'||k==='ArrowRight'){if(ready){unloop();jump(player.getCurrentTime()+(k==='ArrowLeft'?-5:5))}}else setVolume(volume+(k==='ArrowUp'?5:-5));return}
- const act={s:doShuffle,r:doRepeat,j:jpToggle,l:side,m:mute,f:full,v:videoToggle,h:()=>toggleLike(cur),p:loopLine,x:speed,'[':()=>nudge(-.1),']':()=>nudge(.1),'/':()=>{if(!sideOpen())side();$('q').focus()},
+ const act={s:doShuffle,r:doRepeat,j:jpToggle,l:side,m:mute,f:full,v:videoToggle,h:()=>toggleLike(cur),'-':()=>resize(-1),'=':()=>resize(1),'+':()=>resize(1),p:loopLine,x:speed,'[':()=>nudge(-.1),']':()=>nudge(.1),'/':()=>{if(!sideOpen())side();$('q').focus()},
   Escape:()=>{if($('side').classList.contains('open'))side()}}[k.length===1?k.toLowerCase():k];
  if(act){e.preventDefault();act()}});
 addEventListener('keyup',e=>{if(e.code==='Space'&&!typing(e)&&!$('help').open)e.preventDefault()});
+
+// ---- share the Liked list: a link that adds the same songs to anyone's own Utalong
+async function shareLiked(){
+ const link=location.origin+'/#liked='+[...liked].join(',');
+ try{await navigator.clipboard.writeText(link);$('share').textContent='Link copied';setTimeout(()=>$('share').textContent='Share list',2000)}
+ catch{prompt('Copy this link and send it to a friend',link)}}
+function importLiked(text){
+ const m=/liked=([\w,-]+)/.exec(text||'');if(!m)return false;
+ const ids=[...new Set(m[1].split(',').filter(i=>checks[i]?.ok&&cat.songs[i]))], fresh=ids.filter(i=>!liked.has(i)), total=m[1].split(',').length;
+ $('inboxp').textContent=!fresh.length?(ids.length?'You already have all of these.':'None of these songs are in your library yet.')
+  :`${fresh.length} new ${fresh.length===1?'song':'songs'} for your Liked list`+(total>ids.length?`, ${total-ids.length} not in your library.`:'.');
+ $('inboxadd').hidden=!fresh.length;$('inbox').returnValue='';$('inbox').showModal();
+ $('inbox').onclose=()=>{history.replaceState(null,'',location.pathname);
+  if($('inbox').returnValue==='add'){fresh.forEach(i=>liked.add(i));keep('liked',[...liked]);view='liked';anime=null;$('q').value='';render();likeUI();$('list').scrollTop=0}};
+ return true}
+addEventListener('hashchange',()=>importLiked(location.hash));
 
 // ---- clock, 12 hour
 function clockNow(){const [time,half]=new Date().toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'}).split(/\s/);
@@ -420,10 +447,10 @@ function clockNow(){const [time,half]=new Date().toLocaleTimeString('en-US',{hou
 clockNow();setInterval(clockNow,1000);
 
 // ---- start
-modes();setVolume(volume);$('like').innerHTML=svg(I.heart);if(store('noside',false))document.body.classList.add('noside');sideButton();
+modes();setVolume(volume);sizeUI();$('like').innerHTML=svg(I.heart);if(store('noside',false))document.body.classList.add('noside');sideButton();
 (async()=>{
  try{await loadData()}catch{}
- render();
+ render();importLiked(location.hash);
  const first=library().includes(store('song'))?store('song'):library()[0];
  if(!first){$('msg').textContent='No songs yet. While setup.cmd runs they appear here in a minute.';setTimeout(()=>location.reload(),15000);return}
  play(first,false);setInterval(refresh,30000);setInterval(ensure,1000);

@@ -504,6 +504,10 @@ def from_library(limit=0):
 # ---- sharing: songs.json holds the checked song list and timings (numbers only, never lyric text)
 SHARED = ROOT / "songs.json"
 
+def tag(word):
+    """12 bit tag of a word, so another copy of the lyrics can be lined up with the checked one. Not the word itself."""
+    return f"{zlib.crc32(letters(word).encode()) & 0xfff:03x}"
+
 def fingerprint(lines):
     return hashlib.sha1("|".join(w[2] for l in lines for w in l["w"]).encode()).hexdigest()[:12]
 
@@ -519,18 +523,43 @@ def export():
         keep = {k: s[k] for k in ("title", "artist", "anime", "en", "dur", "rank", "alt", "ja", "theme") if s.get(k)}
         times = [round(x * 100) for l in lines for w in l["w"] for x in w[:2]]  # hundredths of a second
         out.append({"id": vid, **keep, "timing": c.get("timing", s["timing"]), "status": c["status"],
-                    "key": fingerprint(lines), "t": times})
+                    "key": fingerprint(lines), "h": "".join(tag(w[2]) for l in lines for w in l["w"]), "t": times})
     out.sort(key=lambda s: (s.get("rank", 0), s["id"]))
     write(SHARED, {"songs": out})
     print(f"songs.json: {len(out)} songs, {SHARED.stat().st_size / 1e6:.1f} MB")
 
 def apply_timing(lines, shared):
-    """Puts the checked timings onto freshly fetched lyrics. False if the lyrics differ from the checked ones."""
+    """Puts the checked timings onto freshly fetched lyrics. When a few words differ, the rest are still lined up
+    word by word and the odd ones follow their neighbours. False if too little matches to trust."""
     found = [w for l in lines for w in l["w"]]
-    if len(found) * 2 != len(shared["t"]):
-        return False
+    mine = [tag(w[2]) for w in found]
+    theirs = [shared["h"][k:k + 3] for k in range(0, len(shared["h"]), 3)] if shared.get("h") else None
+    if theirs is None or len(theirs) * 2 != len(shared["t"]):
+        theirs = None
+    if theirs is None:  # a list from before word tags: same word count or nothing
+        if len(found) * 2 != len(shared["t"]):
+            return False
+        pairs = {k: k for k in range(len(found))}
+    else:
+        pairs = {}
+        for b in difflib.SequenceMatcher(None, mine, theirs, autojunk=False).get_matching_blocks():
+            pairs.update({b.a + n: b.b + n for n in range(b.size)})
+        if len(pairs) < 0.85 * len(found):
+            return False
+    shift = None  # how far the checked time is from this copy's own time, carried over to words with no partner
+    todo = []
     for k, w in enumerate(found):
-        w[0], w[1] = shared["t"][2 * k] / 100, shared["t"][2 * k + 1] / 100
+        if k in pairs:
+            new = (shared["t"][2 * pairs[k]] / 100, shared["t"][2 * pairs[k] + 1] / 100)
+            shift = new[0] - w[0]
+            for q in todo:  # words before the first partner take the first shift
+                found[q][0], found[q][1] = found[q][0] + shift, found[q][1] + shift
+            todo = []
+            w[0], w[1] = new
+        elif shift is None:
+            todo.append(k)
+        else:
+            w[0], w[1] = w[0] + shift, w[1] + shift
     return True
 
 def setup(limit=0, show=True):
@@ -680,6 +709,11 @@ if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     assert name_sounds("Oohara yuiko", "Yuiko Ohara") and not name_sounds("Kana Nishino", "Junko Takeuchi")
     assert words([("ｶﾞﾝﾀﾞﾑ", 0, 5, "")])[1]
+    ws = "mae ni susume yume wo oikakete ima ga tsunagaru hikari".split()
+    shared = {"h": "".join(tag(w) for w in ws), "t": [x for i in range(len(ws)) for x in (500 + i * 100, 590 + i * 100)]}
+    copy = [{"w": [[i, i + .5, w] for i, w in enumerate(ws[:4] + ["uh"] + ws[4:])]}]  # one extra word
+    assert apply_timing(copy, shared) and copy[0]["w"][0][:2] == [5.0, 5.9] and copy[0]["w"][5][:2] == [9.0, 9.9]
+    assert abs(copy[0]["w"][4][0] - 9.0) < 1e-6 and not apply_timing([{"w": [[0, 1, w] for w in "zzz qqq xxx".split()]}], shared)
     assert same_title("Shoujo S (TV ver.)", "Shojo S") and not same_title("Orange", "Orange Days")
     assert same_title("紅蓮華 - Gurenge", "Gurenge") and not same_title("Alka Tale", "Redo")
     assert same_artist("Hiroyuki Sawano", ["Sawano Hiroyuki"]) and "Rie Kugimiya" in credits("Taiga (CV: Rie Kugimiya)")

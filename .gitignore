@@ -4,3 +4,4 @@ songs.js
 *.log
 __pycache__/
 .venv/
+.app/

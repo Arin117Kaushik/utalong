@@ -24,6 +24,7 @@ Double-click the **Utalong** icon on your desktop, or go to [localhost:8585](htt
 - **Practise** a hard part: slow the song down and loop one line.
 - **Browse by anime** by clicking its name.
 - Find what you played under **Recent**.
+- **Share your Liked list**: press *Share list* and send the link. Opening it on a friend's Utalong adds those songs to their list.
 
 Likes and recent songs are saved in your own browser.
 
@@ -45,6 +46,7 @@ Likes and recent songs are saved in your own browser.
 | `X` | Slow the song to 0.75x or 0.5x |
 | Click an anime name | Show every song from that anime |
 | Scroll on the lyrics | Read ahead or back. They return to the song after 4 seconds |
+| `-` or `=` | Smaller or bigger lyrics |
 | `F` | Full screen |
 
 ## Common questions
@@ -67,7 +69,7 @@ python build.py add https://youtu.be/VIDEO_ID "Artist - Title"
 
 **How do I remove it?** Press Win + R, type `shell:startup`, delete **Utalong server**. Then delete the desktop icon and the folder.
 
-**Mac or Linux?** Run `pip install -r requirements.txt`, then `python build.py setup`, then `python serve.py`.
+**Mac or Linux?** Open a terminal in the folder and run `bash setup.sh`. Next time, run `bash start.sh`.
 
 ## How accurate is it?
 
@@ -102,7 +104,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 <!-- songs -->
 ## Songs by anime
 
-2771 songs from 765 anime, A to Z. Each song links to YouTube.
+2791 songs from 772 anime, A to Z. Each song links to YouTube.
 
 [0-9](#0-9) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Y](#y) · [Z](#z) · [Other](#other)
 
@@ -264,6 +266,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Odore! Kyuukyoku Tetsugaku](https://youtu.be/myWZc16YDfU) · Sumire Uesaka
 - [Zenryoku☆Summer!](https://youtu.be/IvpJ2A54rso) · angela
 
+### AIR
+
+- [Tori no Uta](https://youtu.be/7mZlRSAUSsU) · Lia
+
 ### Ajin: Demi-Human
 
 - [HOW CLOSE YOU ARE](https://youtu.be/zZ4V2E1PF8Y) · Mamoru Miyano
@@ -417,6 +423,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Masshiro](https://youtu.be/f8aL4Nq7CIE) · Sumire Morohoshi
 - [Tsumujikaze](https://youtu.be/yvpZ9tgoMiU) · Sumire Morohoshi
 
+### Asobi Asobase
+
+- [Inkya Impulse](https://youtu.be/PT7CW_9qdHA) · Asobi Asobase cast
+
 ### Assassination Classroom
 
 - [Bye Bye YESTERDAY](https://youtu.be/woFU8DGg1UI) · 3-nen E-gumi Utatan
@@ -455,6 +465,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Nisen-nen... Moshiku wa... Niman-nen Go no Kimi e...](https://youtu.be/Dl2mFdZN6M0) · Linked Horizon
 - [Red Swan](https://youtu.be/oYQmw6axrdQ) · YOSHIKI feat. HYDE
 - [Saigo no Kyojin](https://youtu.be/HR7GlUqQrK4) · Linked Horizon
+- [Seishun wa Hanabi no You ni](https://youtu.be/Ga90sLZfjMw) · Linked Horizon
 - [Shinzou wo Sasageyo](https://youtu.be/8QPyFlJNmus) · Linked Horizon
 - [Shougeki](https://youtu.be/Ccidm4djKaM) · Yuko Ando
 - [Shoukei to Shikabane no Michi](https://youtu.be/czJHHta2vz8) · Linked Horizon
@@ -481,6 +492,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Bakemonogatari
 
 - [Kimi no Shiranai Monogatari](https://youtu.be/0VpGoDp3FCE) · supercell
+- [staple stable](https://youtu.be/CXDUXjsU5ao) · Kana Hanazawa
 
 ### Baki
 
@@ -1031,6 +1043,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Minor Piece](https://youtu.be/0AvP-lNzV8o) · ZAQ
 - [MONSTER](https://youtu.be/ZLGJSArQDyI) · Eir Aoi
 
+### Claymore
+
+- [Raison d'etre](https://youtu.be/hDdAycoH3yU) · NIGHTMARE
+
 ### Clevatess
 
 - [Destiny](https://youtu.be/j8OlDiUTvsg) · Ellie Goulding
@@ -1257,6 +1273,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Fun! Fun! Fun!](https://youtu.be/PH-Wd6BsRsY) · Leon Niihama
 - [Kimi ga Inai Natsu](https://youtu.be/i65uoTtwJWw) · DEEN
 - [Poker Face](https://youtu.be/g71N5ViefSQ) · amyuri
+- [RAISE INSIGHT](https://youtu.be/55RQazGvID4) · WANDS
 - [Reboot](https://youtu.be/2udAUagkcDs) · Airi Miyakawa
 - [Sissy Sky](https://youtu.be/VStv6VyW1CI) · Airi Miyakawa
 - [Sukoshi Zutsu Sukoshi Zutsu](https://youtu.be/W3ONA67Faec) · SARD UNDERGROUND
@@ -1391,6 +1408,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Engage Kiss
 
 - [Darekare Scramble](https://youtu.be/ptVkA4Arg-M) · halca
+
+### ERASED
+
+- [Re:Re:](https://youtu.be/BUX_JNixxZQ) · ASIAN KUNG-FU GENERATION
+- [Sore wa Chiisana Hikari no You na](https://youtu.be/h_LYDRNm70I) · Sayuri
 
 ### Erased
 
@@ -2074,11 +2096,13 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [The place of hope](https://youtu.be/aOXEwkENxZU) · Maon Kurosaki
 - [Under The Honey Shine](https://youtu.be/Dis6u1qFzC8) · Maon Kurosaki
 
-### Higurashi: When They Cry - Gou
+### Higurashi When They Cry
 
 - [Fukisokusei Entropy](https://youtu.be/MlHEEcIUofY) · Ayane
+- [Higurashi no Naku Koro ni](https://youtu.be/0p5nCAXhEcI) · Eiko Shimamiya
 - [I believe what you said](https://youtu.be/dNxDdQw91iE) · Asaka
 - [Kamisama no Syndrome](https://youtu.be/Baly3XgFxJk) · Ayane
+- [why, or why not](https://youtu.be/IOKLUUGdoMQ) · Hiroyuki Oshima feat. Rekka Katagiri
 
 ### Hokkaido Gals Are Super Adorable!
 
@@ -2388,6 +2412,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Cagayake! GIRLS](https://youtu.be/ua02dloykJ4) · Sakurakou K-On-bu
 - [Don't say "lazy"](https://youtu.be/5CSNv9MNEC4) · Sakurakou K-On-bu
 - [Fuwa Fuwa Time](https://youtu.be/I0xRbWqIohQ) · Ho-Kago Tea Time
+- [GO! GO! MANIAC](https://youtu.be/IwYZTBzbsYs) · Houkago Tea Time
 
 ### K: Return of Kings
 
@@ -2782,6 +2807,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Mukaikaze](https://youtu.be/sElC_Hu35_g) · YOHKO
 - [Unknown Vision](https://youtu.be/xANQxzTx4Os) · Akino Arai
 
+### Maquia: When the Promised Flower Blooms
+
+- [Viator](https://youtu.be/IqxySvn913Q) · rionos
+
 ### March comes in like a lion
 
 - [Answer](https://youtu.be/l8G6Hirforo) · BUMP OF CHICKEN
@@ -2919,21 +2948,20 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [SHIVER](https://youtu.be/wqLVrqHvSJg) · Lucy Rose
 - [The Sore Feet Song](https://youtu.be/nDOEejaljYY) · Ally Kerr
 
-### Mushoku Tensei: Jobless Reincarnation Season 2
-
-- [Kage Kurabe no Uta](https://youtu.be/fDcufjgMoSA) · Yuiko Ohara
-- [Mamoritai Mono](https://youtu.be/v7FApIxb4Y8) · Yuiko Ohara
-- [On the Frontline](https://youtu.be/HOiG8xfhadI) · HITORIE
-- [spiral](https://youtu.be/dJth8oW7CAQ) · LONGMAN
-- [Tsubasa](https://youtu.be/s9u7oQ7aaV0) · Shion Wakayama
-
-### Mushoku Tensei: Jobless Reincarnation Season 3
+### Mushoku Tensei: Jobless Reincarnation
 
 - [Hikari no Uta](https://youtu.be/GHXOutwjqyw) · Yuiko Ohara
 - [Ichiru](https://youtu.be/r5DeWy_TxXs) · Yuiko Ohara
 - [Inori, Owareba](https://youtu.be/23rHevTW288) · Mika Nakashima
+- [Kage Kurabe no Uta](https://youtu.be/fDcufjgMoSA) · Yuiko Ohara
 - [Ketsui no Uta](https://youtu.be/NvaiTxBEnh0) · Yuiko Ohara
+- [Mamoritai Mono](https://youtu.be/v7FApIxb4Y8) · Yuiko Ohara
 - [Mebuki no Uta](https://youtu.be/ARKWdKzLCvA) · Yuiko Ohara
+- [Mezame no Uta](https://youtu.be/NEh3-Qmq1LE) · Yuiko Ohara
+- [On the Frontline](https://youtu.be/HOiG8xfhadI) · HITORIE
+- [spiral](https://youtu.be/dJth8oW7CAQ) · LONGMAN
+- [Tabibito no Uta](https://youtu.be/hZ6TnKvB2rc) · Yuiko Ohara
+- [Tsubasa](https://youtu.be/s9u7oQ7aaV0) · Shion Wakayama
 
 ### My Deer Friend Nokotan
 
@@ -3171,6 +3199,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### Neon Genesis Evangelion
 
+- [Tamashii no Refrain](https://youtu.be/Wl7IW7OiaHc) · Yoko Takahashi
 - [Zankoku na Tenshi no Thesis](https://youtu.be/xyVatKhd4s4) · Yoko Takahashi
 
 ### New Game!
@@ -3189,6 +3218,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Hyadain no Joujou Yuujou](https://youtu.be/1ESF1tw6T3k) · Hyadain
 - [Hyadain no Kakakata☆Kataomoi-C](https://youtu.be/pzpqMSaf13k) · Hyadain
 - [Zzz](https://youtu.be/mqc144YUM4Q) · Sayaka Sasaki
+- [Zzz](https://youtu.be/h4Lpp5RzWi8) · Sayaka Sasaki
 - [Zzz (Acapella version)](https://youtu.be/RHa7Xw_xMrM) · Sayaka Sasaki
 - [Zzz (Bossa Nova version)](https://youtu.be/F92x4YHEvWw) · Sayaka Sasaki
 
@@ -3418,6 +3448,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Panty & Stocking with Garterbelt
 
 - [Fallen Angel](https://youtu.be/hH91cwQnVMk) · Mitsunori Ikeda feat. Aimee B
+
+### Parallel World Pharmacy
+
+- [Musou-teki Chronicle](https://youtu.be/0qc9Kprsx7M) · Kaori Ishihara
 
 ### Parasyte
 
@@ -4227,6 +4261,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [calling](https://youtu.be/x9aw_p4nLPg) · fhána
 - [Kaze no Uta](https://youtu.be/phjJEQp0678) · FLOW
 
+### Tamako Love Story
+
+- [Principle](https://youtu.be/RkeP25WRe00) · Aya Suzaki
+
 ### Teasing Master Takagi-san
 
 - [Ai Uta](https://youtu.be/5LLu-WKm74I) · Rie Takahashi
@@ -4237,6 +4275,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Dare ka, Umi o.](https://youtu.be/uw25cRdZi_0) · Aimer
 - [Trigger](https://youtu.be/oT33MXomUPs) · Yuuki Ozaki(from Galileo Galilei)
+
+### Texhnolyze
+
+- [Tsuki no Uta](https://youtu.be/4d_UMxlMV7k) · GACKT
 
 ### That Time I Got Reincarnated as a Slime
 
@@ -4710,6 +4752,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Hajimete Koi o Shita Kioku](https://youtu.be/t7jmZMz8bOU) · 2B PENCILS & Nao Toyama
 - [Kizuna no Yukue](https://youtu.be/JuyT26Ap3sk) · Jupiter no Shimai
 - [Koi no Shirushi](https://youtu.be/0esUbeigC6s) · Kami nomi zo Shiri-tai feat. Aoi Yuki
+- [Koi no Shirushi](https://youtu.be/NpPj1ke9aLw) · Kami nomi zo Shiru Sekai
 
 ### The World Is Still Beautiful
 
