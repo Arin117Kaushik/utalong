@@ -78,6 +78,8 @@ main{position:fixed;inset:0 0 var(--bar) var(--side);overflow:hidden;mask-image:
 #dots{position:absolute;top:14%;left:50%;translate:-50%;display:flex;gap:12px;opacity:0;transition:opacity .3s}
 #dots.show{opacity:1}
 #dots i{width:12px;height:12px;border-radius:50%;background:var(--accent);opacity:.2}
+#clock{position:fixed;top:18px;right:22px;font-size:18px;font-weight:800;letter-spacing:-.015em;font-variant-numeric:tabular-nums;color:#ffffff80;pointer-events:none}
+#clock small{font-size:.65em;margin-left:.3em}
 #msg{position:absolute;top:42%;width:100%;text-align:center;padding:0 24px;font-weight:700}
 
 footer{position:fixed;inset:auto 0 0;height:var(--bar);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) auto;align-items:center;gap:16px;padding:0 16px;background:#000000c7}
@@ -155,6 +157,7 @@ dialog button{min-height:44px;padding:0 18px;background:#ffffff1f;font-weight:70
  <ul id="list"></ul>
 </aside>
 <button class="ic" id="songs" aria-controls="side"></button>
+<time id="clock"></time>
 <div id="video"><div id="yt"></div></div>
 <main><div id="dots" aria-hidden="true"><i></i><i></i><i></i></div><div id="scroll"><div id="track"></div></div><p id="msg" role="status">Loading songs…</p></main>
 <footer>
@@ -240,6 +243,7 @@ function render(){
  const q=norm($('q').value), all=library(), frag=document.createDocumentFragment();
  // searching looks through every song, whichever list is open
  const shown=q?all.filter(i=>{const s=cat.songs[i];return norm(s.title+s.artist+s.anime+(s.en||'')).includes(q)}):listed(all);
+ if(q||anime)shown.sort((a,b)=>!!cat.songs[b].theme-!!cat.songs[a].theme); // a franchise's main theme leads
  for(const id of shown){
   const s=cat.songs[id], li=document.createElement('li'), pick=document.createElement('button'), like=document.createElement('button');
   li.dataset.id=id;li.setAttribute('aria-current',id===cur);pick.className='pick';pick.setAttribute('aria-label',`Play ${s.title} by ${s.artist}`);
@@ -409,6 +413,11 @@ addEventListener('keydown',e=>{
   Escape:()=>{if($('side').classList.contains('open'))side()}}[k.length===1?k.toLowerCase():k];
  if(act){e.preventDefault();act()}});
 addEventListener('keyup',e=>{if(e.code==='Space'&&!typing(e)&&!$('help').open)e.preventDefault()});
+
+// ---- clock, 12 hour
+function clockNow(){const [time,half]=new Date().toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'}).split(/\s/);
+ if($('clock').dataset.t===time+half)return;$('clock').dataset.t=time+half;const small=document.createElement('small');small.textContent=half;$('clock').replaceChildren(time,small)}
+clockNow();setInterval(clockNow,1000);
 
 // ---- start
 modes();setVolume(volume);$('like').innerHTML=svg(I.heart);if(store('noside',false))document.body.classList.add('noside');sideButton();

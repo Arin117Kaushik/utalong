@@ -100,7 +100,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 <a name="songs"></a>
 
 <!-- songs -->
-## All 2770 songs, A to Z
+## All 2771 songs, A to Z
 
 Click a letter to open it. Each song title links to YouTube.
 
@@ -2021,7 +2021,7 @@ Click a letter to open it. Each song title links to YouTube.
 
 </details>
 
-<details><summary><b>P</b> (81)</summary>
+<details><summary><b>P</b> (82)</summary>
 
 | Song | Artist | Anime |
 |---|---|---|
@@ -2073,6 +2073,7 @@ Click a letter to open it. Each song title links to YouTube.
 | [PLEDGE](https://youtu.be/JtRMmDoLA7c) | ASCA | Grancrest Senki |
 | [Plunderer](https://youtu.be/cBazOlSSNlA) | Miku Ito | Plunderer |
 | [Pocket ni Fantasy](https://youtu.be/wAC_J_EqIpE) | Sachi & Juri | Pokemon |
+| [Pokémon Theme](https://youtu.be/JuYeHPFR3f0) | Jason Paige | Pokemon |
 | [Poker Face](https://youtu.be/g71N5ViefSQ) | amyuri | Meitantei Conan |
 | [Polaris](https://youtu.be/fMU6nclDzNs) | BLUE ENCOUNT | My Hero Academia |
 | [Polaris](https://youtu.be/b8j8uCFdzHg) | HITORIE | Boruto: Naruto Next Generations |

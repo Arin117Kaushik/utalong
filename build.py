@@ -516,7 +516,7 @@ def export():
         if not (c.get("ok") and c.get("rev") == s["rev"]):
             continue
         lines = read(DATA / "lyrics" / f"{vid}.json", [])
-        keep = {k: s[k] for k in ("title", "artist", "anime", "en", "dur", "rank", "alt", "ja") if s.get(k)}
+        keep = {k: s[k] for k in ("title", "artist", "anime", "en", "dur", "rank", "alt", "ja", "theme") if s.get(k)}
         times = [round(x * 100) for l in lines for w in l["w"] for x in w[:2]]  # hundredths of a second
         out.append({"id": vid, **keep, "timing": c.get("timing", s["timing"]), "status": c["status"],
                     "key": fingerprint(lines), "t": times})
@@ -553,7 +553,7 @@ def setup(limit=0, show=True):
                 lines, src = checked_lyrics(local.ja, hit, s)
                 exact = apply_timing(lines, s)
                 store(local.en, vid, title, artist, dur, hit, lines, src,
-                      **{k: s[k] for k in ("anime", "en", "rank", "alt", "ja") if k in s}, seed=f"{title}|{artist}")
+                      **{k: s[k] for k in ("anime", "en", "rank", "alt", "ja", "theme") if k in s}, seed=f"{title}|{artist}")
                 with SAVE:
                     checks = read(checks_path, {})
                     checks[vid] = {"ok": True, "status": s["status"] if exact else "differs",
