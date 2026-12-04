@@ -2,9 +2,10 @@
 # One-time setup on Mac and Linux. Safe to run again: it only fetches what is missing.
 cd "$(dirname "$0")" || exit 1
 
-py=$(command -v python3 || command -v python)
-if [ -z "$py" ] || ! "$py" -c "import sys; sys.exit(sys.version_info < (3, 10))"; then
-  echo "Python 3.10 or newer is needed. Get it from https://www.python.org/downloads/ and run this again."
+# mojimoji (via cutlet) has no wheel for Python 3.13+, so prefer 3.10 to 3.12
+py=$(command -v python3.12 || command -v python3.11 || command -v python3.10 || command -v python3 || command -v python)
+if [ -z "$py" ] || ! "$py" -c "import sys; sys.exit(not ((3, 10) <= sys.version_info[:2] <= (3, 12)))"; then
+  echo "Python 3.10 to 3.12 is needed (3.13 and newer are too new for one dependency). Get it from https://www.python.org/downloads/ and run this again."
   exit 1
 fi
 
