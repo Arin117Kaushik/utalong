@@ -4,7 +4,8 @@
 (function () {
   const css = `
 html.app{--bar:0px;--mini:calc(72px + env(safe-area-inset-bottom,0px));--lyrtop:calc(68px + env(safe-area-inset-top,0px));--lyrbot:calc(138px + env(safe-area-inset-bottom,0px));--mh:calc(100dvh - var(--lyrtop) - var(--lyrbot))}
-html.app footer,html.app #clock,html.app #dim{display:none}
+html.app footer,html.app #clock,html.app #dim,html.app #bg{display:none}
+html.app .on .w,html.app .gap.on svg{filter:none}
 html.app #songs{display:none;z-index:21}
 html.app aside.open~#songs{display:grid}
 html.app aside{z-index:20}
@@ -156,7 +157,7 @@ body.lyr #lyrctl{display:block}
   let seen = {};
   const lineText = l => l.words.map(w => w.el.textContent).join(" ");
   function sync() {
-    const s = cat.songs[cur]; if (!s) return;
+    const s = cat.songs[cur]; if (!s || bg) return;
     if (seen.cur !== cur) {
       seen.cur = cur; img.src = mimg.src = s.art; title.textContent = mtitle.textContent = ltitle.textContent = s.title;
       artist.textContent = martist.textContent = lartist.textContent = s.artist + (s.anime ? " · " + s.anime : "");

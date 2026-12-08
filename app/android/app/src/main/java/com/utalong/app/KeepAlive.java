@@ -15,6 +15,7 @@ import android.media.MediaMetadata;
 import android.media.session.MediaSession;
 import android.media.session.PlaybackState;
 import android.os.IBinder;
+import android.os.PowerManager;
 import java.net.URL;
 
 // Keeps the process alive while the screen is off and shows the song in the notification with play, pause, next, previous and a seek bar.
@@ -27,6 +28,7 @@ public class KeepAlive extends Service {
     static Bitmap art;
 
     MediaSession ms;
+    PowerManager.WakeLock awake;
 
     static void set(Context c, String t, String a, boolean p, long position, long duration, String url) {
         title = t == null ? "Utalong" : t; artist = a == null ? "" : a; playing = p; pos = position; dur = duration;
@@ -47,6 +49,8 @@ public class KeepAlive extends Service {
         super.onCreate();
         me = this;
         getSystemService(NotificationManager.class).createNotificationChannel(new NotificationChannel("play", "Playing", NotificationManager.IMPORTANCE_LOW));
+        awake = getSystemService(PowerManager.class).newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "utalong:play");
+        awake.setReferenceCounted(false);
         ms = new MediaSession(this, "utalong");
         ms.setCallback(new MediaSession.Callback() {
             @Override public void onPlay() { emit("play", 0); }
@@ -72,6 +76,8 @@ public class KeepAlive extends Service {
     }
 
     void refresh() {
+        // the processor stays on only while a song is playing
+        if (playing) awake.acquire(); else if (awake.isHeld()) awake.release();
         ms.setMetadata(new MediaMetadata.Builder().putString(MediaMetadata.METADATA_KEY_TITLE, title).putString(MediaMetadata.METADATA_KEY_ARTIST, artist).putLong(MediaMetadata.METADATA_KEY_DURATION, dur).putBitmap(MediaMetadata.METADATA_KEY_ALBUM_ART, art).build());
         long acts = PlaybackState.ACTION_PLAY | PlaybackState.ACTION_PAUSE | PlaybackState.ACTION_PLAY_PAUSE | PlaybackState.ACTION_SKIP_TO_NEXT | PlaybackState.ACTION_SKIP_TO_PREVIOUS | PlaybackState.ACTION_SEEK_TO;
         ms.setPlaybackState(new PlaybackState.Builder().setActions(acts).setState(playing ? PlaybackState.STATE_PLAYING : PlaybackState.STATE_PAUSED, pos, playing ? 1f : 0f).build());
@@ -86,7 +92,11 @@ public class KeepAlive extends Service {
     }
 
     @Override
-    public void onDestroy() { me = null; ms.release(); super.onDestroy(); }
+    public void onDestroy() { me = null; if (awake.isHeld()) awake.release(); ms.release(); super.onDestroy(); }
+
+    // swiping the app away ends the music, so the notification goes too
+    @Override
+    public void onTaskRemoved(Intent i) { stopForeground(true); stopSelf(); }
 
     @Override
     public IBinder onBind(Intent i) { return null; }

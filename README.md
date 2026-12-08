@@ -6,9 +6,21 @@ The lyrics are written in English letters (romaji) and light up word by word whi
 
 [See every anime we cover](#songs)
 
+## Minimum requirements
+
+| | Android app | PC |
+|---|---|---|
+| System | Android 8.0 or newer | Windows 10 or 11 (macOS and Linux with `setup.sh`) |
+| Memory | 3 GB RAM | 4 GB RAM |
+| Free space | 200 MB | 1 GB |
+| Also needs | Android System WebView 108 or newer (update it in the Play Store) | Python 3.10, 3.11 or 3.12, and a current Chrome, Edge or Firefox |
+| Internet | Always, the music streams from YouTube | Always, the music streams from YouTube |
+
+On phones that close background apps to save battery, set Utalong's battery use to **Unrestricted** if the music stops with the screen off.
+
 ## Install (Windows, one time)
 
-1. Install [Python](https://www.python.org/downloads/). On the first screen, tick **Add python.exe to PATH**.
+1. Install [Python 3.12](https://www.python.org/downloads/release/python-31210/) (3.13 and newer do not work yet). On the first screen, tick **Add python.exe to PATH**.
 2. On this page, click the green **Code** button, then **Download ZIP**. Unzip it somewhere you will keep it.
 3. Double-click **`setup.cmd`** inside the folder. If Windows warns you, click **More info**, then **Run anyway**.
 
@@ -16,7 +28,7 @@ Your browser opens after a minute or two and you can start singing. The rest of 
 
 ## Android app
 
-Download `Utalong.apk` from the [latest release](https://github.com/Arin117Kaushik/utalong/releases/latest), open it on your phone and allow installs from your browser when asked. It fetches lyrics on the phone, like the desktop setup does, and keeps playing with the screen off. About 2500 songs work on the phone.
+Download `Utalong.apk` from the [latest release](https://github.com/Arin117Kaushik/utalong/releases/latest), open it on your phone and allow installs from your browser when asked. It fetches lyrics on the phone, like the desktop setup does, and keeps playing with the screen off. About 2500 songs work on the phone. **Anime playlists** on the home screen lists every anime. Playing or shuffling from a playlist stays inside it.
 
 To build it yourself: install Node and JDK 21, then `cd app`, `npm install`, `node build-www.mjs`, `npx cap sync android`, and `gradlew assembleDebug` inside `app/android`.
 
