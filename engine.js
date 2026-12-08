@@ -182,14 +182,30 @@
     }
     humanise(words, human);
     const t = song.t, h = song.h || "";
-    if (words.length * 2 !== t.length) throw new Error("word count differs");
-    let agree = 0;
-    words.forEach((w, i) => { if (h && tag(w.r) === h.slice(i * 3, i * 3 + 3)) agree++; });
+    const times = timing(words.map(w => tag(w.r)), t, h);
     let i = 0;
-    const out = lines.map(l => ({ jp: l.jp, w: l.w.map(w => { const s = t[2 * i] / 100, e = t[2 * i + 1] / 100; i++; return [s, e, w.r]; }) }));
-    return { lines: out, agree: h ? agree / words.length : null };
+    const out = lines.map(l => ({ jp: l.jp, w: l.w.map(w => [times.at[i][0], times.at[i++][1], w.r]) }));
+    return { lines: out, agree: h ? times.agree : null };
   }
 
-  const api = { init: d => { deps = d; }, lyrics, tag, parseKrc, parseYrc, parseLrc, lrcLines, lineText, humanise, matchingBlocks, romajiOf };
+  // build.apply_timing: put the checked times on matching words; the odd ones share the gap between their neighbours
+  function timing(mine, t, h) {
+    const theirs = h && h.length / 3 * 2 === t.length ? h.match(/.{3}/g) : null;
+    if (!theirs && mine.length * 2 !== t.length) throw new Error("word count differs");
+    const at = new Array(mine.length).fill(null);
+    let hit = 0;
+    if (theirs) for (const [a, b, n] of matchingBlocks(mine, theirs)) for (let k = 0; k < n; k++, hit++) at[a + k] = [t[2 * (b + k)] / 100, t[2 * (b + k) + 1] / 100];
+    else at.forEach((_, k) => { at[k] = [t[2 * k] / 100, t[2 * k + 1] / 100]; hit++; });
+    for (let k = 0; k < at.length; k++) {
+      if (at[k]) continue;
+      let end = k; while (end < at.length && !at[end]) end++;
+      const from = k ? at[k - 1][1] : Math.max(0, (at[end] ? at[end][0] : 0) - 0.3 * (end - k));
+      const to = at[end] ? Math.max(from, at[end][0]) : from + 0.3 * (end - k), step = (to - from) / (end - k);
+      for (let n = 0; k + n < end; n++) at[k + n] = [from + step * n, from + step * (n + 1)];
+    }
+    return { at, agree: hit / mine.length };
+  }
+
+  const api = { init: d => { deps = d; }, lyrics, timing, tag, parseKrc, parseYrc, parseLrc, lrcLines, lineText, humanise, matchingBlocks, romajiOf };
   if (typeof module !== "undefined" && module.exports) module.exports = api; else root.Engine = api;
 })(typeof globalThis !== "undefined" ? globalThis : this);

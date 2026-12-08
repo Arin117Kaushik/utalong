@@ -647,6 +647,7 @@ def checked_lyrics(ja, hit, s):
     if s.get("ja"):  # picked by hand: search under the same Japanese names again
         return lyrics(s["ja"][0], s["ja"][1], dur, [s["ja"][1]], [s["ja"][0]])
     best = lyrics_for(ja, hit, None, title, artist, s["id"], dur)
+    used = {k: getattr(META, k, None) for k in ("ne", "kg", "lr", "sp")}
     if fingerprint(best[0]) != s["key"]:  # some songs were searched under their plain names
         for names in ((), ([title], [artist])):
             try:
@@ -655,6 +656,8 @@ def checked_lyrics(ja, hit, s):
                 continue
             if fingerprint(other[0]) == s["key"]:
                 return other
+    for k, v in used.items():
+        setattr(META, k, v)
     return best
 
 def retry():

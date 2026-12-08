@@ -28,7 +28,7 @@ Your browser opens after a minute or two and you can start singing. The rest of 
 
 ## Android app
 
-Download `Utalong.apk` from the [latest release](https://github.com/Arin117Kaushik/utalong/releases/latest), open it on your phone and allow installs from your browser when asked. It fetches lyrics on the phone, like the desktop setup does, and keeps playing with the screen off. About 2500 songs work on the phone. **Anime playlists** on the home screen lists every anime. Playing or shuffling from a playlist stays inside it.
+Download `Utalong.apk` from the [latest release](https://github.com/Arin117Kaushik/utalong/releases/latest), open it on your phone and allow installs from your browser when asked. It fetches lyrics on the phone, like the desktop setup does, and keeps playing with the screen off. About 2700 songs work on the phone. **Anime playlists** on the home screen lists every anime. Playing or shuffling from a playlist stays inside it.
 
 To build it yourself: install Node and JDK 21, then `cd app`, `npm install`, `node build-www.mjs`, `npx cap sync android`, and `gradlew assembleDebug` inside `app/android`.
 

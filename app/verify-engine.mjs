@@ -18,8 +18,9 @@ Engine.init({
 });
 const songs = JSON.parse(fs.readFileSync("../songs.json", "utf8")).songs;
 const recs = JSON.parse(fs.readFileSync("../data/sources.json", "utf8"));
-const MIN = +(process.env.MIN || 0.85), report = {}, keep = {};
-const queue = songs.filter(s => recs[s.id] && recs[s.id].sp);
+const MIN = +(process.env.MIN || 0.85), read = (f, d) => !process.env.ALL && fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : d;
+const keep = read("sources.json", {}), report = read("../data/engine-report.json", {});
+const queue = songs.filter(s => !keep[s.id] && recs[s.id] && recs[s.id].sp);
 let done = 0;
 async function worker() {
   while (queue.length) {
