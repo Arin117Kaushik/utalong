@@ -7,6 +7,7 @@ build.py setup            fetch every shared song with its checked timing (songs
 build.py retry            try other lyrics for songs that failed the audio check
 build.py export           write songs.json and the song list in README.md
 """
+import functools
 import base64, colorsys, difflib, hashlib, io, json, re, sys, threading, time, unicodedata, webbrowser, zlib
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -370,7 +371,7 @@ def add(yt, link, label="", anime=""):
     return vid
 
 # other recordings of a song: their timing would not match the lyrics
-BAD = re.compile(r"instrumental|karaoke|off.?vocal|remix|\blive\b|\bcover|tv.?(size|edit|ver)|anime.?ver|game.?size|short.?ver|"
+BAD = re.compile(r"instrumental|karaoke|off.?vocal|remix|\blive\b|\bcover|tv.?(size|edit|ver)|anime.?ver|game.?size|short.?ver|ショートサイズ|TVサイズ|"
                  r"english|piano|acoustic|orchestra|first take|8.?bit|music box|sped.?up|nightcore", re.I)
 
 def sounds_like(ja_hits, vid, title, artist_names):
@@ -384,6 +385,12 @@ def sounds_like(ja_hits, vid, title, artist_names):
     title_ok = difflib.SequenceMatcher(None, t, spoken(bare(title))).ratio() >= 0.75
     artist_ok = any(name_sounds(n, a) for n in names for a in artist_names)
     return title_ok, artist_ok
+
+@functools.lru_cache(maxsize=4096)
+def artist_ids(en, name):
+    """YouTube Music's own artist pages for a name: it knows that Riko Azuna is 安月名莉子, a tokenizer does not."""
+    found = en.search(name, filter="artists", limit=3)
+    return frozenset(x["browseId"] for x in found[:2] if x.get("browseId"))
 
 def match(en, ja, title, artist):
     """The official upload of exactly this song by exactly this artist, or LookupError."""
@@ -400,6 +407,10 @@ def match(en, ja, title, artist):
     for x in hits[:5]:
         title_ok, artist_ok = sounds_like(jhits, x["videoId"], title, names)
         if (title_ok or same_title(x["title"], title)) and (artist_ok or x["videoId"] in by_artist):
+            return x, jhits
+    ids = frozenset().union(*(artist_ids(en, n) for n in names[:3]))
+    for x in hits[:5]:
+        if ids & {a.get("id") for a in x.get("artists", [])} and (same_title(x["title"], title) or sounds_like(jhits, x["videoId"], title, names)[0]):
             return x, jhits
     raise LookupError("no upload matching both title and artist")
 

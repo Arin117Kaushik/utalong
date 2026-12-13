@@ -28,7 +28,7 @@ Your browser opens after a minute or two and you can start singing. The rest of 
 
 ## Android app
 
-Download `Utalong.apk` from the [latest release](https://github.com/Arin117Kaushik/utalong/releases/latest), open it on your phone and allow installs from your browser when asked. It fetches lyrics on the phone, like the desktop setup does, and keeps playing with the screen off. About 3850 songs work on the phone. **Anime playlists** on the home screen lists every anime. Playing or shuffling from a playlist stays inside it.
+Download `Utalong.apk` from the [latest release](https://github.com/Arin117Kaushik/utalong/releases/latest), open it on your phone and allow installs from your browser when asked. It fetches lyrics on the phone, like the desktop setup does, and keeps playing with the screen off. About 5250 songs work on the phone. **Anime playlists** on the home screen lists every anime. Playing or shuffling from a playlist stays inside it.
 
 To build it yourself: install Node and JDK 21, then `cd app`, `npm install`, `node build-www.mjs`, `npx cap sync android`, and `gradlew assembleDebug` inside `app/android`.
 
@@ -123,7 +123,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 <!-- songs -->
 ## Songs by anime
 
-3971 songs from 1181 anime, A to Z. Each song links to YouTube.
+5401 songs from 1658 anime, A to Z. Each song links to YouTube.
 
 [0-9](#0-9) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Y](#y) · [Z](#z) · [Other](#other)
 
@@ -136,6 +136,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### 11eyes
 
 - [Arrival of Tears](https://youtu.be/eoV7GAMCxMg) · Ayane
+
+### 16bit Sensation: Another Layer
+
+- [65535](https://youtu.be/K-dcK48CTEE) · Shoko Nakagawa
+- [Link ~past and future~](https://youtu.be/-ubJ_DIm2P8) · Aoi Koga
 
 ### 2.43: Seiin High School Boys Volleyball Team
 
@@ -160,6 +165,8 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### 7SEEDS
 
 - [Ark](https://youtu.be/e1BFPIAnG20) · Amatsuki
+- [From The Seeds](https://youtu.be/chWRqyv9NRs) · Mone Kamishiraishi
+- [Synchro](https://youtu.be/XpYFmO5RT5k) · CIDERGIRL
 - [WISH](https://youtu.be/G_TUU10cSpM) · majiko
 
 ### 7th Time Loop: The Villainess Enjoys a Carefree Life Married to Her Worst Enemy!
@@ -183,9 +190,20 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ## A
 
+### A Bridge to the Starry Skies
+
+- [Hoshikaze no Horoscope](https://youtu.be/sirNBWdItyI) · nomico
+
+### A Centaur's Life
+
+- [Edelweiss](https://youtu.be/1GdivZ_DLa4) · Asaka
+- [Edelweiss (English Version)](https://youtu.be/gG5_hqkU61M) · Asaka
+- [Oshiete Darwin](https://youtu.be/GZixis6F-7E) · Purely Monster
+
 ### A Certain Magical Index
 
 - [Chikaigoto~Sukoshi dake Mou Ichido~](https://youtu.be/RSBtGDlYcN4) · IKU
+- [FIXED STAR](https://youtu.be/33wLmyUOhoc) · Mami Kawada
 - [Gravitation](https://youtu.be/vbayKbtyp1A) · Maon Kurosaki
 - [Magic∞world](https://youtu.be/tl9PcFq_zhw) · Maon Kurosaki
 - [masterpiece](https://youtu.be/tDWfOp4RwjU) · Mami Kawada
@@ -216,10 +234,21 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### A Couple of Cuckoos
 
+- [Anata de Nakucha](https://youtu.be/E7ZNcZuJ4-o) · 22/7
 - [Dekoboko](https://youtu.be/L_Bkf00dmCA) · Kiyoe Yoshioka
 - [Glitter](https://youtu.be/04hiGHax01g) · sumika
 - [HELLO HELLO HELLO](https://youtu.be/ahdxxYEIhgg) · Eir Aoi
+- [Kimi ga Kureta Mono](https://youtu.be/Yrh6k73PeNc) · asmi
 - [Shikaku Unmei](https://youtu.be/NWjfkLelnwY) · Sangatsu no Phantasia
+
+### A Dark Rabbit Has Seven Lives
+
+- [Once](https://youtu.be/C32on7Po9zA) · Hitomi Harada
+- [Utsusemi](https://youtu.be/RhccYGHiSRw) · Akiko Shikata
+
+### A Destructive God Sits Next to Me
+
+- [FREEDOM de Muda ni Muteki!!](https://youtu.be/U23z6Hp2p0k) · AOP
 
 ### A Galaxy Next Door
 
@@ -230,10 +259,34 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Mugen Trip](https://youtu.be/hDGKXToz3zo) · Nakigoto
 - [Prologue](https://youtu.be/ElMaMAjconY) · Nornis
 
+### A Girl & Her Guard Dog
+
+- [Magie×Magie](https://youtu.be/feIeYGcV4xQ) · Akari Kito
+- [Suki ni Naccha Dame na Hito](https://youtu.be/CpEU6J1VoPs) · Masayoshi Oishi
+
+### A Good Librarian Like a Good Shepherd
+
+- [Aozora to Green Belt](https://youtu.be/s9U4mHDAbeI) · Hagumi Nishizawa
+- [On my Sheep](https://youtu.be/KaxSBkJxM7c) · Mitsuki Nakae
+
+### A.I.C.O.: Incarnation
+
+- [A.I.C.O.](https://youtu.be/Ys1vFxdf65I) · TRUE
+- [Michi no Kanata](https://youtu.be/24DDBte5O2U) · Haruka Shiraishi
+
 ### A Journey Through Another World: Raising Kids While Adventuring
 
 - [MAKUAKE](https://youtu.be/s5YI8Wt5hs4) · GOHOBI
 - [Yururing Travel days](https://youtu.be/qS_aONIIBbw) · Tebasaki Sensation
+
+### A Letter to Momo
+
+- [Uwasa no Onna](https://youtu.be/hsnyg8o1lLk) · Kiyoshi Maekawa
+
+### A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires
+
+- [Goodbye Lullaby](https://youtu.be/igpVI81vhUU) · Aguri Onishi
+- [Q.E.D.](https://youtu.be/OxcXnxHIVJw) · Yui Ogura
 
 ### A Lull in the Sea
 
@@ -242,6 +295,17 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [lull ~Earth color of a calm~](https://youtu.be/0_WEoEyRvaY) · Ray
 - [lull ~Soshite Bokura wa~](https://youtu.be/GQgXPByTaIA) · Ray
 - [Mitsuba no Musubime](https://youtu.be/7bmu9TSIXNU) · yanaginagi
+
+### A Ninja and an Assassin Under One Roof
+
+- [NinKoro Dance](https://youtu.be/GCe0Dmy6Xf8) · HoneyWorks feat. HaKoniwalily
+- [Yaren no? Endless](https://youtu.be/BOzG02a-aL0) · Kana Hanazawa
+
+### A Nobody's Way Up to an Exploration Hero
+
+- [MOVE ON BABY](https://youtu.be/JWg_SEvomAE) · SMILE PRINCESS
+- [Strobe Fantasy](https://youtu.be/lu3bQ0bZQ24) · May'n
+- [Up Start](https://youtu.be/P4_0fXA6VCk) · Amatsuki
 
 ### A Place Further Than the Universe
 
@@ -260,6 +324,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [GET BACK](https://youtu.be/sWU2TJ1IJ9A) · FLOW
 - [Sorrow](https://youtu.be/_M6NCJvuA2c) · FLOW
 
+### A Salad Bowl of Eccentrics
+
+- [Gif ni Ted](https://youtu.be/6ci9PqWHdiI) · WANUKA
+
 ### A Sign of Affection
 
 - [snowspring](https://youtu.be/JKGwmoCl4Tc) · ChoQMay
@@ -275,6 +343,15 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Ashita no Kimi sae Ireba Ii.](https://youtu.be/fMzaRsR6OwM) · ChouCho
 - [Donna Hoshizora yori mo, Donna Omoide yori mo (Piano Version)](https://youtu.be/lgjXvzk3wCU) · Aira Yuuki
 
+### A Star Brighter Than the Sun
+
+- [Stellar Days](https://youtu.be/kO1Czg-KORY) · Motohiro Hata
+
+### A Tale of the Secret Saint
+
+- [Flare of Soul](https://youtu.be/xluQ-LC7Vyc) · KAYA
+- [STELLAR](https://youtu.be/vWWqtH9GnD8) · UTAHIME DREAM All Stars
+
 ### A Whisker Away
 
 - [Hana ni Bourei](https://youtu.be/qaOPHnbaBdM) · Yorushika
@@ -284,7 +361,9 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### A Wild Last Boss Appeared!
 
 - [Level o Agete Butsuri de Naguru](https://youtu.be/x3lFIkOg-WQ) · KISIDA KYODAN & THE AKEBOSI ROCKETS
+- [Melodic Impact](https://youtu.be/0vWOL1VzF_M) · Suspended 4th
 - [Migi Hidari](https://youtu.be/7yVVwexVOtE) · Yuka Nagase
+- [Yurete Skirt](https://youtu.be/lORCFOCksK8) · Chakura
 
 ### Absolute Duo
 
@@ -311,12 +390,23 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### Ace of the Diamond
 
+- [BLOOM OF YOUTH](https://youtu.be/oYiQV2ua1CQ) · OxT
+- [BLUE WINDING ROAD](https://youtu.be/O_lJ6d2qedw) · Seidou Koukou Yakyuu-bu
+- [BRAND NEW BLUE](https://youtu.be/gVBbjJxv23w) · Ryota Osaka with Masayoshi Oishi
+- [Chance!](https://youtu.be/MNzIIZzqAVU) · Suzuko Mimori
 - [CLOUD NINE](https://youtu.be/1NOxz99IQqM) · Seidou Koukou Yakyuu-bu
+- [Everlasting Dream](https://youtu.be/jVj3gjPscv0) · OxT
 - [FINAL VICTORY](https://youtu.be/ah1Ui9XBvXc) · Seidou Koukou Yakyuu-bu
 - [Go EXCEED!!](https://youtu.be/Pf1rqYWhUB4) · Tom-H@ck featuring Masayoshi Oishi
+- [Golden After School](https://youtu.be/4qhROA2isBY) · OxT
 - [Hashire! Mirai](https://youtu.be/BghTnzcat08) · GLAY
+- [HEROES](https://youtu.be/sAamqNdIsA4) · GLAY
+- [KIMERO!!](https://youtu.be/XeY92DYug1c) · OxT
+- [Kodou Escalation](https://youtu.be/9jHjczjEM9A) · Maaya Uchida
 - [Perfect HERO](https://youtu.be/eZdnlkdidVw) · Tom-H@ck featuring Masayoshi Oishi
+- [Ryuusei no Howl](https://youtu.be/DMu8CJFnEhQ) · GLAY
 - [Seek Diamonds](https://youtu.be/rSj5O5biEXw) · Yoko Hikasa
+- [Sora ga Aozora de Aru Tame ni](https://youtu.be/6L4qNbFffXE) · GLAY
 
 ### Actually, I Am...
 
@@ -331,21 +421,44 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Ai no Sei de Nemurenai](https://youtu.be/GulAx414wDU) · Aki Misato
 
+### Afro Samurai: Resurrection
+
+- [BLOODY SAMURAI](https://youtu.be/ppLytsnvUGw) · BLACK KNIGHTS, DEXTER WIGGLES & THEA VAN SEIJEN
+- [BROTHER'S KEEPER](https://youtu.be/9hmXpph37eQ) · REVEREND WILLIAM BURKS, THE RZA & INFINITE
+- [FIGHT FOR YOU](https://youtu.be/0cm0WvEoFKg) · THEA VAN SEIJEN
+- [GIRL SAMURAI LULLABY](https://youtu.be/tteMVBE6ZEo) · RAH DIGGA & STONE MECCA
+- [NAPPY AFRO](https://youtu.be/XMvElP-ans4) · BOY JONES
+
+### After-School Hanako-kun
+
+- [Koi! Koi Koi](https://youtu.be/7uON6LYwp7Q) · Akari Kito & Chitose Morinaga・Mai Kanazawa・Yuuri Yoshida
+
 ### After the Rain
 
 - [Nostalgic Rainfall](https://youtu.be/9hECSMmjfzA) · CHiCO with HoneyWorks
 - [Ref:rain](https://youtu.be/XF1Cblkt3Ic) · Aimer
+
+### Afterlost
+
+- [Kotae](https://youtu.be/vrKx8D-ZIiI) · Mao Abe
 
 ### Agents of the Four Seasons: Dance of Spring
 
 - [Hanaikada](https://youtu.be/D2NCBYZ6Diw) · Orangestar feat. Kase
 - [Petals](https://youtu.be/P3HiFyh_Ikk) · Orangestar feat. Kase
 
+### Ah! My Goddess
+
+- [Negai](https://youtu.be/gvcpb7UgabA) · Yoko Ishida
+- [WING](https://youtu.be/2EIo0CoS1Ks) · Yoko Takahashi
+
 ### Aharen-san is Indecipherable
 
 - [AHAREN HEART](https://youtu.be/fj9YdJdaacM) · Inori Minase
+- [Binetsuma](https://youtu.be/lvbmLwNJpt0) · Zutto Mayonaka de Ii no ni.
 - [Hanarenai Kyori](https://youtu.be/heSr4QKtquk) · TrySail
 - [Kyori-kan](https://youtu.be/UzHLKeQHYm8) · HaKoniwalily
+- [Twilight](https://youtu.be/oRUsaDMG_Es) · shallm
 
 ### Ahiru no Sora
 
@@ -382,6 +495,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [The end of escape](https://youtu.be/QSU9cZNBSXQ) · fripSide×angela
 - [Yoru wa Nemureru kai?](https://youtu.be/Ca6u6YMnyWw) · flumpool
 
+### Akagi
+
+- [Akagi](https://youtu.be/8wSI-6Lj7mE) · Maximum the Hormone
+- [Nantoka Nare](https://youtu.be/6jVamg9GHKk) · Furuido
+
 ### Akame ga Kill
 
 - [Liar Mask](https://youtu.be/hEvLtFnbF7c) · Rika Mayama
@@ -397,6 +515,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [AKANE On My Mind ~ Manjuu Kowai](https://youtu.be/sUKOxmDa68o) · Keisuke Kuwata
 - [Hitotarashi](https://youtu.be/oRgBsY7cMs4) · Keisuke Kuwata
 
+### Akane-iro ni Somaru Saka
+
+- [Hatsukoi Parachute](https://youtu.be/6UXPOs2n_8M) · Miyuki Hashimoto
+
 ### Akashic Records of Bastard Magical Instructor
 
 - [Blow out](https://youtu.be/4x7tKIiXrvk) · Konomi Suzuki
@@ -405,6 +527,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Baton](https://youtu.be/dB-cLiYsRwY) · Manatsu Murakami
 - [Hajimari no Setsuna](https://youtu.be/T9_Tzxe4VSs) · Roubai Gakuen Chuutoubu 1-nen 3-kumi
+
+### Akiba's Trip: The Animation
+
+- [Ikken Rakuchaku Goyoujin](https://youtu.be/yGXURnhgAJo) · Earphones
 
 ### Akira
 
@@ -426,6 +552,25 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [GENESIS](https://youtu.be/mA0prO6OCE0) · Eir Aoi
 - [&Z](https://youtu.be/pHlxEMCu4E8) · SawanoHiroyuki\[nZk\]:mizuki
 
+### All Out!!
+
+- [Flower](https://youtu.be/igav36VQTD4) · Lenny code fiction
+- [Seija no Koushin](https://youtu.be/ec1UB9Xktgg) · CIVILIAN
+
+### Always a Catch!
+
+- [Chikai wa Kyunto.](https://youtu.be/jg-yXfUlPNI) · HoneyWorks feat. Airi Suzuki
+
+### Alya Sometimes Hides Her Feelings in Russian
+
+- [CHE.R.RY](https://youtu.be/us9oatTmBVI) · Sumire Uesaka
+- [Chiisana Koi no Uta](https://youtu.be/W8LIW8ciGjM) · Sumire Uesaka
+- [Gakuen Tengoku](https://youtu.be/1UNJx4KBWqU) · Sumire Uesaka
+- [Hare Hare Yukai](https://youtu.be/YbKqZF3wc5g) · Sumire Uesaka
+- [Kawaikute Gomen](https://youtu.be/8u6hcGpsJTE) · Sumire Uesaka
+- [Kimagure Romantic](https://youtu.be/ZX9KkHhAlXY) · Sumire Uesaka
+- [Omoide ga Ippai](https://youtu.be/TFOJzZNMFyQ) · Sumire Uesaka
+
 ### Am I Actually the Strongest?
 
 - [HimiCHU★Puri Love Magic](https://youtu.be/ivysihtbEqY) · Star★Shiμ'ne!!!
@@ -446,6 +591,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Elementario de Aimashou!](https://youtu.be/UuwrxuwuHBY) · BRILLIANT4
 - [Extra Magic Hour](https://youtu.be/H8LZko3oZpo) · AKINO with bless4
 
+### Amanchu!
+
+- [Futari Shoujo](https://youtu.be/pmkiXYviwXQ) · Tekopikari
+- [Million Clouds](https://youtu.be/w2ZnqrpHUKU) · Maaya Sakamoto
+
 ### Ameku M.D.: Doctor Detective
 
 - [SCOPE](https://youtu.be/hNbgo3VFJNo) · Aimer
@@ -456,6 +606,19 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Hoshiboshi no Wataridori](https://youtu.be/zRvKbU-fUtM) · yanaginagi
 - [Recall](https://youtu.be/E6bQr-GIFkU) · Ray
 - [Zoetrope](https://youtu.be/jqEbPJJidME) · yanaginagi
+
+### An Adventurer's Daily Grind at Age 29
+
+- [Kimi no Tonari wa Kuuki ga Oishii](https://youtu.be/yKS8cnFfu-g) · HoneyWorks feat.Kotoha
+
+### An Observation Log of My Fiancée Who Calls Herself a Villainess
+
+- [Magic](https://youtu.be/-Q81D432VEM) · RLOEVO
+
+### And Yet the Town Moves
+
+- [DOWN TOWN](https://youtu.be/eeXaWD_UjZw) · Maaya Sakamoto
+- [Maids Sanjou!](https://youtu.be/Xu3ew8Z5660) · Maids
 
 ### And You Thought There Is Never a Girl Online?
 
@@ -477,12 +640,31 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Vital](https://youtu.be/1UKVmfUWwL8) · Masaaki Endoh
 
+### Anime-Gataris
+
+- [Aikotoba](https://youtu.be/LybKjS4Ouc8) · GARNiDELiA
+- [Good Luck Lilac](https://youtu.be/95RaCDmuXlg) · GATALIS
+
+### Anne-Happy
+
+- [Ashita de Ii kara](https://youtu.be/VJHKDliJqlQ) · Happy Clover
+- [PUNCH☆MIND☆HAPPINESS](https://youtu.be/EHub6MLw_8Q) · Happy Clover
+
+### Anne Shirley
+
+- [heart](https://youtu.be/xr_AFnoI7L0) · Laura day romance
+- [Yokan](https://youtu.be/iLP2rV7-riA) · Tota
+
 ### Anohana
 
 - [Aoi Shiori](https://youtu.be/rhQBXoaTLx0) · Galileo Galilei
 - [Circle Game](https://youtu.be/RoSSbIdGFKk) · Galileo Galilei
 - [Dear Love](https://youtu.be/Lps4BaoJrcY) · REMEDIOS
 - [secret base](https://youtu.be/B0GpxW8K0vY) · Ai Kayano
+
+### Anonymous Noise
+
+- [High School \[ANIME SIDE\] -Alternative-](https://youtu.be/zxeRJ_RLenc) · in NO hurry to shout;
 
 ### Another
 
@@ -500,12 +682,20 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Aoashi
 
 - [Blue Diary](https://youtu.be/qvsag27DC_0) · Rinne
+- [Fortress Defense](https://youtu.be/AeR75isPtxk) · 10-FEET
 - [Mu Shinpakusuu](https://youtu.be/2QVVO0LKWjo) · \[Alexandros\]
 - [Presence](https://youtu.be/GZMq2HPHoj4) · Superfly
+- [Triangle](https://youtu.be/pJi5eQaowZI) · Ai Higuchi
 
 ### Aoi Bungaku Series
 
 - [We say hello](https://youtu.be/mWdt18TyPKU) · Manami
+
+### AOKANA: Four Rhythm Across the Blue
+
+- [a-gain](https://youtu.be/IZwdRtQo4SI) · Ray
+- [Contrail~Kiseki~](https://youtu.be/I8nWEHvXNHk) · Mami Kawada
+- [Kimi to Ita Sora](https://youtu.be/ENYTPVKLyWc) · Ray
 
 ### Apocalypse Bringer Mynoghra: World Conquest Starts with the Civilization of Ruin
 
@@ -534,6 +724,8 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### Arakawa Under the Bridge
 
+- [Akai Coat](https://youtu.be/gXfC57riFb4) · Suneohair
+- [COSMOS vs ALIEN](https://youtu.be/0c0S81ubcxw) · Etsuko Yakushimaru
 - [Sakasama Bridge](https://youtu.be/yplIq30AAwY) · Suneohair
 - [Venus to Jesus](https://youtu.be/jirLJ76W5mc) · Etsuko Yakushimaru
 
@@ -546,9 +738,22 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Rainbow](https://youtu.be/QWkzJ-snoVQ) · ROUND TABLE feat. Nino
 - [Undine](https://youtu.be/dhweqnnDUnI) · Yui Makino
 
+### Aria the Natural
+
+- [Euphoria ~Hikigatari ver~](https://youtu.be/O4r4qIEeZ0w) · Yui Makino
+- [Natsumachi](https://youtu.be/ZpNgneyRxuw) · ROUND TABLE feat. Nino
+- [Smile Again](https://youtu.be/yGfqJryqbk8) · Erino Hazuki
+
+### Aria the Origination
+
+- [Kin no Nami Sen no Nami](https://youtu.be/iiOtw6d-_ZQ) · Akino Arai
+- [Spirale](https://youtu.be/LlxB-fSaj2I) · Yui Makino
+
 ### Aria the Scarlet Ammo
 
+- [Bull's Eye](https://youtu.be/JtL9MPQ7R7M) · nano
 - [Camellia no Hitomi](https://youtu.be/l5GHA-9Fkqs) · Aiko Nakano
+- [Pulse](https://youtu.be/kWUASo51K2s) · Team AA
 - [Scarlet Ballet](https://youtu.be/nzqGDtOO_10) · May'n
 
 ### Arifureta: From Commonplace to World's Strongest
@@ -562,6 +767,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [The other story](https://youtu.be/ZtWtbl_ErKI) · DOBERMAN INFINITY
 - [Unending Wish](https://youtu.be/16izXZuwaxA) · Void\_Chords feat. MindaRyn
 
+### Arknights: Perish in Frost
+
+- [ACHE in PULSE](https://youtu.be/yTBfOb7__hs) · MYTH & ROID
+- [R.I.P.](https://youtu.be/C3-MuqOecOs) · ReoNa
+
 ### Arknights: Prelude to Dawn
 
 - [Alive](https://youtu.be/B4NmHuY3ZDk) · ReoNa
@@ -570,6 +780,13 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Armed Girl's Machiavellism
 
 - [Shocking Blue](https://youtu.be/2e9KPOREsqE) · Miku Ito
+
+### Arpeggio of Blue Steel
+
+- [Blue Field](https://youtu.be/asTe4oINtCw) · Trident
+- [Innocent Blue](https://youtu.be/FVtAjJyrZ9U) · Trident
+- [Purest Blue](https://youtu.be/b-AkdBDsJio) · Trident
+- [SAVIOR OF SONG](https://youtu.be/Zj6OidMy-70) · nano feat. MY FIRST STORY
 
 ### Arte
 
@@ -582,6 +799,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Familiar](https://youtu.be/8WL1ROK3aeo) · Yuki Tanaka
 - [Finally](https://youtu.be/RfGHSp4oViI) · Kana Hanazawa
 - [SKILLAWAKE](https://youtu.be/qUjzCM4Oz0g) · PassCode
+- [Still Water](https://youtu.be/OVgQiLAoeEk) · Rico Sasaki
+
+### As Miss Beelzebub Likes.
+
+- [Pink Lemonade](https://youtu.be/tgcmRQcQDdA) · Sangatsu no Phantasia
 
 ### Ascendance of a Bookworm
 
@@ -591,6 +813,8 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Kami-kazari no Tenshi](https://youtu.be/Niaz-7aFN1g) · Megumi Nakajima
 - [Kotoba ni Dekinai](https://youtu.be/qRYRSQFqY-g) · Maaya Sakamoto
 - [Masshiro](https://youtu.be/f8aL4Nq7CIE) · Sumire Morohoshi
+- [Pages](https://youtu.be/Ce6DFAovORA) · Little Glee Monster
+- [Power of Love](https://youtu.be/y5FF8W3nldU) · Kana Nishino
 - [Tsumujikaze](https://youtu.be/yvpZ9tgoMiU) · Sumire Morohoshi
 
 ### Asobi Asobase
@@ -619,19 +843,53 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Share the light](https://youtu.be/oLCmyU-o3zw) · Run Girls, Run!
 
+### Assault Lily Bouquet
+
+- [Edel Lilie](https://youtu.be/J4qlwNz4y5s) · Hitotsuyanagi-tai
+- [Heart+Heart](https://youtu.be/txCPOlAQjGE) · Hikaru Akao & Yuuko Natsuyoshi
+- [Mabataki](https://youtu.be/GU1tQrU1B5s) · Miku Ito
+- [Sacred world](https://youtu.be/4b3deIpxkSk) · RAISE A SUILEN
+
+### Astarotte's Toy!
+
+- [Manatsu no Photograph](https://youtu.be/ZJSaX_YAOQ4) · azusa
+- [Tenshi no CLOVER](https://youtu.be/IBfchZPDQZ8) · Aimi
+
+### Asteroid in Love
+
+- [Aruite Ikou!](https://youtu.be/RaHVqxvximc) · Nao Toyama
+- [Yozora](https://youtu.be/jJX9PsnLwJk) · Minori Suzuki
+
 ### Astra Lost in Space
 
+- [Glow at the Velocity of Light](https://youtu.be/avY0bQBKgAE) · Riko Azuna
 - [star\*frost](https://youtu.be/5nh8-ZJL46Y) · nonoc
+
+### Atelier Ryza: Ever Darkness & the Secret Hideout
+
+- [Arrow](https://youtu.be/Seq-mrsmKaE) · Awkmiu
+- [Golden Ray](https://youtu.be/u6Fs5ry2bEc) · Sangatsu no Phantasia
+
+### Atri: My Dear Moments
+
+- [Ano Hikari](https://youtu.be/ofgINVruAT4) · Nogizaka46
+- [Dear Moments](https://youtu.be/l3PAVZ1vSkk) · Hikaru Akao
+- [Hikari Hanate!](https://youtu.be/ihaE_4246ig) · Mami Yanagi
+- [YES to NO no Aida ni](https://youtu.be/U7FoXFIEfN8) · 22/7
 
 ### Attack on Titan
 
 - [Akatsuki no Requiem](https://youtu.be/KFETh_4GbcM) · Linked Horizon
 - [Akuma no Ko](https://youtu.be/tdzsOODJiX8) · Ai Higuchi
+- [Barricades](https://youtu.be/N88lgPQXL1w) · yosh, Gemie, mpi
 - [Boku no Sensou](https://youtu.be/7ASDxYz3KyE) · Shinsei Kamattechan
+- [Call your name](https://youtu.be/oLyXJHsYCq8) · mpi & CASG
 - [Call your name \<Gv\>](https://youtu.be/glCgRS8eGhs) · Gemie
 - [great escape](https://youtu.be/mWIaFbHG44s) · cinema staff
 - [Guren no Yumiya](https://youtu.be/2B6nj38AdD0) · Linked Horizon
+- [Guren no Zahyou](https://youtu.be/ZrR48x851AU) · Linked Horizon
 - [Itterasshai](https://youtu.be/sgQWCZWuTAs) · Ai Higuchi
+- [Jiyuu no Daishou](https://youtu.be/IWkCObSEPFc) · Linked Horizon
 - [Jiyuu no Tsubasa](https://youtu.be/W8UNLOOogU4) · Linked Horizon
 - [Name of Love](https://youtu.be/XV0R-5GxyyU) · cinema staff
 - [Nisen-nen... Moshiku wa... Niman-nen Go no Kimi e...](https://youtu.be/Dl2mFdZN6M0) · Linked Horizon
@@ -641,10 +899,23 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Shinzou wo Sasageyo](https://youtu.be/8QPyFlJNmus) · Linked Horizon
 - [Shougeki](https://youtu.be/Ccidm4djKaM) · Yuko Ando
 - [Shoukei to Shikabane no Michi](https://youtu.be/czJHHta2vz8) · Linked Horizon
+- [The Reluctant Heroes](https://youtu.be/nMNU9lhVdy4) · mpi
 - [The Rumbling](https://youtu.be/qpHvj5pvvhg) · SiM
 - [UNDER THE TREE](https://youtu.be/XODtqpgaox0) · SiM
 - [Utsukushiki Zankoku na Sekai](https://youtu.be/BbTR1i2UrqM) · Yoko Hikasa
+- [Vogel im Käfig](https://youtu.be/H76_uW1Fnso) · Cyua
 - [Yuugure no Tori](https://youtu.be/akKQ3N6Lk2I) · Shinsei Kamattechan
+
+### Ave Mujica: The Die is Cast
+
+- [Crucifix X](https://youtu.be/mYsB2uplvB0) · Ave Mujica
+- [Georgette Me, Georgette You](https://youtu.be/vKDa7yfpd2M) · Ave Mujica
+- [KiLLKiSS](https://youtu.be/RexyoaXaQ1o) · Ave Mujica
+
+### Ayakashi Triangle
+
+- [Itowanai](https://youtu.be/H2GZ-aQiGv8) · MIMiNARI feat. Miyu Tomita, Kana Ichinose
+- [Neppuu wa Ruten Suru](https://youtu.be/rAoJC-CKEmE) · Philosophy no Dance
 
 ### Azur Lane
 
@@ -654,7 +925,12 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### B: The Beginning
 
+- [Be Down](https://youtu.be/7o4l6rj-pR0) · ACCAMER
 - [The Perfect World](https://youtu.be/MnG6KUfnhWk) · Marty Friedman feat. Jean-Ken Johnny, KenKen
+
+### Baby Steps
+
+- [Believe in yourself](https://youtu.be/NzDJIPNT_T0) · Mao Abe
 
 ### Back Street Girls: Gokudols
 
@@ -665,6 +941,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### Backflip!!
 
+- [Anata ga Iru](https://youtu.be/IdrEH9aHFfA) · wacci
 - [Seishun no Enbu](https://youtu.be/bgCaQZPigJQ) · Centimillimental
 
 ### Backstabbed in a Backwater Dungeon
@@ -672,9 +949,17 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Hira yori Rai ya, Sarari ya Takaki](https://youtu.be/SmozH2HbNI8) · Tei
 - [Shirogarasu](https://youtu.be/6DgXTP6Y59I) · Nowlu
 
+### Bad Girl
+
+- [BAD SURPRISE](https://youtu.be/T_q7ulTOxFw) · Tenrou-gun
+- [Heart Kaki Mawashite Ageru♡](https://youtu.be/sAXoDCvRyhA) · Miharu Hanai
+- [Super Big Love!](https://youtu.be/n9cTW8IKD0w) · Tenrou-gun
+
 ### Baka & Test: Summon the Beasts
 
+- [Getsuyou wa Kirai](https://youtu.be/muGtAK1fqPI) · milktub
 - [Perfect-area complete!](https://youtu.be/pdCm6dqLchg) · Natsuko Aso
+- [Renai Koujou committee](https://youtu.be/ZLJsBUcd4TQ) · Natsuko Aso
 
 ### Bakemonogatari
 
@@ -684,6 +969,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Baki
 
 - [BEASTFUL](https://youtu.be/Y2ybjPeibNQ) · GRANRODEO
+- [BEAUTIFUL BEAST](https://youtu.be/7b-gqG0_EuM) · DEVIL NO ID
 - [DEAD STROKE](https://youtu.be/HBvGI_UXgfo) · Ena Fujita
 - [RESOLVE](https://youtu.be/4636d06cZd0) · Azusa Tadokoro
 - [The Gong of Knockout](https://youtu.be/uX5L3BwyY0w) · Fear, and Loathing in Las Vegas
@@ -705,7 +991,13 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### BanG Dream!
 
+- [BRAVE JEWEL](https://youtu.be/MHXRfiufs2o) · Roselia
 - [Don't be afraid](https://youtu.be/hPnvMOyGgzc) · Glitter\*Green
+- [Hitoshizuku](https://youtu.be/bqDL0mTUiLs) · MyGO!!!!!
+- [Jumpin'](https://youtu.be/SIF5yp2lNqA) · Poppin'Party
+- [Kizuna Music♪](https://youtu.be/rvKC_BDWo0o) · Poppin'Party
+- [Safe and Sound](https://youtu.be/l4JL3HYzEqs) · Roselia
+- [Shiori](https://youtu.be/SgJFZEI6GSw) · MyGO!!!!!
 - [Teardrops](https://youtu.be/lOE3DB6Ur4A) · Poppin'Party
 - [Tokimeki Experience!](https://youtu.be/OqN-TbVubpA) · Poppin'Party
 
@@ -720,10 +1012,23 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Innocence](https://youtu.be/B2oNWLaj9Ss) · NoisyCell
 
-### Bartender Glass of God
+### Bartender
 
+- [Bartender](https://youtu.be/l-Q8SwDfI-A) · Natural High feat. Junpei Shiina
+- [Hajimari no Hito](https://youtu.be/4GxY7blqrS8) · Natural High
 - [Spica](https://youtu.be/zZj9gB3R-YQ) · Mone Kamishiraishi
 - [Stardust Memory](https://youtu.be/SHCp4wL-eSU) · Takaya Kawasaki
+
+### Basilisk
+
+- [Hime Murasaki](https://youtu.be/gPbbVGCW_-8) · Nana Mizuki
+- [Kouga Ninpouchou](https://youtu.be/3wOp4gv-aIY) · Onmyo-Za
+- [WILD EYES](https://youtu.be/oeE32NjC1Xo) · Nana Mizuki
+
+### Bastard!! Heavy Metal Dark Fantasy
+
+- [Blessless](https://youtu.be/jvG35JSbdP8) · Tielle
+- [BLOODY POWER FAME](https://youtu.be/eI6y3_BRqeg) · coldrain
 
 ### Battle Game in 5 Seconds
 
@@ -742,6 +1047,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Many Stories-epilogue-](https://youtu.be/q3RqX-LIWgI) · Chica
 - [Marble](https://youtu.be/cZJPv6y4oUI) · YURiKA
 - [Nemureru Honnou](https://youtu.be/xhSgrAEqd8k) · YURiKA
+- [Tiny Light](https://youtu.be/H81NsniDjTk) · SEVENTEEN
 - [Tsuki ni Ukabu Monogatari](https://youtu.be/SiP3e1bD4F4) · YURiKA
 - [Wild Side](https://youtu.be/u5heWZ9occg) · ALI
 - [Yasashii Suisei](https://youtu.be/tVjvDBD80fo) · YOASOBI
@@ -774,9 +1080,25 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Shoujo Traveler](https://youtu.be/anjq3VfKbuQ) · 9nine
 - [Tsuyogari](https://youtu.be/NlyAcRVVKNs) · Shoko Nakagawa
 
+### Beheneko: The Elf-Girl's Cat is Secretly an S-Ranked Monster!
+
+- [Saijoukyuu no Kokoro](https://youtu.be/avPQ3HxhBnc) · Nonoka Obuchi
+
 ### Belle
 
+- [Hanarebanare no Kimi e (reprise)](https://youtu.be/U0MFVc2UzsA) · Kaho Nakamura
+- [Kokoro no Soba ni](https://youtu.be/nSbhUCM5Z6s) · Kaho Nakamura
 - [U](https://youtu.be/wyzpqC42bCk) · millennium parade × Kaho Nakamura
+- [Uta yo](https://youtu.be/atPenPe6IhA) · Kaho Nakamura
+
+### Bem
+
+- [Iru Imi](https://youtu.be/hPoyQghHyJM) · JUNNA
+- [Uchuu no Kioku](https://youtu.be/bkpg6wTTDwA) · SOIL&"PIMP"SESSIONS feat. Maaya Sakamoto
+
+### Ben-To
+
+- [LIVE for LIFE ~Ookami-tachi no Yoru~](https://youtu.be/KHsMv0TIHf0) · Aimi
 
 ### Berserk
 
@@ -789,13 +1111,46 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [TELL ME WHY](https://youtu.be/UAszkm7I_Rg) · PENPALS
 - [Waiting So Long](https://youtu.be/z9ZrOxkiCi4) · Silver Fins
 
+### Betrothed to My Sister's Ex
+
+- [Marie](https://youtu.be/tSQa1EK0HTQ) · Myuk
+
+### Beyblade
+
+- [Boys~Hikari Kagayaku Asu e~](https://youtu.be/Q753bPAWp3Y) · MASH
+- [CHEER SONG](https://youtu.be/sk5_CADD73w) · system-B
+
 ### Beyond the Boundary
 
+- [Aitakatta Sora](https://youtu.be/oFOd3tfaPfE) · Minori Chihara
 - [Daisy](https://youtu.be/P56L11l_7H0) · STEREO DIVE FOUNDATION
+- [Kyoukai no Kanata](https://youtu.be/Ztt4JKdbygw) · Minori Chihara
+
+### Bibliophile Princess
+
+- [Kawabyoushi](https://youtu.be/0UK58-Es4KQ) · Kashitaro Ito
+- [Prologue](https://youtu.be/2-Qp4mdCJV0) · Yuka Iguchi
 
 ### Big Order
 
 - [DISORDER](https://youtu.be/0X606sgbeiw) · Yousei Teikoku
+
+### Big Windup!
+
+- [Arigatou](https://youtu.be/7R53l2An7C0) · SunSet Swish
+- [Dramatic](https://youtu.be/Z5KCrOn_qT0) · Base Ball Bear
+- [Medaka no Mita Niji](https://youtu.be/xTg9rDwlHwE) · Kozue Takada
+- [Seishun Line](https://youtu.be/DUoQdiLwgW0) · Ikimonogakari
+
+### Birdie Wing: Golf Girls' Story
+
+- [Venus Line](https://youtu.be/oA7dgQl1nso) · Kohmi Hirose
+- [Yodaka](https://youtu.be/-DtgcR-qi9E) · Tsukuyomi
+
+### Birdy the Mighty: Decode
+
+- [Let's go together](https://youtu.be/r3a3JoFkLQo) · Afromania
+- [Sora](https://youtu.be/hLhgFUPJVGA) · Hearts Grow
 
 ### Black Bullet
 
@@ -810,8 +1165,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [ENAMEL](https://youtu.be/jD_J9W9c-50) · SID
 - [Glass no Hitomi](https://youtu.be/YApt6YCQjJc) · SID
 - [Kagayaku Sora no Shijima ni wa](https://youtu.be/Ui9YLBHq490) · Kalafina
+- [Kyoushinsha no Parade - The Parade of Battlers](https://youtu.be/B0KNmZrcLMY) · otoha
 - [Lacrimosa](https://youtu.be/1E9OJfKyVZc) · Kalafina
 - [SHIVER](https://youtu.be/jxOshe9ogm4) · the GazettE
+- [Shokuzai](https://youtu.be/Mn-fiOp3VcM) · SID
+- [WALTZ](https://youtu.be/fKMsa5LS7Ag) · RYUGUJO
 
 ### Black Cat
 
@@ -850,6 +1208,14 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Tenjou Tenge](https://youtu.be/t24uffDO96M) · Miyuna
 - [Yellow Brick Road](https://youtu.be/ABL3daZyTgY) · ONE OR EIGHT
 
+### Black Fox
+
+- [BLACKFOX](https://youtu.be/hekAwcwLXc4) · fripSide
+
+### Black God The Animation
+
+- [sympathizer](https://youtu.be/Az_HUTdIvdc) · Minami Kuribayashi
+
 ### Black Lagoon
 
 - [Red fraction](https://youtu.be/McVHrQVIhbA) · MELL
@@ -863,6 +1229,15 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [FREEZE ME UP](https://youtu.be/xbzntTpMzPM) · SiM
 - [Groooovy](https://youtu.be/dmYz-6FqKPo) · I Don't Like Mondays.
+
+### Blade of the Immortal
+
+- [Mugen no Juunin Butou-hen](https://youtu.be/GF6BXTluSIU) · Ningen Isu
+- [SURVIVE OF VISION](https://youtu.be/t0W2FUhY0qs) · Kiyoharu
+
+### Blame!
+
+- [Calling you](https://youtu.be/oRKaE6VrPyw) · angela
 
 ### Blast of Tempest
 
@@ -909,8 +1284,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [MOVIN!!](https://youtu.be/ekv9JmJaeH8) · Takacha
 - [My Pace](https://youtu.be/k_27-d1Tm1M) · SunSet Swish
 - [Number One - Bankai](https://youtu.be/7JEjQG4-tpU) · Shiro SAGISU featuring Hazel Fernandes
+- [Number One (Versione Filmologia)](https://youtu.be/UFR201eu1PM) · Hazel Fernandes
 - [Orange](https://youtu.be/1fqRTXU6x_8) · Lil'B
 - [Ranbu no Melody](https://youtu.be/MSG4p7rMyn4) · SID
+- [Rapport](https://youtu.be/mp4USEgu1sY) · Tatsuya Kitani
+- [Rasen](https://youtu.be/XMWIJCaYx1M) · 9Lana
 - [Rasen -Acoustic Ver.-](https://youtu.be/CTdGQIeWQM0) · 9Lana
 - [Re:pray](https://youtu.be/JGJSdgX1DtU) · Aimer
 - [Rolling star](https://youtu.be/L1RG1YqWwuo) · YUI
@@ -947,6 +1325,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Hello,world!](https://youtu.be/XPerYFKqk60) · BUMP OF CHICKEN
 - [Junketsu Paradox](https://youtu.be/2gIOG8sZQNg) · Nana Mizuki
 - [Kataritsugu Koto](https://youtu.be/B9QkwZHVhW0) · Chitose Hajime
+- [METRO BAROQUE](https://youtu.be/oEsYwWbcNmc) · Nana Mizuki
 - [Raion](https://youtu.be/4Fy6neJmX9s) · Jinn
 - [SEASON'S CALL](https://youtu.be/9CPxQvJONgc) · HYDE
 - [spiral](https://youtu.be/TLbwU1aNaNg) · DUSTZ
@@ -955,9 +1334,18 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [This Love](https://youtu.be/ssLMMdXJh90) · Angela Aki
 - [ViViD](https://youtu.be/AiiM5wpWmzk) · May'n
 
+### Bloodivores
+
+- [quiet squall](https://youtu.be/iTjZTSII8bU) · siraph
+
+### Bloom Into You
+
+- [Kimi ni Furete](https://youtu.be/TxWJPjaXbLk) · Riko Azuna
+
 ### Bludgeoning Angel Dokuro-chan
 
 - [Bokusatsu Tenshi Dokuro-chan](https://youtu.be/3F9p3-kqlq8) · Saeko Chiba
+- [SURVIVE](https://youtu.be/PQLRGP000Xg) · Saeko Chiba
 
 ### Blue Box
 
@@ -975,10 +1363,12 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [In My World](https://youtu.be/j-5F1QjPAkI) · ROOKiEZ is PUNK'D
 - [Itteki no Eikyou](https://youtu.be/UCVCyMOxdzM) · UVERworld
 - [Kono Te de](https://youtu.be/l_Qzpw1ovWs) · Rin Akatsuki
+- [Overlap](https://youtu.be/T4RopstzmsY) · Shiyui
 - [RE RESCUE](https://youtu.be/jHNqfxWvxA4) · Reol
 - [REVERSI](https://youtu.be/-BGi0tn6kzk) · UVERworld
 - [Take off](https://youtu.be/tgFS8YcK5XY) · 2PM
 - [Tsurara](https://youtu.be/Q0V2Lmz7jqk) · Yobahi
+- [Tsuukaku](https://youtu.be/bRcmPYIUs7c) · amazarashi
 - [Wired Life](https://youtu.be/mLOjfP1BdVQ) · Meisa Kuroki
 
 ### Blue Lock
@@ -992,6 +1382,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [One](https://youtu.be/XSDpRWg1xp4) · Snow Man
 - [Stormy](https://youtu.be/vWPp07-G1f8) · Nissy × SKY-HI
 - [WINNER](https://youtu.be/PZ_N9AKnebk) · Shugo Nakamura
+
+### Blue Orchestra
+
+- [Cantabile](https://youtu.be/CGE_SG4Ya_Y) · Novelbright
+- [Yuusari no Canon](https://youtu.be/OKMxyz8cWNo) · Soshina feat. Yuika
 
 ### Blue Period
 
@@ -1008,6 +1403,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Itsuka Sekai ga Kawaru made](https://youtu.be/EXh08B47Ejo) · Riho Iida
 - [Love with You](https://youtu.be/rbHjHaEWR_k) · fripSide
 
+### Bobobo-bo Bo-bobo
+
+- [Baka Survivor](https://youtu.be/PjJB4-GgOM4) · Ulfuls
+- [Kirai Tune](https://youtu.be/gRyE0EGE0NI) · FREENOTE
+
 ### Bocchi the Rock
 
 - [Distortion!!](https://youtu.be/5RSHNMkKGLs) · kessoku band
@@ -1016,9 +1416,20 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### Bocchi the Rock!
 
+- [Ano Band](https://youtu.be/q-bCp4MxuYU) · Kessoku Band
+- [Aoi Haru to Nishi no Sora](https://youtu.be/BN1ofrqIl9I) · Kessoku Band
+- [Chiisana Umi](https://youtu.be/NF8c5pXx-Xc) · Kessoku Band
+- [Doppelganger](https://youtu.be/UEwjYcGe0WU) · Kessoku Band
+- [Himitsu Kichi](https://youtu.be/ztF1ru7LEzs) · Kessoku Band
+- [Hitoribocchi Tokyo](https://youtu.be/MSnLgdQFk1c) · Kessoku Band
+- [Ima, Boku, Underground kara](https://youtu.be/mt4on5DnMw4) · Kessoku Band
 - [Karakara](https://youtu.be/IwHwv-lcxi4) · Kessoku Band
 - [Korogaru Iwa, Kimi ni Asa ga Furu](https://youtu.be/E5O0mCrUdAM) · Kessoku Band
 - [Nani ga Warui](https://youtu.be/BVvcQ4ge8Ow) · Kessoku Band
+- [Re:Re:](https://youtu.be/PiIAVnFX2eo) · Kessoku Band
+- [Seiza ni Naretara](https://youtu.be/-LwBbLa_Vhc) · Kessoku Band
+- [Wasurete Yaranai](https://youtu.be/8Selo-P1Ovc) · Kessoku Band
+- [Watashi dake Yuurei](https://youtu.be/ujjQ4TEb83k) · SICK HACK
 
 ### BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense.
 
@@ -1045,6 +1456,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### Boogiepop and Others
 
+- [Sayonara](https://youtu.be/gASJxJgU5AY) · Riko Azuna
 - [shadowgraph](https://youtu.be/CsgFaOyilNU) · MYTH & ROID
 
 ### Boogiepop Phantom
@@ -1104,6 +1516,15 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Friend Fanfare](https://youtu.be/w7U6Oly5_-s) · DIALOGUE+
 - [Jinsei Easy?](https://youtu.be/0_ytFe0hVqI) · DIALOGUE+
 
+### Brand New Animal
+
+- [NIGHT RUNNING](https://youtu.be/3T3ofoKfEoY) · AAAMYYY
+
+### Brothers Conflict
+
+- [14 to 1](https://youtu.be/L10ySGkkxg0) · ASAHINA Bros.+JULI
+- [BELOVED×SURVIVAL](https://youtu.be/tL-kU30_BX4) · Gero
+
 ### Brynhildr in the Darkness
 
 - [Virtue and Vice](https://youtu.be/PFpYAt_d6YM) · Fear, and Loathing in Las Vegas
@@ -1119,10 +1540,25 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Bubble feat. Uta](https://youtu.be/tkvm2up21vI) · Eve feat. riria.
 - [Jaa ne, Mata ne.](https://youtu.be/nemEFeoSnd8) · riria.
 
+### Bubblegum Crisis
+
+- [CHASE THE DREAM](https://youtu.be/2xM8ND9nJZo) · Kinuko Oomori
+- [Kizu-darake no Wild](https://youtu.be/WrphOKqgdRw) · Kinuko Oomori
+- [Konya wa Hurricane](https://youtu.be/GvIcm9SXNAE) · Kinuko Oomori
+- [MAD MACHINE](https://youtu.be/fbjTzAO9Y0o) · Kinuko Oomori
+- [Mr.Dandy](https://youtu.be/cMyNFWGNy1k) · Bluew
+- [Rock me](https://youtu.be/pYm6XkkWSQ8) · Yuiko Tsubokura
+- [Say Yes!](https://youtu.be/nRBrPepetGM) · Maiko Hashimoto
+- [Twilight](https://youtu.be/YYzQy6jdpdI) · Yuiko Tsubokura
+
 ### Bucchigiri?!
 
 - [Love Je t'aime](https://youtu.be/BpMqaseIFuw) · Mahiru Coda
 - [Sesame](https://youtu.be/_n68hWIDYHE) · Kroi
+
+### Buddy Complex
+
+- [UNISONIA](https://youtu.be/NB3cywtgdO0) · TRUE
 
 ### Buddy Daddies
 
@@ -1159,6 +1595,15 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [being](https://youtu.be/uViwDAEtoWI) · KOTOKO
 - [Yoake Umare Kuru Shoujo](https://youtu.be/OpZ1m82hCn8) · Yoko Takahashi
 
+### Burning Kabaddi
+
+- [Comin' Back](https://youtu.be/GSRib1ixTos) · Yuma Uchida
+
+### Buso Renkin
+
+- [Hoshi Akari](https://youtu.be/uSwqs49ea1c) · Jyukai
+- [Makka na Chikai](https://youtu.be/hlfEJcAqD6s) · Yoshiki Fukuyama
+
 ### By the Grace of the Gods
 
 - [BLUE ROSE knows](https://youtu.be/Oog5FXXjHvc) · MindaRyn
@@ -1166,12 +1611,23 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Way to go](https://youtu.be/LDjvmb2fpoM) · MindaRyn
 - [Yasashii Sekai](https://youtu.be/NQCuqq5SJ5k) · Azusa Tadokoro
 
+### Bye Bye, Earth
+
+- [FACELESS](https://youtu.be/yRR2r4aW3lI) · ASCA
+- [I LUV U 2](https://youtu.be/4jIJS7VKf_c) · LMYK
+
 ## C
 
 ### C: Control
 
 - [Matryoshka](https://youtu.be/snbDIq9wDQc) · NICO Touches the Walls
 - [RPG](https://youtu.be/bwyFYXeF-AM) · School Food Punishment
+
+### C3 Anime
+
+- [Endless Story](https://youtu.be/peJg9IxA87o) · Yukari Tamura
+- [Shirushi](https://youtu.be/kMQBpi8tVr4) · Eri Kitamura
+- [Sympathy of Love](https://youtu.be/ETe_stmkwR0) · Yukari Tamura
 
 ### Call of the Night
 
@@ -1204,11 +1660,16 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Cardcaptor Sakura
 
 - [Catch You Catch Me](https://youtu.be/6gpcPYDkPdg) · GUMI
+- [CLEAR](https://youtu.be/sw_tU3v91c4) · Maaya Sakamoto
 - [FRUITS CANDY](https://youtu.be/WnfJZuxZH7w) · Megumi Kojima
 - [Groovy!](https://youtu.be/mOgGGSMVvTA) · Kohmi Hirose
 - [Honey](https://youtu.be/8mfopTeGSJU) · chihiro
+- [Koko ni Kite](https://youtu.be/vXHhJccDUSE) · Junko Iwao
 - [Platinum](https://youtu.be/AzPWGoHvJsM) · Maaya Sakamoto
+- [Rewind](https://youtu.be/EhN_lF6dJXo) · Minori Suzuki
+- [Rocket Beat](https://youtu.be/mGg7cZ-xdB0) · Kiyono Yasuno
 - [Tobira o Akete](https://youtu.be/F816uhjqgvU) · ANZA
+- [Tooi Kono Machi de](https://youtu.be/pFD5Ab0qM88) · Naomi Kaitani
 
 ### Carnival Phantasm
 
@@ -1222,6 +1683,16 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Not Afraid](https://youtu.be/RH3qySD0pjM) · Alisa
 - [Polly Jean](https://youtu.be/JN4aleFWctQ) · Nai Br.XX&Celeina Ann
 - [The Tower](https://youtu.be/ND8_6NSkXCY) · Alisa
+
+### Case file n°221: Kabukicho
+
+- [CAPTURE](https://youtu.be/WsP0miQiO9E) · EGO-WRAPPIN'
+- [Hyakuoku Kounen](https://youtu.be/dv4gbYxtdgg) · Lozareena
+- [Parade](https://youtu.be/QWg4-VfZruY) · Huwie Ishizaki
+
+### Casshern Sins
+
+- [Aoi Hana](https://youtu.be/_yj1lkCJwec) · Color Bottle
 
 ### Castle in the Sky
 
@@ -1237,7 +1708,13 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### Cautious Hero: The Hero Is Overpowered But Overly Cautious
 
+- [be perfect, plz!](https://youtu.be/z6sUMxhMmw0) · Riko Azuna
+- [Saisho kara Zutto](https://youtu.be/s7Z8jFBKXqg) · Riko Azuna
 - [TIT FOR TAT](https://youtu.be/_F-AIS-f5xQ) · MYTH & ROID
+
+### Celestial Method
+
+- [Hoshi no Kakera](https://youtu.be/ef__ONqSlUU) · fhána
 
 ### Cells at Work!
 
@@ -1249,11 +1726,27 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Fight!!](https://youtu.be/Di16Zre17FM) · ClariS
 - [Ue o Muite Hakobou](https://youtu.be/-MVg4qotfl0) · POLYSICS with Junya Enoki & Yoko Hikasa
 
+### Cencoroll
+
+- [LOVE & ROLL](https://youtu.be/kuz0jewAA1c) · supercell
+
+### Cerberus
+
+- [Resonant Heart](https://youtu.be/nxrExB5Plbk) · Maaya Uchida
+- [Xenotopia](https://youtu.be/2XxVAt73eJY) · Suzuko Mimori
+
 ### Chaika: The Coffin Princess
 
 - [DARAKENA](https://youtu.be/j8X8apevy68) · Iori Nomizu
 - [Shikkoku o Nuritsubuse](https://youtu.be/OHztUTo8gMY) · Iori Nomizu
 - [Watashi wa Omae no Naka ni Iru](https://youtu.be/7jZ8L54XLos) · coffin princess
+
+### Chain Chronicle: The Light of Haecceitas
+
+- [Chain the world](https://youtu.be/P3fwhkpKs4I) · Nao Toyama
+- [MY LIBERATION](https://youtu.be/EGpRFXkME30) · nano
+- [PARAISO](https://youtu.be/zF4Y3YXgGVY) · nano
+- [True Destiny](https://youtu.be/hWuzRVWSyZ0) · Nao Toyama
 
 ### Chained Soldier
 
@@ -1280,6 +1773,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Chainsmoker Cat
 
 - [Kemuri to Blue](https://youtu.be/f9uN88mgqxo) · Necry Talkie
+
+### Chäos;Child
+
+- [Uncontrollable](https://youtu.be/jSogQ5tz4mY) · Kanako Ito
 
 ### Chäos;HEAd
 
@@ -1345,10 +1842,28 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [dear my distance](https://youtu.be/XkHdcYLf2hg) · Akari Kito
 - [Hajimete no Kakumei!](https://youtu.be/bEsSAAcKQBA) · DIALOGUE+
 
+### Chrome Shelled Regios
+
+- [Ai no Zuellni w/z Leerin Marfes](https://youtu.be/xmyO7a47CcU) · Chrome Shelled feat. Mikako Takahashi
+- [Ai no Zuellni w/z Mayshen Torinden](https://youtu.be/UWPPbKN1vcc) · Chrome Shelled feat. Asuka Oogame
+- [Brave your truth](https://youtu.be/8CJg-NiXfHk) · Daisy×Daisy
+- [Yasashii Uso](https://youtu.be/w6YseMHQZoY) · Chrome Shelled
+- [Yasashii Uso w/z Leerin Marfes](https://youtu.be/dCRnv3Dsz8c) · Chrome Shelled feat. Mikako Takahashi
+- [Yasashii Uso w/z Nina Antalk](https://youtu.be/Rw3abx9Vpzk) · Chrome Shelled feat. Ayahi Takagaki
+
+### Chrono Crusade
+
+- [Tsubasa wa Pleasure Line](https://youtu.be/xVwMMfr5mn8) · Minami Kuribayashi
+
 ### Citrus
 
 - [Azalea](https://youtu.be/RrHQViFGwd0) · nano.RIPE
 - [Dear Teardrop](https://youtu.be/W5JeaUkUbO4) · Mia REGINA
+
+### City Hunter
+
+- [CITY HUNTER ~Ai yo Kienaide~](https://youtu.be/_1x0cGFy07U) · Kahoru Kohiruimaki
+- [Get Wild](https://youtu.be/mwK4kMUqlqI) · TM NETWORK
 
 ### City the Animation
 
@@ -1379,6 +1894,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Minor Piece](https://youtu.be/0AvP-lNzV8o) · ZAQ
 - [MONSTER](https://youtu.be/ZLGJSArQDyI) · Eir Aoi
 
+### Classroom☆Crisis
+
+- [Anemone](https://youtu.be/L6FkSUEt5nw) · ClariS
+- [Cobalt](https://youtu.be/PP4z1vxogMY) · TrySail
+
 ### Claymore
 
 - [Raison d'etre](https://youtu.be/hDdAycoH3yU) · NIGHTMARE
@@ -1404,42 +1924,96 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### Code Geass
 
+- [Arco](https://youtu.be/sLYy55WwIpQ) · Maaya Sakamoto
+- [Boku wa, Tori ni Naru.](https://youtu.be/uPWqEy-d8mY) · Hitomi
 - [COLORS](https://youtu.be/GrIEGraOuSQ) · FLOW
+- [Continued Story](https://youtu.be/s9wsRRlTL3s) · Hitomi
 - [Daydream Believer](https://youtu.be/zGlAyzdR-Is) · FLOW×ORANGE RANGE
 - [DICE](https://youtu.be/VlyL370LYT8) · FLOW
 - [Face2](https://youtu.be/PDiGcWh5lOE) · Lozareena
 - [Hitomi no Tsubasa](https://youtu.be/Ci7BQB72Clc) · access
+- [Ima wa Koko ni](https://youtu.be/rZ4AQbik574) · Yuuka Aisaka
+- [Innocent Days](https://youtu.be/h3xsqTgxpB0) · Hitomi
 - [Kaidoku Funou](https://youtu.be/koX7Bua4WZs) · Jinn
 - [Kono Sekai de](https://youtu.be/WQUg2u_Hxpg) · Leo Ieiri
+- [Lullaby of M](https://youtu.be/kVLLB6gJVcc) · Hitomi
+- [Masquerade](https://youtu.be/bCRZt9qNzYc) · Hitomi
+- [More Than Words](https://youtu.be/cJ7mUxm5bT4) · Maaya Sakamoto
 - [Mosaic Kakera](https://youtu.be/_tITiKEaclQ) · SunSet Swish
 - [Mushoku Toumei](https://youtu.be/UdBMJVDnyX0) · Yutaro Yamashita
+- [NE:ONE](https://youtu.be/wvmF3mpbiU4) · Survive Said The Prophet
 - [O2](https://youtu.be/ZFCjEazt7S8) · ORANGE RANGE
+- [PHOENIX PRAYER](https://youtu.be/tX4_yB-uD-Y) · Eir Aoi
 - [Revive](https://youtu.be/MIpcIB9ZEJc) · UNIONE
+- [Rozé (Prod.TeddyLoid)](https://youtu.be/hx8gvYlLQXM) · Hikari Mitsushima
 - [SAKURA BURST](https://youtu.be/rdryKml2YXI) · Cö shu Nie
+- [Sensibility](https://youtu.be/GHT-kD2Nx70) · Hitomi
 - [Shiawase Neiro](https://youtu.be/-tlE9BbWxsE) · ORANGE RANGE
+- [Stories](https://youtu.be/6G0NFv3738s) · Hitomi
+- [The Moon](https://youtu.be/3xLAWVkEoNI) · Sakura Fujiwara
 - [Waga Routashi Aku no Hana](https://youtu.be/52MyfphGa5M) · ALI PROJECT
 - [will-ill](https://youtu.be/WkIpCKfOO8A) · TK from Ling tosite sigure
 - [WORLD END](https://youtu.be/g9MbO7FIJ6o) · FLOW
 - [Yuukyou Seishunka](https://youtu.be/FtGL1UJ2PM8) · ALI PROJECT
+- [Z.E.R.O.](https://youtu.be/oFcq32Q0EP8) · BLUE ENCOUNT
+
+### Colorful Stage! The Movie: A Miku Who Can't Sing
+
+- [Fire Dance](https://youtu.be/DAx7DSiXEfQ) · Vivid BAD SQUAD
+- [FUN!!](https://youtu.be/ftxAonaizi4) · MORE MORE JUMP!
+- [Gunjou Sanka (Gekijouban Project Sekai) ver.](https://youtu.be/G10Lgma6k9M) · Leo/need, MORE MORE JUMP!, Vivid BAD SQUAD, Wonderlands×Showtime, 25-ji, Nightcord de.
+- [Hello Sekai](https://youtu.be/hTCpIyTxOsk) · Hatsune Miku
+- [Kimikoi Quest](https://youtu.be/BCwWtlOBp4A) · Hatsune Miku
+- [Smile\*Symphony](https://youtu.be/pJHfmIL37Mg) · Wonderlands×Showtime
+- [Soko ni Aru, Hikari.](https://youtu.be/Nviu-HiYF-0) · 25-ji, Nightcord de.
+- [SToRY](https://youtu.be/kTp_CStXDSE) · Leo/need
+- [Worlders](https://youtu.be/xmZntZmQZGk) · Leo/need, MORE MORE JUMP!, Vivid BAD SQUAD, Wonderlands×Showtime, 25-ji, Nightcord de., Virtual Singer
 
 ### Combatants Will Be Dispatched!
 
 - [Home Sweet Home](https://youtu.be/DneQXbE1zZs) · Miyu Tomita, Sayaka Kikuchi, Natsumi Murakami, Minami Takahashi
 - [No.6](https://youtu.be/u0xYNBJDuA0) · Miku Ito
 
+### Comet Lucifer
+
+- [Comet Lucifer ~The Seed and the Sower~](https://youtu.be/s-nJ5dDkFP8) · fhána
+- [Hitotsu ni Naritai](https://youtu.be/ck7S62b6uTI) · Ayaka Ohashi
+- [Tsuioku no Kanata](https://youtu.be/j9qpqgvOYzA) · fhána
+
 ### Comic Girls
 
 - [Memories](https://youtu.be/lv6fuzIJgiU) · Comic Girls
 - [Namida wa Misenai](https://youtu.be/X2OFLF3QQ34) · Comic Girls
 
+### Conception
+
+- [Desires](https://youtu.be/MOpOYlyB7s4) · Manami Numakura
+- [Star light, Star bright](https://youtu.be/K4pUNHEu9-s) · nano
+
+### Concrete Revolutio
+
+- [Katararezu tomo](https://youtu.be/2gexw7oKvAw) · ZAQ
+
 ### Cop Craft
 
 - [Rakuen Toshi](https://youtu.be/qqpiSqAw67g) · Masayoshi Oishi
+
+### Coppelion
+
+- [ANGEL](https://youtu.be/qmuJGuXZSbQ) · angela
+- [Bye Bye All Right](https://youtu.be/rpoJ5pnHJBg) · angela
+- [Tooku made](https://youtu.be/_U-iUl_7lag) · angela
 
 ### Corpse Party: Tortured Souls - Bougyakusareta Tamashii no Jukyou
 
 - [Hoshikuzu no Ring](https://youtu.be/rlER1udgji4) · Asami Imai
 - [Hotarubi](https://youtu.be/kCyy4WTR1p8) · Yumi Hara
+
+### Corpse Princess: Aka
+
+- [Beautiful fighter](https://youtu.be/EJNqgBIm16M) · angela
+- [Beginning](https://youtu.be/InWBhGwu-ts) · angela
+- [My story](https://youtu.be/91ap81bnpo4) · angela
 
 ### Cosmic Princess Kaguya!
 
@@ -1462,6 +2036,15 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Shinjitsu no Mokushiroku](https://youtu.be/zaySXFmoJYU) · Yoko Takahashi
 - [Shuumatsu no Love Song](https://youtu.be/r1awikvhx3A) · Nana Mizuki
 
+### Cross Game
+
+- [Summer rain](https://youtu.be/FjeFGxOBq-U) · Kobukuro
+
+### Curious Play
+
+- [Itooshii Hito no Tame ni](https://youtu.be/PaiTvB9S5Q0) · Akemi Satou
+- [Tokimeki no Doukasen](https://youtu.be/l-upPZK2rLI) · Yukari Konno
+
 ### Cyberpunk Edgerunners
 
 - [I Really Want to Stay at Your House](https://youtu.be/Rbgw_rduQpM) · Rosa Walton
@@ -1482,11 +2065,22 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Brightdown](https://youtu.be/avf3O7pywNA) · Nami Tamaki
 - [Gekidou](https://youtu.be/T0IXwc-ibs0) · UVERworld
 - [Innocent Sorrow](https://youtu.be/DlnPFmbu7W4) · abingdon boys school
+- [Lotus Pain](https://youtu.be/-9n_ZEqXYRE) · Mashiro Ayano
 - [Pride of Tomorrow](https://youtu.be/cFXFT4bs7KI) · JUNE
 - [regret](https://youtu.be/Fks_AF-rPkU) · Mai Hoshimura
 - [SNOW KISS](https://youtu.be/OTnYN_xvCeo) · NIRGILIS
 - [Wish](https://youtu.be/1U_Fsq-4GuM) · Sowelu
 - [Yume no Tsuzuki e](https://youtu.be/pTRtuYtUd_w) · surface
+
+### D.N.Angel
+
+- [Byakuya ~True Light~](https://youtu.be/XIMaw2yByq0) · Shunichi Miyamoto
+- [Hajimari no Hi](https://youtu.be/_fsikpGZM9U) · Minawo
+- [Yasashii Gogo](https://youtu.be/4R6A5vSEKy0) · Minawo
+
+### Dad is a Hero, Mom is a Spirit, I'm a Reincarnator
+
+- [Family](https://youtu.be/zX9_3UWsMFc) · Yui Nishio
 
 ### Daemons of the Shadow Realm
 
@@ -1498,17 +2092,32 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Dagashi Kashi
 
 - [Checkmate!?](https://youtu.be/o0iHkFlSWvM) · MICHI
+- [Hey! Calorie Queen](https://youtu.be/KI-abilSpMg) · Ayana Taketatsu
 - [OH MY Sugar Feeling!!](https://youtu.be/okWKA4N_Yoo) · Ayana Taketatsu
 - [Okashi na Watashi to Hachimitsu no Kimi](https://youtu.be/TtieQ7x_sgE) · Hachimitsu Rocket
+
+### Dahlia in Bloom: Crafting a Fresh Start with Magical Tools
+
+- [Chiisana Tsubomi](https://youtu.be/bmPuGoCdaos) · Nako Misaki
+- [Glitter](https://youtu.be/ONOu775jdiE) · Marina Horiuchi
 
 ### Dakaichi: I'm Being Harassed By the Sexiest Man of the Year
 
 - [Fukanzen Monoclogue](https://youtu.be/g4DMG6zaFDE) · Tomohisa Sako
 
+### Dance Dance Danseur
+
+- [Kaze, Hana](https://youtu.be/o12vRrEM9EU) · HITORIE
+- [Narihibiku Kagiri](https://youtu.be/lxrBsWk6WZE) · YUKI
+
 ### Dance in the Vampire Bund
 
 - [Friends](https://youtu.be/44em22vW6bc) · Aiko Nakano
 - [Tsumeato](https://youtu.be/gnjzzL5g878) · hibiku
+
+### Dance with Devils
+
+- [Kakusei no Air](https://youtu.be/qTfQo8f4QQk) · Wataru Hatano
 
 ### Dandadan
 
@@ -1557,6 +2166,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Alive](https://youtu.be/qx0jpELS3g8) · Mashiro Ayano
 - [CHAIN](https://youtu.be/OYzhgqVAdeY) · ASCA
 
+### Date A Bullet
+
+- [Only wish](https://youtu.be/oiWoeoge0WY) · Luiza
+- [Precious](https://youtu.be/hUgPfujf35Q) · RinamooN
+
 ### Date A Live
 
 - [Date A Live](https://youtu.be/Vz_BqxcdHMM) · sweet ARMS
@@ -1576,10 +2190,18 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Strawberry Rain](https://youtu.be/z3axRcdd6vw) · Iori Nomizu
 - [Trust in you](https://youtu.be/-J53vFGqffA) · sweet ARMS
 
-### Days with My Stepsister
+### Days
 
+- [DAYS](https://youtu.be/GEd1j-ZRG-M) · Shout it Out
+- [Higher Climber](https://youtu.be/uDQuBmtlV-I) · HOWL BE QUIET
 - [Suisou no Buranko](https://youtu.be/A0gjrjJNC4A) · Kitri
 - [Tenshi-tachi no Uta](https://youtu.be/33BHjJvXAa8) · fhána
+- [Wake We Up](https://youtu.be/8_5kZa1i-j8) · HOWL BE QUIET
+
+### Dead Account
+
+- [Dead End](https://youtu.be/R4O-gdTzkqM) · Haru Igarashi
+- [Raise wa Douse](https://youtu.be/1-CNu_CPG64) · Miyu Kaneko
 
 ### Dead Dead Demon's Dededede Destruction
 
@@ -1599,8 +2221,14 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [One Reason](https://youtu.be/n9XNZ6eS4-A) · DWB feat. fade
 - [SHINY SHINY](https://youtu.be/44F_pl-JUtg) · DWB feat. NIRGILIS
 
+### Deaimon: Recipe for Happiness
+
+- [Koko ni Aru Yakusoku](https://youtu.be/ZBQpc0yHRS0) · Deaimon
+- [Sumire](https://youtu.be/2uWCc1Z9xlQ) · Maaya Sakamoto
+
 ### Dealing with Mikadono Sisters Is a Breeze
 
+- [Kimi ni Fusawashii Kiseki](https://youtu.be/tFNZh7g2_V8) · Nichiyoubi no MAISONdes
 - [One Road](https://youtu.be/nvgAm_g6lQM) · Aoi Koga
 
 ### Death March to the Parallel World Rhapsody
@@ -1631,6 +2259,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Sleep Walking Orchestra](https://youtu.be/xkBDHE1bpAU) · BUMP OF CHICKEN
 - [Unmei](https://youtu.be/sr64HLNkjCg) · sumika
 
+### Delico's Nursery
+
+- [Prayer](https://youtu.be/T82UOmzHrDM) · Anonymouz
+- [UNFAIR](https://youtu.be/31yHMIZBpP0) · Mika Nakashima
+
 ### Demon King Daimao
 
 - [Everyday sunshine line!](https://youtu.be/KqN0DnGGhBA) · Natsuko Aso
@@ -1643,6 +2276,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### Demon Lord, Retry!
 
+- [Ashita Sekai ga Owaru toshitemo](https://youtu.be/D9ssXX3pH2w) · ASCA
 - [NEW](https://youtu.be/z9MJyGS-g_4) · Haruka Tojo
 - [TEMPEST](https://youtu.be/DyTPc6mBY9Y) · Kaori Ishihara
 
@@ -1668,6 +2302,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Prism](https://youtu.be/UGzp08HBOX8) · Ayako Ikeda
 - [Sora no Kakera](https://youtu.be/2Yh6W3Xh-YQ) · Ayako Ikeda
 
+### Denki-Gai
+
+- [Kajirikake no Ringo](https://youtu.be/kc9M5EM5gfc) · Ayana Taketatsu
+- [two-Dimension's Love](https://youtu.be/tu5T-HksFV8) · denk!girls
+
 ### Descending Stories: Showa Genroku Rakugo Shinju
 
 - [Imawa no Shinigami](https://youtu.be/ddi4W3brJCc) · Megumi Hayashibara
@@ -1676,10 +2315,14 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [7 DAYS](https://youtu.be/YRN0JXKYRqw) · Rainy.
 - [Ai no FIRE](https://youtu.be/zI-6Tr5R6p4) · Leon Niihama
+- [Ai wa Kurayami no Naka de](https://youtu.be/LMTmDujFhYo) · ZARD
 - [...and Rescue Me](https://youtu.be/W1HjxMl8iMk) · Rainy.
 - [But No Love](https://youtu.be/6R5cG39yTU4) · Rainy.
 - [Fun! Fun! Fun!](https://youtu.be/PH-Wd6BsRsY) · Leon Niihama
+- [Hoshi no Kagayaki yo](https://youtu.be/---ksifxfDs) · ZARD
 - [Kimi ga Inai Natsu](https://youtu.be/i65uoTtwJWw) · DEEN
+- [Kuufuku](https://youtu.be/Q5DP27uyamc) · Konya, anomachikara starring VALSHE
+- [Lie, Lie, Lie,](https://youtu.be/T9drpTSHVzk) · Maki Ohguro
 - [Poker Face](https://youtu.be/g71N5ViefSQ) · amyuri
 - [RAISE INSIGHT](https://youtu.be/55RQazGvID4) · WANDS
 - [Reboot](https://youtu.be/2udAUagkcDs) · Airi Miyakawa
@@ -1687,24 +2330,55 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Sukoshi Zutsu Sukoshi Zutsu](https://youtu.be/W3ONA67Faec) · SARD UNDERGROUND
 - [TRUTH](https://youtu.be/Fdjzl8hJg_s) · TWO-MIX
 
+### Detectives These Days Are Crazy!
+
+- [Suffer](https://youtu.be/aypl1PvSGmU) · Taiiku Okazaki
+
 ### Detroit Metal City
 
 - [Amai Koibito](https://youtu.be/trtKY98rv9I) · Hideki Kaji
+
+### Devil Survivor 2 The Animation
+
+- [Each and All](https://youtu.be/InXHHQkGKYg) · livetune adding Rin Oikawa (from Q;indivi)
+- [Take Your Way](https://youtu.be/thp2GiJ2S-w) · livetune adding Fukase(from SEKAI NO OWARI)
 
 ### Devils' Line
 
 - [Eclipse](https://youtu.be/I5PssALeFr8) · Shouta Aoi
 - [Sotto Tokete Yuku You ni](https://youtu.be/m2Czbacx9Uk) · Mamoru Miyano
 
+### Diebuster (Gunbuster 2)
+
+- [Groovin' Magic](https://youtu.be/kvaIRapUC-U) · ROUND TABLE feat. Nino
+- [Hoshikuzu Namida](https://youtu.be/pK5B46telCg) · ACKO
+
 ### Digimon Adventure
 
 - [Limitless Dreams](https://youtu.be/eyCEThDcE_I) · Ayumi Miyazaki・Takayoshi Tanimoto
 - [SHAKARIKI!!](https://youtu.be/G8aZvodNQ6s) · Ayumi Miyazaki・Takayoshi Tanimoto
 
+### Digimon Adventure:
+
+- [Dreamers](https://youtu.be/6Gg49EhYx84) · ATEEZ
+- [Kuyashi-sa wa Tane](https://youtu.be/TVH24C8Yhwk) · Chiai Fujikawa
+- [Mikakunin Hikousen](https://youtu.be/59gNYs04roA) · Takayoshi Tanimoto
+- [Mind game](https://youtu.be/Yhk-Z1aDCRw) · Maica\_n
+- [Overseas Highway](https://youtu.be/J6SZja8DPSw) · Wolpis Carter
+- [Q?](https://youtu.be/UDIpXGdM0eY) · Reol
+
 ### Dimension W
 
 - [Contrast](https://youtu.be/jDGeBUQg-Gs) · Fo'xTails
 - [Genesis](https://youtu.be/g8w_an6mnvA) · STEREO DIVE FOUNDATION
+
+### Disney Twisted-Wonderland: The Animation - Episode of Heartslabyul
+
+- [Obedience](https://youtu.be/-pjkL7UG0Fs) · Natsuki Hanae, Seiichirou Yamashita, Chiaki Kobayashi, Tatsuyuki Kobayashi, Ryouta Suzuki
+
+### Divine Gate
+
+- [One Me Two Hearts](https://youtu.be/_NJ3LGt5gNQ) · HITORIE
 
 ### Do You Love Your Mom and Her Two-Hit Multi-Target Attacks?
 
@@ -1719,11 +2393,21 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [PRESENTER](https://youtu.be/o7rQvfs2duA) · Yui Horie
 - [SCARLET KNIGHT](https://youtu.be/_QueSny5x2o) · Nana Mizuki
 
+### Dog Days'
+
+- [FEARLESS HERO](https://youtu.be/0uokJNpgh-0) · Nana Mizuki
+- [Natsu no Yakusoku](https://youtu.be/giVO3wQCcOk) · Yui Horie
+
 ### Domestic Girlfriend
 
 - [Always](https://youtu.be/GBMuovsHDi8) · Alisa Takigawa
 - [Kawaki o Ameku](https://youtu.be/gxp3R7l1iSk) · Minami
 - [Wagamama](https://youtu.be/Oa-K8QYAFrg) · Alisa Takigawa
+
+### Don't Hurt Me, My Healer!
+
+- [HERO in HEALER](https://youtu.be/sM_9Df2y5NU) · Aguri Onishi with Takuya Satou, Asuna Tomari
+- [Jellyfish na Kimi e](https://youtu.be/ECo0D0hcUt4) · Aguri Onishi
 
 ### Don't Toy With Me, Miss Nagatoro
 
@@ -1749,6 +2433,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Doukyusei: Classmates
 
 - [Doukyuusei](https://youtu.be/cw6G7Y-3sKQ) · Kotaro Oshio with Yuuki Ozaki (from Galileo Galilei)
+
+### Dr. Ramune: Mysterious Disease Specialist
+
+- [SHAKE!SHAKE!SHAKE!](https://youtu.be/K2BiMnF_0_s) · Yuma Uchida
 
 ### Dr. Stone
 
@@ -1783,15 +2471,18 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [F](https://youtu.be/_SnyXfvCCGo) · Maximum the Hormone
 - [Forever Dreaming](https://youtu.be/e7a6o2L6rMw) · Czecho No Republic
 - [GALAXY](https://youtu.be/P0mAZEWhuv8) · Kyuuso Nekokami
+- [Haikei, Zarathustra](https://youtu.be/EI_JPlmbzAM) · Good Morning America
 - [Haruka](https://youtu.be/abn4S9AMCOc) · LACCO TOWER
 - [HERO ~Kibou no Uta~](https://youtu.be/3y-BWmaLMsU) · FLOW
 - [Hitori ja Nai](https://youtu.be/-8G8nIcMuKg) · DEEN
 - [Jaka☆Jaan](https://youtu.be/iQQidptno_c) · Zedd, C&K
 - [Junjou](https://youtu.be/4dnXCMQcrws) · Leo Ieiri
+- [Kanpeki no Peki](https://youtu.be/R5GohlGg8AM) · VK Blanka
 - [Kuu-Zen-Zetsu-Go](https://youtu.be/UAi8ki_ZuuI) · Takayoshi Tanimoto (Dragon Soul)
 - [LAGRIMA](https://youtu.be/VUecmKC_rcM) · ONEPIXCEL
 - [NAKAMA](https://youtu.be/zSYIiLGE4-8) · Zedd, AI
 - [Oh Yeah!!!!!!!](https://youtu.be/U0b9aCq6V2U) · Czecho No Republic
+- [Onogami](https://youtu.be/w8M_NuklmTY) · MEGATERA ZERO
 - [Romantic Ageru yo](https://youtu.be/7p-jT0WjByQ) · Ushio Hashimoto
 - [Starring Star](https://youtu.be/7Zq5zZRykHg) · KEYTALK
 - [Usubeni](https://youtu.be/lgi2Nfr0UlM) · LACCO TOWER
@@ -1799,10 +2490,43 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Yeah! Break! Care! Break!](https://youtu.be/-ibZ3SaSIJ0) · Takayoshi Tanimoto (Dragon Soul)
 - ['Z' no Chikai](https://youtu.be/HgjEflN9w88) · Momoiro Clover Z
 
+### Dragon Crisis!
+
+- [Immoralist](https://youtu.be/ZULIm2phz_E) · Yui Horie
+- [Mirai Bowl](https://youtu.be/OvA5NnPL_Co) · Momoiro Clover
+
+### Dragon Goes House-Hunting
+
+- [Role-Playing](https://youtu.be/7en0xfXRisA) · Masayoshi Oishi
+- [Shizukana Kaze](https://youtu.be/ptLEPtlK154) · Non Stop Rabbit
+
+### Dragon Quest: The Adventure of Dai
+
+- [Akashi](https://youtu.be/Bdq4HHgaRe0) · XIIX
+- [Bravest](https://youtu.be/6q8SWuAflMY) · Taichi Mukai
+- [Ikiru o Suru](https://youtu.be/51X0m9tdC2Q) · Macaroni Empitsu
+- [mother](https://youtu.be/1Njf5j4giMw) · Macaroni Empitsu
+- [Namae](https://youtu.be/q6BK6EVyraE) · HUMBREADERS
+- [Tobutori wa](https://youtu.be/4A5TSujyaJ4) · Mitei no Hanashi
+
+### DRAMAtical Murder
+
+- [SLIP ON THE PUMPS](https://youtu.be/nUFwSwNud8Q) · GOATBED
+
+### Dream Eater Merry
+
+- [Daydream Syndrome](https://youtu.be/Bu1dncOlwJg) · Marina Fujiwara
+- [Yume to Kibou to Ashita no Atashi](https://youtu.be/amPw49mjSMs) · Ayane Sakura
+
 ### Drifters
 
 - [Gospel Of The Throttle Kyouhon REMIX ver.](https://youtu.be/vdeMuSLbE7s) · Minutes Til Midnight
 - [VERMILLION](https://youtu.be/yphVXeoGy8I) · Maon Kurosaki
+
+### Drifting Home
+
+- [Kieteshimaisou desu](https://youtu.be/bPIF93edtpI) · Zutto Mayonaka de Ii no ni.
+- [Natsugare](https://youtu.be/lqHMR1a7Zro) · Zutto Mayonaka de Ii no ni.
 
 ### Dropkick on My Devil!
 
@@ -1812,6 +2536,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Drug Store in Another World: The Slow Life of a Cheat Pharmacist
 
 - [Cocoro Hayaru](https://youtu.be/VyRUTyMhA7s) · Akane Kumada
+
+### Dungeon People
+
+- [Micro Revolution](https://youtu.be/W-ny4SGzqU8) · TrySail
 
 ### Durarara
 
@@ -1849,18 +2577,34 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### Eden of the East
 
+- [after laughter](https://youtu.be/P5r4rWXIEQ4) · school food punishment
 - [FALLING DOWN](https://youtu.be/yipLbVPL8Wg) · OASIS
+- [future nova](https://youtu.be/aHxqgKhPfIk) · school food punishment
 - [futuristic imagination](https://youtu.be/OYmkMP75P_A) · school food punishment
+- [light prayer](https://youtu.be/5sq3I2c6jG8) · school food punishment
 
 ### Edens Zero
 
 - [Bouken no VLOG](https://youtu.be/yfe5vbwhMlM) · CHiCO with HoneyWorks
 - [Eden through the rough](https://youtu.be/VgNxgchzV0A) · Takanori Nishikawa
+- [FOREVER](https://youtu.be/t8NillF4LLg) · L'Arc~en~Ciel
+- [Kaibutsu](https://youtu.be/FrC7_4YjS1g) · Tani Yuuki
+- [my star](https://youtu.be/uZ8MFoT8ROs) · Lozareena
+- [Never say Never](https://youtu.be/zQr3MPA5XUw) · Takanori Nishikawa
+- [Rinne](https://youtu.be/-qIOr67TadY) · ASCA
 - [Sekai no Himitsu](https://youtu.be/Hp4p98IeG8M) · Sayuri
+
+### ef: a tale of melodies.
+
+- [ebullient future (English)](https://youtu.be/T64poYtWcGw) · TENMON feat. ELISA
 
 ### ef: a tale of memories.
 
 - [euphoric field (Japanese)](https://youtu.be/ESY4VKS9v1U) · TENMON feat. ELISA
+
+### Eiga High☆Speed!: Free! Starting Days
+
+- [Aching Horns](https://youtu.be/0WIZrLoyYlM) · OLDCODEX
 
 ### Elfen Lied
 
@@ -1870,6 +2614,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Hana no You ni](https://youtu.be/Ek0VJ2OBwHI) · Anna
 - [Ibitsu na Kotoba](https://youtu.be/syYyu87DR3w) · DAZBEE
+
+### Endro~!
+
+- [Wonder Caravan!](https://youtu.be/Aw8B6_f24uY) · Inori Minase
 
 ### Engage Kiss
 
@@ -1909,9 +2657,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Beautiful World](https://youtu.be/N2tSDKngeoY) · Hikaru Utada
 - [Beautiful World (Da Capo Version)](https://youtu.be/fVsDtG1y_Qs) · Hikaru Utada
+- [hand of fate](https://youtu.be/gwdPckEX4uI) · Hazel Fernandes
 - [Kyou no Hi wa Sayounara](https://youtu.be/COw1pRQrTOo) · Megumi Hayashibara with Special Kids
 - [One Last Kiss](https://youtu.be/GYeOVn0PhSk) · Hikaru Utada
 - [Tsubasa o Kudasai](https://youtu.be/PLAHsB7EJpA) · Megumi Hayashibara with Special Kids
+- [yearning for your love](https://youtu.be/yJMZCN-yOB8) · Mike Wyzgowski
 - [You are the only one](https://youtu.be/8QyioMu3jvg) · Kotono Mitsuishi
 
 ### Even Given the Worthless "Appraiser" Class, I'm Actually the Strongest
@@ -1921,7 +2671,22 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### Even the Student Council Has Its Holes!
 
+- [Kaze no Naka wa Hashirukkyanai!](https://youtu.be/vSEbJGR3TME) · Sangatsu no Phantasia
 - [Pi](https://youtu.be/ZHGNk_c18UI) · Akari Nanao
+
+### Ex-Arm
+
+- [Diamonds Shine](https://youtu.be/nghHYe0Rg2Q) · Dizzy Sunfist
+
+### Eyeshield 21
+
+- [a day dreaming...](https://youtu.be/i5BL9xZ715I) · BACK-ON
+- [BE FREE](https://youtu.be/FM7QZ4_N6f0) · Ricken's
+- [BLAZE LINE](https://youtu.be/1wHVbUbeyW8) · BACK-ON
+- [BREAKTHROUGH](https://youtu.be/d3b24Rl0tDE) · Coming Century
+- [Dang Dang](https://youtu.be/4OAI7CLdn80) · ZZ
+- [FLOWER](https://youtu.be/1aAMZsx2xBY) · BACK-ON
+- [INNOCENCE](https://youtu.be/v0zSBCG2yfk) · 20th Century
 
 ## F
 
@@ -1948,6 +2713,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Egao no Mahou](https://youtu.be/MAlYO3kydRQ) · MAGIC PARTY
 - [Endless Happy-Ending](https://youtu.be/7W77ad8ukVk) · THE RAMPAGE from EXILE TRIBE
 - [Endless Harmony](https://youtu.be/d6phBfKgyes) · Beverly
+- [Eternal Fellows](https://youtu.be/JVvB0oKcJlQ) · Tetsuya Kakihara
 - [Evidence](https://youtu.be/J7jdaPPlBRs) · Daisy×Daisy
 - [Exceed](https://youtu.be/KpUYrduOFfY) · Miyuu
 - [Fiesta](https://youtu.be/hqE2fOyHYl8) · +Plus
@@ -1984,6 +2750,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Tsuioku Merry-Go-Round](https://youtu.be/w4X8cYeakPM) · onelifecrew
 - [WHAT YOU ARE](https://youtu.be/Rm-yYvsTH4Y) · POLKA DOTS
 - [YELL~Kagayaku Tame no Mono~](https://youtu.be/PNbqEGwaehE) · Sata Andagi
+- [Zutto Kitto](https://youtu.be/D9R7cZyuxCY) · Aya Hirano
 
 ### Farming Life in Another World
 
@@ -2022,11 +2789,15 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### Fate/kaleid liner Prisma☆Illya
 
+- [Asterism](https://youtu.be/fjRiKqP8vHc) · ChouCho
+- [cuddle](https://youtu.be/lhkdmQDkxuI) · ChouCho
+- [kaleidoscope](https://youtu.be/-EbdeXPhi6o) · ChouCho
 - [moving soul](https://youtu.be/rwj7GVmMkh0) · Minami Kuribayashi
 - [Prism Sympathy](https://youtu.be/UinfsTMOGW0) · StylipS
 - [starlog](https://youtu.be/CGz2I_5ikI4) · ChouCho
 - [Tsunagu Kizuna Tsutsumu Kodoku](https://youtu.be/L2wEPkBOj1Y) · StylipS
 - [TWO BY TWO](https://youtu.be/0otZ6ETm4dw) · Yumeha Kouda
+- [Usubeni no Tsuki](https://youtu.be/iCM59nQOzfM) · ChouCho
 - [Wishing diary](https://youtu.be/88dN4MuAqMI) · Yumeha Kouda
 - [Wonder Stella](https://youtu.be/yvmegySOZIM) · fhána
 
@@ -2073,6 +2844,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Inner Light](https://youtu.be/OBvnS39pC0A) · Shocking Lemon
 
+### Final Fantasy VII: Advent Children
+
+- [CALLING](https://youtu.be/5n8Jm_DDBU4) · Kyosuke Himuro
+
 ### Fire Force
 
 - [Desire](https://youtu.be/4k918MibuSs) · PELICAN FANCLUB
@@ -2084,6 +2859,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [SPARK-AGAIN](https://youtu.be/lTQDa_t6x4s) · Aimer
 - [Speak of the Devil](https://youtu.be/gnKcGTVW-NA) · Survive Said The Prophet feat. Masato from coldrain
 - [Torch of Liberty](https://youtu.be/ZL2gAuU4Fmo) · KANA-BOON
+- [Tsuyobi](https://youtu.be/xjR0YBx8te4) · Ziyoou-vachi
 - [veil](https://youtu.be/xj-4fxPo2JQ) · Keina Suda
 
 ### Fireworks
@@ -2092,10 +2868,20 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Uchiage Hanabi](https://youtu.be/KKP-mgYhjjY) · DAOKO x Kenshi Yonezu
 - [Uchiage Hanabi](https://youtu.be/yuTesDwv6uA) · DAOKO×Kenshi Yonezu
 
+### First Love Monster
+
+- [Innocent](https://youtu.be/327RmX669_0) · Shouta Aoi
+
 ### Fishing Ball
 
 - [Sora mo Toberu Hazu](https://youtu.be/6M812oYkVOA) · Sayonara Ponytail
 - [Tsurezure Monochrome](https://youtu.be/3kXJ-yE_qGM) · Fujifabric
+
+### Fist of the North Star
+
+- [Ai o Torimodose!!](https://youtu.be/xSpSPs7Eqx8) · Crystal King
+- [DRY YOUR TEARS](https://youtu.be/PUrkxADxMag) · KODOMO BAND
+- [SILENT SURVIVOR](https://youtu.be/EwTZwtGnc-c) · KODOMO BAND
 
 ### Flavors of Youth
 
@@ -2113,6 +2899,8 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Ride on shooting star](https://youtu.be/9cC8Q8RAEso) · the pillows
 - [Shiroi Natsu to Midori no Jitensha Akai Kami to Kuroi Guitar (Fool on cool version)](https://youtu.be/BRQczKo9Ks4) · the pillows
 - [Spiky Seeds](https://youtu.be/i27r9nIkr5s) · the pillows
+- [Star overhead](https://youtu.be/CMxCmmHkyCE) · the pillows
+- [Tenshi Mitai ni Kimi wa Tatteta (Fool on cool version)](https://youtu.be/tV3_OemGfKU) · the pillows
 - [Thank you, my twilight (Fool on cool version)](https://youtu.be/sEVTw66txkE) · the pillows
 - [THE THIRD EYE (Fool on cool version)](https://youtu.be/nCosaOgmF2o) · the pillows
 
@@ -2121,40 +2909,51 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [find the wind](https://youtu.be/C3cvqZNWB9w) · ZAQ
 - [Serendipity](https://youtu.be/Q-nVG75XPN0) · ZAQ
 
+### Flower and Asura
+
+- [Jibun Kakumei](https://youtu.be/_ZQhYq5nxzo) · SHISHAMO
+- [Rourou](https://youtu.be/Z0tIKwKOWC0) · Satou.
+
 ### Flowers of Evil
 
 - [Hana](https://youtu.be/hFE8YLQYtRw) · ASA-CHANG & Junray
+
+### Fluffy Paradise
+
+- [Cotton Days](https://youtu.be/k7HbkMpm0ZQ) · Sizuk feat. Kotoha
+- [Fuwafuwa party Tsurarete happy](https://youtu.be/VvaqjbhOtDM) · harmoe
 
 ### Flying Witch
 
 - [Shanranran](https://youtu.be/m7mpydGGxJ8) · miwa feat.96neko
 
-### Food Wars! Shokugeki no Soma
+### Food for the Soul
 
-- [Rising Rainbow](https://youtu.be/8XAXdlrKTRE) · Misokkasu
-- [Spice](https://youtu.be/kCv3LcmD8e0) · Tokyo Karan Koron
+- [Misoshiru to Butter](https://youtu.be/Yla-kQ8_IEg) · Reira Ushio
 
-### Food Wars! The Fifth Plate
-
-- [Crossing Road](https://youtu.be/tdsl57qreHg) · Mai Fuchigami
-- [Last Chapter](https://youtu.be/-KgXyZGQ1Ho) · nano.RIPE
-
-### Food Wars! The Fourth Plate
-
-- [Chronos](https://youtu.be/eyRf1mR9kws) · STEREO DIVE FOUNDATION
-- [Emblem](https://youtu.be/0VVIfT7saY8) · nano.RIPE
-
-### Food Wars! The Second Plate
-
-- [ROUGH DIAMONDS](https://youtu.be/FRDZdHupDvM) · SCREEN mode
-- [Snow Drop](https://youtu.be/crslA5StNHs) · nano.RIPE
-
-### Food Wars! The Third Plate
+### Food Wars
 
 - [Atria](https://youtu.be/fw6blHWyAUo) · Fo'xTails
 - [BRAVER](https://youtu.be/WHBFpKQVSOg) · ZAQ
+- [Chronos](https://youtu.be/eyRf1mR9kws) · STEREO DIVE FOUNDATION
+- [Crossing Road](https://youtu.be/tdsl57qreHg) · Mai Fuchigami
+- [Emblem](https://youtu.be/0VVIfT7saY8) · nano.RIPE
+- [Kibou no Uta](https://youtu.be/3NOMJ5CEeLo) · Ultra Tower
 - [Kyokyo Jitsujitsu](https://youtu.be/hV5RhRMHqQI) · nano.RIPE
+- [Last Chapter](https://youtu.be/-KgXyZGQ1Ho) · nano.RIPE
+- [Rising Rainbow](https://youtu.be/8XAXdlrKTRE) · Misokkasu
+- [ROUGH DIAMONDS](https://youtu.be/FRDZdHupDvM) · SCREEN mode
+- [Snow Drop](https://youtu.be/crslA5StNHs) · nano.RIPE
+- [Spice](https://youtu.be/kCv3LcmD8e0) · Tokyo Karan Koron
 - [Symbol](https://youtu.be/y3xJbilbhR8) · Luck Life
+
+### Forest of Piano
+
+- [Kaeru Basho ga Aru to Iu Koto](https://youtu.be/OjXjPF0ze84) · Aoi Yuki
+
+### Fragtime
+
+- [fragile](https://youtu.be/WsX1ChfHqgg) · Miku Ito & Yume Miyamoto
 
 ### Free! Dive to the Future
 
@@ -2171,6 +2970,20 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [EVER BLUE](https://youtu.be/nhf3yFffHso) · STYLE FIVE
 - [Rage on](https://youtu.be/phnPPJe00nk) · OLDCODEX
 - [SPLASH FREE](https://youtu.be/JcBqTp0icE0) · STYLE FIVE
+
+### Free!: Take Your Marks
+
+- [FREE-STYLE SPIRIT](https://youtu.be/MTpUh1Sprg4) · STYLE FIVE
+- [RISING FREE](https://youtu.be/cgs5cdLuSrU) · STYLE FIVE
+
+### Free! The Final Stroke
+
+- [This Fading Blue](https://youtu.be/zprpU3NjS24) · OLDCODEX
+
+### Freezing Vibration
+
+- [AVENGE WORLD](https://youtu.be/E9ge0NYW3gU) · Konomi Suzuki
+- [Sekai wa Kizu o Dakishimeru](https://youtu.be/IkB_XgJ1NAY) · Konomi Suzuki
 
 ### Frieren
 
@@ -2197,6 +3010,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [+ENCOUNT](https://youtu.be/pmy0Ir-E9wU) · FLOW
 - [Shoukei](https://youtu.be/dSqEkCMJVkc) · TrySail
 
+### From the New World
+
+- [Yuki ni Saku Hana](https://youtu.be/SDv-emUuTgQ) · Kana Hanazawa
+
 ### From Up On Poppy Hill
 
 - [Ue o Muite Arukou](https://youtu.be/YNfZS86PPBs) · Kyu Sakamoto
@@ -2217,18 +3034,34 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Pleasure](https://youtu.be/FnTrR-V47CQ) · WARPs UP
 - [Prism](https://youtu.be/FvdL0XQrlzk) · AmPm feat. Miyuna
 
+### Full Clearing Another World under a Goddess with Zero Believers
+
+- [Fall in Dream](https://youtu.be/OxsEdXVxtT8) · Suupeas
+- [Mirai no Ashiato](https://youtu.be/-t6283txrNk) · 310
+
 ### Full Dive: This Ultimate Next-Gen Full Dive RPG Is Even Shittier than Real Life!
 
 - [ANSWER](https://youtu.be/eHdWwEGaEw0) · Mayu Maeshima
 
 ### Full Metal Panic!
 
+- [Even...if](https://youtu.be/0GUfUn6_ZPg) · Tamaru Yamada
+- [Even...if (English Ver.)](https://youtu.be/popvnGaIPo8) · Tamaru Yamada
 - [Karenai Hana](https://youtu.be/HKOy3b5ZSVQ) · Mikuni Shimokawa
 - [Kimi ni Fuku Kaze](https://youtu.be/iPkuvrQaJQg) · Mikuni Shimokawa
 - [Minamikaze](https://youtu.be/f8Nv-5wIlbg) · Mikuni Shimokawa
 - [Mou Ichido Kimi ni Aitai](https://youtu.be/EYNppIfxDv4) · Mikuni Shimokawa
+- [Remained dream](https://youtu.be/cMvXrGHwxQo) · Minori Chihara
 - [Sore ga, Ai Deshou](https://youtu.be/TMoOdbjcjGU) · Mikuni Shimokawa
 - [tomorrow](https://youtu.be/3O34JnA_C_4) · Mikuni Shimokawa
+- [yes (English Ver.)](https://youtu.be/TIrDyCydWRs) · Tamaru Yamada
+
+### Full Moon o Sagashite
+
+- [ETERNAL SNOW](https://youtu.be/Zq7FI7IttfA) · Changin' My Life
+- [Love Chronicle](https://youtu.be/XdHPFLTaXxg) · Changin' My Life
+- [Myself](https://youtu.be/7YTbu8aLKcY) · Changin' My Life
+- [New Future](https://youtu.be/fwxN4m_n6g8) · Changin' My Life
 
 ### Fullmetal Alchemist
 
@@ -2260,7 +3093,15 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Watashi no Sekai](https://youtu.be/2sdaB1OYLIg) · Megumi Nakajima
 - [Yuki Hanabi](https://youtu.be/KRajpEWjYuQ) · Saori Hayami
 
+### Fuuto PI
+
+- [Tsumi to Batsu to Angura](https://youtu.be/VZXXz8BzI58) · Mitsuru Matsuoka
+
 ## G
+
+### Ga-Rei-Zero
+
+- [Paradise Lost](https://youtu.be/EHzfXqakRqg) · Minori Chihara
 
 ### Gachiakuta
 
@@ -2284,14 +3125,25 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Renegade](https://youtu.be/mc5epckyC5k) · STEREO DIVE FOUNDATION
 - [Yoru no Kuni](https://youtu.be/5HMA_VnZ1dk) · Annabel
 
+### Gankutsuou: The Count of Monte Cristo
+
+- [You Won't see me coming](https://youtu.be/zjnNX1wOclU) · Jean-Jacques Burnel
+
 ### Gantz
 
 - [Last Kiss](https://youtu.be/O37oBYgweds) · BONNIE PINK
+- [Ningen Video](https://youtu.be/XrZJDjMumbA) · Dresscodes
 - [Super Shooter](https://youtu.be/acGqQn9rk0U) · RIP SLYME
 
 ### Gargantia on the Verdurous Planet
 
+- [Kono Sekai wa Bokura o Matteita](https://youtu.be/YIPVQPa_rs4) · Minori Chihara
 - [Sora to Kimi no Message](https://youtu.be/sefCtCaXS0A) · ChouCho
+
+### Garo the Animation
+
+- [B.B.](https://youtu.be/H0YCzP6awsk) · JAM Project
+- [FOCUS](https://youtu.be/iVk3U0NEedA) · Showtaro Morikubo
 
 ### Gatchaman Crowds
 
@@ -2307,10 +3159,29 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Greatest Strength](https://youtu.be/fyRaPGJJLwc) · Toft Willingham, Chez, Jessica Gelinas
 - [The Real You](https://youtu.be/EBTqkqPCtbs) · Toft Willingham
 
+### Gekijouban Non Non Biyori Vacation
+
+- [Ao no Rakugaki](https://youtu.be/Ez33YZOIrXs) · nano.RIPE
+
+### Gekijouban Psycho-Pass: Providence
+
+- [Alexithymia Spare](https://youtu.be/FWFhQpUYstw) · Ling tosite sigure
+
 ### Gekijouban Spy × Family: Code: White
 
 - [Hikari no Ato](https://youtu.be/0izDjaaBa-A) · Gen Hoshino
 - [SOULSOUP](https://youtu.be/7PIgSFJWM6s) · Official HIGE DANdism
+
+### GetBackers
+
+- [Bara-iro no Sekai](https://youtu.be/iXI3dV0B9Pw) · PIERROT
+- [CHANGIN'](https://youtu.be/Y0MfXV2bgVE) · NONA REEVES feat. YOU THE ROCK★
+- [Ichibyou no Refrain](https://youtu.be/fP-HBknjFqw) · Otoha
+- [Mr.déjà vu](https://youtu.be/PN4GVErMCwU) · naja
+
+### Ghost Hound
+
+- [Call My Name ~Kazenari no Oka~](https://youtu.be/N5VEp8MA8og) · Yucca
 
 ### Ghost in the Shell 2: Innocence
 
@@ -2324,6 +3195,8 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [I do](https://youtu.be/YskAjKsA7GA) · Ilaria Graziano
 - [lithium flower](https://youtu.be/Wolcpa9s6NU) · Scott Matthew
 - [living inside the shell](https://youtu.be/zuo0YOiPPlk) · Steve Conte
+- [player](https://youtu.be/dkIYkpsTkGY) · Origa with Heartsdales
+- [replica](https://youtu.be/vrofHQT7Cdw) · Ilaria Graziano
 - [rise](https://youtu.be/uBNwX-z6B5o) · Origa
 
 ### Ghost Stories
@@ -2386,6 +3259,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Gintama.
 
 - [Hankou Seimei](https://youtu.be/RCsxu8-l0Hs) · Ayumikurikamaki
+- [Kagerou](https://youtu.be/Zm-O4gxlZ8k) · ЯeaL
 - [SILVER](https://youtu.be/gd90Ipw6HGw) · RIZE
 - [VS](https://youtu.be/AP18JxCP-b0) · BLUE ENCOUNT
 
@@ -2412,15 +3286,39 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Fuzaketenai ze](https://youtu.be/b0LaC4hRT8I) · Necry Talkie
 - [Pinky Hook](https://youtu.be/E_vA4suRt90) · Momo Asakura
 
+### Girlish Number
+
+- [Asu e no Tochuu de](https://youtu.be/UV1WEcHlcJQ) · Gi(a)rlish Number
+- [Bloom](https://youtu.be/I26gNH2p334) · Gi(a)rlish Number
+- [Ima wa Mijikashi Yume Miyo Otome](https://youtu.be/EA6SSchvWFo) · Gi(a)rlish Number
+
 ### Girls Band Cry
 
 - [Dare ni mo Narenai Watashi dakara](https://youtu.be/dJottC7FmYc) · TOGENASHI TOGEARI
 - [Zattou, Bokura no Machi](https://youtu.be/MSmfAa_oSqE) · TOGENASHI TOGEARI
 
+### Girls Beyond the Wasteland
+
+- [WASTELANDERS](https://youtu.be/J6KClQeTEqs) · Sayaka Sasaki
+
+### Girls Bravo: First Season
+
+- [Koko ni Iru kara...](https://youtu.be/BvScf1W7C-0) · Miyuki Hashimoto
+
 ### Girls und Panzer
 
 - [DreamRiser](https://youtu.be/qnMXrDLxdUw) · ChouCho
 - [Enter Enter MISSION!](https://youtu.be/y3XtKIuOSf8) · Ankou Team
+- [Enter Enter MISSION! Saishuushou ver.](https://youtu.be/yA6R3J991n0) · Ankou Team
+- [Grand symphony](https://youtu.be/YcJz2SRlE5k) · Sayaka Sasaki
+- [Never Say Goodbye](https://youtu.be/ttC4EyrQgAk) · ChouCho
+- [Oira Boko Daze!](https://youtu.be/QtVJ1ZU-HeY) · Ayumi Fujimura
+- [piece of youth](https://youtu.be/1Mtg2KhpSrM) · ChouCho
+
+### Girly Air Force
+
+- [Break the Blue!!](https://youtu.be/CelRVDXyAC0) · Run Girls, Run!
+- [Colorful☆Wing](https://youtu.be/ZvQ8Gas-waM) · Yuuka Morishima, Hitomi Owada, Shiori Izawa
 
 ### Given
 
@@ -2428,20 +3326,54 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Fuyu no Hanashi](https://youtu.be/AYT7OtS4p74) · Centimillimental
 - [Kizuato](https://youtu.be/lJkz39pDi0g) · Centimillimental
 - [Marutsuke](https://youtu.be/ZzOuunm6Vow) · Given
+- [Parade](https://youtu.be/WJBYVFb5E7I) · syh
+- [Straight](https://youtu.be/5ONpxja5ag4) · syh
+- [Super Ultra I LOVE YOU](https://youtu.be/L7ESRGhANyM) · Centimillimental
+- [Umi e](https://youtu.be/4KpB_OrK2no) · syh
+- [Uragawa no Sonzai](https://youtu.be/IQx36UHWi10) · Given
 - [Yoru ga Akeru](https://youtu.be/_UE3NNYOAxs) · Given
+- [Yuigon](https://youtu.be/dJ9JkVTCu2o) · Centimillimental
 
 ### GJ Club
 
 - [Mousou★Koukan Nikki](https://youtu.be/iQR88OPL9IU) · Otome Shinto
 - [Purely Sky ~Watashi dake no Sora~](https://youtu.be/7v7T0fK4mc4) · Chika Arakawa
 
+### Glasslip
+
+- [Natsu no Hi to Kimi no Koe](https://youtu.be/L8XcquD9pxU) · ChouCho
+- [Toumei na Sekai](https://youtu.be/xB5vFurzUlg) · nano.RIPE
+
 ### Gleipnir
 
 - [Altern-ate-](https://youtu.be/bRP2cd9zgX0) · H-el-ical//
 - [Ame to Taieki to Nioi](https://youtu.be/HrkFQAQyFGc) · Mili
 
+### Gnosia
+
+- [Bake no Kawa](https://youtu.be/bO1Wat7o9oY) · MAISONdes feat. Kobo Kanaeru, Kasane Teto, Giga & TeddyLoid
+- [blue sky, blue star (Anime Ver.)](https://youtu.be/zADUR0gT1CY) · Ikumi Hasegawa
+- [FLOOR KILLER](https://youtu.be/m2RxinPd0gQ) · Umeda Cypher
+- [Loo% Who%](https://youtu.be/_hnF2jNpQis) · Ling tosite sigure
+
+### Go for It, Nakamura-kun!!
+
+- [Daisuki](https://youtu.be/U_faXSqsaFk) · Yasuyuki Okamura
+- [Fly-day Chinatown](https://youtu.be/hci81q8Q49Q) · Yasuha
+- [Friends](https://youtu.be/nqPnxYSXIA8) · REBECCA
+- [GLORY DAYS](https://youtu.be/mUlP9J5YspQ) · Senri Oe
+- [Hatsukoi](https://youtu.be/xh0ogpbYxoA) · Kozo Murashita
+- [Konya wa Boogie Back smooth rap](https://youtu.be/ZG7258n-NIo) · Scha Dara Parr featuring Kenji Ozawa
+- [Makeru Mon ka](https://youtu.be/VKM3INS4Fc0) · BARBEE BOYS
+- [Roman Hikou](https://youtu.be/4nz2zojDqSc) · KOME KOME CLUB
+- [Runner](https://youtu.be/WZH3Yg5f7Vw) · BAKUFU-SLUMP
+- [Sekai de Ichiban Atsui Natsu (Heisei Recording)](https://youtu.be/0BmY7FTDm9c) · PRINCESS PRINCESS
+- [Shunpatsu-teki ni Koi Shiyou](https://youtu.be/lqa3rgEAQr0) · Yasuyuki Okamura・Kento Nakajima
+- [WON'T BE LONG](https://youtu.be/O_m7gyKZJEs) · BUBBLEGUM BROTHERS
+
 ### Go! Go! Loser Ranger!
 
+- [Maji de Sekai Kaechau 5-byou Mae](https://youtu.be/VMLPO3yH9M0) · ORANGE RANGE
 - [Seikai wa Iranai](https://youtu.be/q4OOOfD--kM) · Akari Nanao
 
 ### Goblin Slayer
@@ -2461,6 +3393,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [I'm GAME!](https://youtu.be/eNEQCCKTV_E) · Hina Tachibana
 - [NewGame](https://youtu.be/l-IQewwmI-Q) · AliA
 
+### Godzilla Singular Point
+
+- [Aoi](https://youtu.be/EVqyVJLsKp0) · Polkadot Stingray
+- [in case...](https://youtu.be/ROTKsnyt3vU) · BiSH
+
 ### Golden Boy
 
 - [STUDY A GO!! GO!!](https://youtu.be/mKD5Ib_5XIA) · Golden Girls
@@ -2468,7 +3405,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Golden Kamuy
 
 - [Grey](https://youtu.be/Zk_byFD2Nko) · FOMARE
+- [NEVER SAY GOODBYE](https://youtu.be/OIHBpKYvnok) · ALI feat. Mummy-D
 - [Reimei](https://youtu.be/fJqjPyHKsZI) · Sayuri×MY FIRST STORY
+- [Subete ga Soko ni Arimasu You ni.](https://youtu.be/OQ131FX2n1A) · THE SPELLBOUND
+- [The Ballad](https://youtu.be/kZEjZC-fFHM) · Ken Yokoyama
 - [Tokeidai no Kane](https://youtu.be/lzRumY3MtnQ) · eastern youth
 - [Winding Road](https://youtu.be/VbAal3Rp27Q) · MAN WITH A MISSION
 - [Yuusetsu](https://youtu.be/8lVjAZe39u0) · THE SIXTH LIE
@@ -2490,9 +3430,28 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Koi Boudou](https://youtu.be/tia_5_-4HUI) · HAPPY BIRTHDAY
 - [Make My Day!](https://youtu.be/gGvMZOoI6O0) · Piko
 
+### Good Night World
+
+- [Black Crack](https://youtu.be/hIzF21VmhR8) · Kuzuha
+- [salvia](https://youtu.be/w9gbLGYOwJA) · Nornis
+
+### Goodbye, Lara
+
+- [Hearts Glow](https://youtu.be/zvVOMBYbrVI) · Hana Hope
+
 ### Gosick
 
 - [Resuscitated Hope](https://youtu.be/afe7bEF9tdg) · Lisa Komine
+
+### Gourmet Girl Graffiti
+
+- [Shiawase ni Tsuite Watashi ga Shitteiru Itsutsu no Houhou](https://youtu.be/zWc_AJqIic8) · Maaya Sakamoto
+
+### Granbelm
+
+- [Negai](https://youtu.be/bRelS0g0GlE) · Uru
+- [Scenery](https://youtu.be/WZ4qmaxHDuc) · Uru
+- [Tsuki o Ou Mayonaka](https://youtu.be/SjKsNA0CmMA) · Eir Aoi
 
 ### Granblue Fantasy the Animation
 
@@ -2529,6 +3488,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Hajimari no Shirushi](https://youtu.be/oBFBKfbkYs4) · Chima
 
+### Grisaia: Phantom Trigger the Animation
+
+- [Gensou no Rondo](https://youtu.be/2WA-ejcguuU) · Maon Kurosaki
+- [Sayonara no Wakusei](https://youtu.be/7m3acJy3q_M) · Yoshino Nanjo
+
 ### Ground Control to Psychoelectric Girl
 
 - [Os-Uchuujin](https://youtu.be/RbVHTZ6nBWk) · Erio o Kamattechan
@@ -2545,6 +3509,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Euterpe](https://youtu.be/dvXRX5RJiIo) · EGOIST
 - [Kokuhaku](https://youtu.be/1qng5pef8PA) · supercell
 - [My Dearest](https://youtu.be/WmZQFfypvhg) · supercell
+- [Planetes](https://youtu.be/TsuHacswhHk) · EGOIST
 - [The Everlasting Guilty Crown](https://youtu.be/-p0IjnBhG10) · EGOIST
 
 ### Gunbuster
@@ -2584,6 +3549,14 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ## H
 
+### .hack//Sign
+
+- [Yasashii Yoake](https://youtu.be/Vs4VfomlHM8) · See-Saw
+
+### Haibara's Teenage New Game+
+
+- [Fly Again!!](https://youtu.be/J4yHBFnyHpE) · Ami Maeshima
+
 ### Haikyu
 
 - [Ah Yeah!!](https://youtu.be/LE8hCXstJf8) · Sukima Switch
@@ -2614,14 +3587,46 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Under Star](https://youtu.be/gKKki0QYP70) · SHOCKING LEMON
 - [Yakan Hikou](https://youtu.be/t5670sHc4xs) · Wasureranneyo
 
+### Hakkenden: Eight Dogs of the East
+
+- [God FATE](https://youtu.be/hofZeHI8Wrg) · Faylan
+- [String of pain](https://youtu.be/8Jqy-bd3zxY) · Tetsuya Kakihara
+
+### Hakumei and Mikochi: Tiny Little Life in the Woods
+
+- [urar](https://youtu.be/K5G-pgj9y6g) · Chima
+
+### Hakuoki: Demon of the Fleeting Blossom
+
+- [Izayoi Namida](https://youtu.be/39KisOZY_3E) · Aika Yoshioka
+- [Kimi no Kioku](https://youtu.be/9MAFZJYptO8) · mao
+
+### Hal
+
+- [Owaranai Uta](https://youtu.be/4zQdCA1G_Kk) · Yoko Hikasa
+
 ### Hamatora
 
 - [FLAT](https://youtu.be/5-8cxYGY5jE) · livetune adding Yuuki Ozaki (from Galileo Galilei)
 - [Hikari](https://youtu.be/R1vFgq-CfYY) · Wataru Hatano
 
+### Hanamaru Kindergarten
+
+- [Boku no Wasuremono](https://youtu.be/zLSifW5Hd_U) · Satoshi Hino
+- [Egao Narebete](https://youtu.be/yljtmwPnNVo) · Kei Shindou, Ayahi Takagaki, MAKO
+- [Heart no Housoku](https://youtu.be/sUnbUuft-lE) · Shion Hirota
+- [Kigurumi Wakusei](https://youtu.be/_U7WPvlhxoY) · Ayahi Takagaki
+- [Kusa no Yubiwa Hana no Kanmuri](https://youtu.be/t3KiYFkK9-s) · Erino Hazuki
+- [Sekai de Ichiban](https://youtu.be/vrpQ7RqRLrM) · Kei Shindou & Youko Honna
+
 ### Hanamonogatari
 
 - [shirushi](https://youtu.be/Gj7NYQb9njs) · Marina Kawano
+
+### Hanaori-san Still Wants to Fight in the Next Life
+
+- [High-Maintenance Girl](https://youtu.be/m37M4Kd3czg) · Masayoshi Oishi
+- [Very Good Encount](https://youtu.be/9hfUsSbBbKI) · Maaya Uchida
 
 ### Hanasaku Iroha: Blossoms for Tomorrow
 
@@ -2632,9 +3637,28 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Omokage Warp](https://youtu.be/byfzJFossuo) · nano.RIPE
 - [Tsukikage to Buranko](https://youtu.be/uVgT1yzaoOM) · nano.RIPE
 
+### Hanasaku Iroha: Home Sweet Home
+
+- [Kagefumi](https://youtu.be/HZHSCZwsVHA) · nano.RIPE
+
+### Hanayamata
+
+- [Hana wa Odore ya Irohaniho](https://youtu.be/b7MtfDGU2Vw) · Team "Hanayamata"
+- [Hanayuki](https://youtu.be/TnJEhZudBcA) · smileY inc.
+
+### Hand Shakers
+
+- [One Hand Message](https://youtu.be/ta0HKrwjFAI) · OxT
+- [Yumemiru Ame](https://youtu.be/Lzsz677igkk) · Akino Arai
+
 ### Handa-kun
 
 - [The LiBERTY](https://youtu.be/Wa7XhKLHv9w) · Fo'xTails
+
+### Hands Off: Sawaranaide Kotesashi-kun!
+
+- [Joujou↑High Tension](https://youtu.be/fhWpK3Z48U4) · Palette Parade
+- [U.K.U](https://youtu.be/SVIrUZDvFXI) · UtaGe!
 
 ### Handyman Saitou in Another World
 
@@ -2652,6 +3676,8 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Sarracenia](https://youtu.be/R0jjXOTy-nk) · SKY-HI
 - [The Beast](https://youtu.be/RnxamULDQn8) · Wagakki Band
 - [Treasure Pleasure](https://youtu.be/JxVg8sETrI4) · GRANRODEO
+- [Unchained World](https://youtu.be/OGZAj72VBVw) · GENERATIONS from EXILE TRIBE
+- [WILDER](https://youtu.be/fQCkU56FrUk) · UPSTART
 - [WILDER](https://youtu.be/p4LAl8ebIts) · UPSTART feat. Hiro (MY FIRST STORY)
 
 ### Happy Sugar Life
@@ -2659,6 +3685,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Canaria](https://youtu.be/1WOQ6ggJuAg) · ReoNa
 - [One Room Sugar Life](https://youtu.be/6UGho1UN8J4) · Akari Nanao
 - [SWEET HURT](https://youtu.be/tkBpACQBIdI) · ReoNa
+
+### Haruchika: Haruta & Chika
+
+- [Niji o Ametara](https://youtu.be/GImPGNkt1Hw) · fhána
 
 ### Haven't You Heard? I'm Sakamoto
 
@@ -2673,10 +3703,20 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Proof](https://youtu.be/-aoug3Wef_g) · MELL
 - [Shichiten Hakki☆Shijou Shugi!](https://youtu.be/kqOH_2Ugy9I) · KOTOKO
 
+### Hayate the Combat Butler!!
+
+- [daily-daily Dream](https://youtu.be/msQBXCiWso8) · KOTOKO
+- [Wonder Wind](https://youtu.be/8f0z_NA0tgs) · ELISA
+
 ### Headhunted to Another World: From Salaryman to Big Four!
 
 - [Isekai Kyousoukyoku](https://youtu.be/PWNnJeaTgsw) · Kentaro Seino
 - [TsuyoGirlfriend](https://youtu.be/WPNzvot4sKU) · otonari
+
+### Heaven's Design Team
+
+- [DESIGNED BY HEAVEN!](https://youtu.be/-38IcvANx5U) · Paraiso☆Shain Stars
+- [Give It Up?](https://youtu.be/tW7I4Nhl8os) · 96neko
 
 ### Heaven's Lost Property
 
@@ -2695,6 +3735,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Dare mo Kare mo Doko mo Nani mo Shiranai (#08 Special Arrange)](https://youtu.be/KawW9QIEHaE) · ASOBI Doumei
 - [innocent arrogance](https://youtu.be/Z83mEbMJ_zk) · BiSH
 
+### Heavy Object
+
+- [Never Gave Up](https://youtu.be/yYvKk_ciV0U) · ALL OFF
+- [One More Chance!!](https://youtu.be/c_M-60wLYpQ) · ALL OFF
+
 ### Helck
 
 - [HELP](https://youtu.be/YqfGwN9O8oc) · Aimi
@@ -2704,6 +3749,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### Hell Girl
 
+- [NightmaRe](https://youtu.be/BKxaQCeaRmw) · SNoW
 - [Sakasama no Chou](https://youtu.be/OcSlkpVUGX0) · SNoW
 
 ### Hell Mode: The Hardcore Gamer Dominates in Another World with Garbage Balancing
@@ -2716,11 +3762,19 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Kamihitoe](https://youtu.be/iaW48kKjQx0) · Uru
 - [Kasukana Hana](https://youtu.be/Mx4oZob-etg) · Tatsuya Kitani feat. BABYMETAL
+- [PERSONAL](https://youtu.be/qfQdQGUsTBA) · Ziyoou-vachi
 - [W●RK](https://youtu.be/I0Oa-4s9aZ8) · millennium parade × Ringo Sheena
 
 ### Hello, I am a Witch and my Crush Wants me to Make a Love Potion!
 
+- [Kanawanai,](https://youtu.be/dKReM_HS3rw) · Centimillimental
 - [Mada Uso ni Naranai](https://youtu.be/dgrXOD8NQt4) · Reini
+
+### Hello!! KINMOZA!
+
+- [Kirameki-iro Summer Rainbow](https://youtu.be/4rUJBIjNfaA) · Rhodanthe\*
+- [My Best Friends](https://youtu.be/4jWVtxSAif8) · Rhodanthe\*
+- [Yume-iro Parade](https://youtu.be/_DyCegVyk_Q) · Rhodanthe\*
 
 ### Hello World
 
@@ -2755,6 +3809,19 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Kiseki Nanka Iranai](https://youtu.be/sFaYjRkDeGA) · UTAHIME DREAM All Stars
 - [Reincarnation](https://youtu.be/967Mirrq6Lw) · KAYA
 
+### Heroic Age
+
+- [gravitation](https://youtu.be/baTQ05cdh70) · angela
+
+### Heroine? Saint? No, I'm an All-Works Maid (And Proud of It)!
+
+- [Hand Maid](https://youtu.be/QKkS7Jch2-M) · Shugo Nakamura
+- [Madual↔Heart](https://youtu.be/c94KE78tFz8) · Yume Miyamoto & Rumi Okubo
+
+### Heroines Run the Show
+
+- [Julietta](https://youtu.be/ebsWLj7dHWo) · LIP×LIP
+
 ### Hi Score Girl
 
 - [Houkago Distraction](https://youtu.be/ed-JHdQrqWQ) · Etsuko Yakushimaru
@@ -2784,6 +3851,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [STUDY×STUDY](https://youtu.be/8HmyWJXohv0) · StylipS
 - [SWITCH](https://youtu.be/QVSTtLkR7dE) · Minami
 
+### High School Fleet
+
+- [High Free Spirits](https://youtu.be/e63O8V287Oo) · TrySail
+- [Ripple Effect](https://youtu.be/QcJZwXfrDAE) · Luna Haruna
+
 ### High School of the Dead
 
 - [Best friends](https://youtu.be/qQDKgDJuNis) · Maon Kurosaki
@@ -2811,6 +3883,27 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Missing Promise](https://youtu.be/pZY7GdV1qV8) · Konomi Suzuki
 - [why, or why not](https://youtu.be/IOKLUUGdoMQ) · Hiroyuki Oshima feat. Rekka Katagiri
 
+### Hikaru's Go
+
+- [Days](https://youtu.be/jo7WQK9koko) · shela
+- [FANTASY](https://youtu.be/QyXSMdvyVYM) · Nana Katase
+- [Get Over (Special Mix)](https://youtu.be/v5JjlzWbkNQ) · dream
+- [Hitomi no Chikara](https://youtu.be/l5acsTI9-Ag) · Alisa Mizuki
+- [I'll be the one](https://youtu.be/giSeMYnIDHc) · HΛL
+- [MUSIC IS MY THING](https://youtu.be/FLzihZ5HP6k) · dream
+- [SINCERELY~ever dream~](https://youtu.be/7N8nzTL_OrE) · dream
+
+### Hinako Note
+
+- [A・E・I・U・E・O・Ao!!](https://youtu.be/g-J3p7Wp__0) · Gekidan Hitotose
+
+### Hinomaru Sumo
+
+- [Be the NAKED](https://youtu.be/_CtP8py_Rmg) · Lead
+- [FIRE GROUND](https://youtu.be/3kn1IRisdZM) · Official HIGE DANdism
+- [Hiizuru Basho](https://youtu.be/c42WwuYhT00) · Omedetai Atama de Naniyori
+- [Sakura Sake](https://youtu.be/wXMqQZW3G0s) · Yoshida Yamada
+
 ### Hitorijime My Hero
 
 - [Heart Signal](https://youtu.be/7KuNJ0tt4dI) · Wataru Hatano
@@ -2831,6 +3924,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Magic Hour](https://youtu.be/-EHyQ99tkTw) · &TEAM
 - [Wonderful World](https://youtu.be/fNHnJPR1hBE) · &TEAM
 
+### Honobono Log
+
+- [morning](https://youtu.be/_OiUz-PfqyA) · Ame no Parade
+
 ### Horimiya
 
 - [Iro Kousui](https://youtu.be/pIZ_tApNslQ) · Yoh Kamiyama
@@ -2838,12 +3935,28 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [URL](https://youtu.be/24Qd89cT2U4) · Ami Sakaguchi
 - [Yakusoku](https://youtu.be/QZZocDOcHMo) · Friends
 
+### Horizon in the Middle of Nowhere
+
+- [TERMINATED](https://youtu.be/UwlDhO2vdec) · Minori Chihara
+
+### Hortensia Saga
+
+- [LEADER](https://youtu.be/LiKoSKsWbDU) · MY FIRST STORY
+
+### House of Five Leaves
+
+- [all I need is...](https://youtu.be/tfDVRVfGeRw) · Rake
+
 ### How a Realist Hero Rebuilt the Kingdom
 
 - [HELLO HORIZON](https://youtu.be/2TkELqVhqcM) · Inori Minase
 - [Kazanear](https://youtu.be/4W8ohqjVI9g) · Aimi
 - [LIGHTS](https://youtu.be/RHedg3bQRG4) · Aimi
 - [REAL-EYES](https://youtu.be/Qbbx3iOvNVw) · Inori Minase
+
+### How I Attended an All-Guy's Mixer
+
+- [Ousama Daare da](https://youtu.be/MZ2qfNiM1tg) · ASOBI Doumei
 
 ### How Not to Summon a Demon Lord
 
@@ -2858,13 +3971,21 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Rosetta Stone](https://youtu.be/xGtt63Mldro) · Iketeru Hearts
 
+### Hozuki's Coolheadedness
+
+- [Caramel Momo Jam 120%](https://youtu.be/cwvQLUas3Co) · Sumire Uesaka
+- [Jigoku no Sata mo Kimi Shidai](https://youtu.be/HZkhxCtByYs) · Jigoku no Sata All Stars
+
 ### Hunter x Hunter
 
+- [Carry On](https://youtu.be/pt083ptTa68) · Kenichi Kurosawa
 - [departure!](https://youtu.be/3SqhXiimlrg) · Masatoshi Ono
 - [Hunting for Your Dream](https://youtu.be/CyIoNt2m1Gw) · Galneryus
 - [Hyouri Ittai](https://youtu.be/tV8zhwgiL2A) · Yuzu
 - [Just Awake](https://youtu.be/5nv9mWy0prg) · Fear, and Loathing in Las Vegas
 - [Nagareboshi Kirari (Yuzu Version)](https://youtu.be/YFyKUQVEmfg) · Yuzu
+- [POPCORN](https://youtu.be/jOFJRZKyxw0) · Mikuni Shimokawa
+- [Pray](https://youtu.be/Nw5UqEgyHds) · Wish\*
 - [REASON](https://youtu.be/1eJ64vfCWdY) · Yuzu
 - [Taiyou wa Yoru mo Kagayaku](https://youtu.be/ucmohl1Cvk8) · WINO
 
@@ -2883,6 +4004,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Go→Love&Peace](https://youtu.be/izh1gRmRUN0) · Ayane
 - [Ito](https://youtu.be/9mGM-FOTg6c) · Afilia Saga
 - [Neptune☆Sagashite](https://youtu.be/WgKLjEI6b_k) · Afilia Saga
+
+### Hypnosis Mic: Division Rap Battle - Rhyme Anima
+
+- [Rhyme Anima's Mixtape](https://youtu.be/8wR7owtE2yE) · Division All Stars
 
 ## I
 
@@ -2922,6 +4047,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [JOY!!](https://youtu.be/rWK9P_NrfZM) · Miho Okasaki
 - [Wonderlust!!](https://youtu.be/vdNUoVxT-Nc) · saji
 
+### I'm Dating a Dark Summoner
+
+- [AKUMA♰No?☆Hime♡goto](https://youtu.be/7MH8IDrIWLI) · Mao Komiya
+- [Zettai Kansei♡Kisei Jijitsu](https://youtu.be/V1uAIYIpoV4) · Ringo Coisio
+
 ### I'm Getting Married to a Girl I Hate in My Class
 
 - [Suki Kirai mo Oikoshite](https://youtu.be/RWHYNjAohqo) · Kaori Maeda
@@ -2931,6 +4061,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Graceful World](https://youtu.be/QLBkR41h24o) · Saori Hayami
 - [Ikenai Étranger](https://youtu.be/aqODDCaomOQ) · Hizuki Yui
+
+### I'm Living with an Otaku NEET Kunoichi!?
+
+- [Neet In Jam🍓](https://youtu.be/uIxMG5hKqDs) · REAL AKIBA BOYZ loves Shoko Nakagawa
+- [NEETopia.](https://youtu.be/ZedfnPbtJ1Q) · Hinaki Yano
 
 ### I'm Quitting Heroing
 
@@ -2963,6 +4098,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### I Parry Everything
 
 - [AMBITION](https://youtu.be/jxAhY6SKcMw) · Anna Suzuki
+
+### I Shall Survive Using Potions!
+
+- [Love is a potion](https://youtu.be/gQpbixBVSiE) · harmoe
+- [tailwind](https://youtu.be/UvKyz3TklIA) · katagiri
 
 ### I've Always Liked You
 
@@ -3011,6 +4151,24 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Mr. Fixer](https://youtu.be/citH7jl6qmY) · Sou
 - [Other Side](https://youtu.be/15FKY0uXro0) · MIYAVI
 
+### IDOLiSH7
+
+- [Ame](https://youtu.be/qceKhrRocyY) · MEZZO"
+- [Heavenly Visitor](https://youtu.be/gQ5kNYytiJE) · TRIGGER
+- [MONSTER GENERATiON](https://youtu.be/g3QGh8zSg3k) · IDOLiSH7
+- [WiSH VOYAGE](https://youtu.be/A_Nxy057Lss) · IDOLiSH7
+
+### Idoly Pride
+
+- [Daytime Moon](https://youtu.be/D-atJq2x54g) · Tsuki no Tempest
+- [IDOLY PRIDE](https://youtu.be/lm79me_S4-E) · Hoshimi Production
+- [Pray for you](https://youtu.be/iC7HqecSQGU) · Hoshimi Production
+- [réaliser](https://youtu.be/JbUuRaJW2oA) · TRINITYAiLE
+- [Shining Days](https://youtu.be/2X9CARxOaWw) · Sunny Peace
+- [song for you (Sunny Peace ver.)](https://youtu.be/orJOeM57PCw) · Sunny Peace
+- [The Last Chance (Rio & Aoi ver.)](https://youtu.be/nR1bc_OUyQE) · LizNoir
+- [The Sun, Moon and Stars](https://youtu.be/IRHnl_C_5dA) · Hoshimi Production
+
 ### If Her Flag Breaks
 
 - [Cupid Review](https://youtu.be/RBWquPMNRLA) · Aoi Yuki
@@ -3029,6 +4187,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Needle Knot](https://youtu.be/Eu1JXxMQXwg) · THE PINBALLS
 - [Omou Mama](https://youtu.be/k4Vm2EnfIHA) · INNOSENT in FORMAL
 
+### Ikki Tousen
+
+- [Drivin' Through The Night](https://youtu.be/9KQGMkOycs0) · move
+- [Let me be with you](https://youtu.be/VLe3qoA2xUw) · Shela
+
 ### Immoral Guild
 
 - [Never the Fever!!](https://youtu.be/rXzMA8fVCSk) · Sayaka Sasaki
@@ -3039,6 +4202,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Another World](https://youtu.be/reazSSj6Hu4) · AOP
 - [Isekai Jewelry](https://youtu.be/seRw0GGx7js) · Marika Kohno, Maaya Uchida, Yui Fukuo, Chinatsu Akasaki, Nanami Yamashita, Sumire Uesaka
 - [Real Diamond](https://youtu.be/7-83GpuMBOE) · Gemstone7
+
+### In Search of the Lost Future
+
+- [Le jour](https://youtu.be/dm3YvttunDw) · Satomi Sato
 
 ### In/Spectre
 
@@ -3051,6 +4218,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Azalea no Kaze](https://youtu.be/-VJZhZ2cMrc) · UNISON SQUARE GARDEN
 - [Uruwashi](https://youtu.be/7Z4woFcxA6U) · UNISON SQUARE GARDEN
+
+### In the Heart of Kunoichi Tsubaki
+
+- [Highlight Highlight](https://youtu.be/jf5tMLaNd0A) · the peggies
 
 ### In the Land of Leadale
 
@@ -3071,13 +4242,20 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Bokura no Goal!](https://youtu.be/gnGNW_glwes) · T-Pistonz+KMC
 - [GOOD Kita!](https://youtu.be/RHW5wLrKKng) · T-Pistonz+KMC
+- [HAJIKE-YO!!](https://youtu.be/47WtkmaFbA0) · Sayaka Kitahara
 - [Katte Nakou ze!](https://youtu.be/Qv8Qu8T0lEY) · T-Pistonz+KMC
 - [Maji de Kansha!](https://youtu.be/Bpiafemp7PA) · T-Pistonz+KMC
+- [Naseba Naru no sa Nana-iro Tamago](https://youtu.be/9Hq61sz1xPM) · T-Pistonz+KMC
 - [Otakebi Boy WAO!](https://youtu.be/nhipcs4DJqk) · Berryz Kobo
 - [Ryuusei Boy](https://youtu.be/xaMsKq18oK4) · Berryz Kobo
 - [Seishun Bus Guide](https://youtu.be/mkGBD290aEU) · Berryz Kobo
 - [Tachiagariyo](https://youtu.be/VyYC49rXiSw) · T-Pistonz
+- [Ten made Todoke!](https://youtu.be/u-KnJvxoMnk) · T-Pistonz+KMC
 - [Tsunagariyo](https://youtu.be/_B2L2RQ-N8E) · T-Pistonz+KMC
+
+### Inexpressive Kashiwada and Expressive Oota
+
+- [Hyakumensou](https://youtu.be/S9cdycGW3NE) · Hashimero
 
 ### Infinite Dendrogram
 
@@ -3125,6 +4303,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Fairy Tale](https://youtu.be/zrb5Gr3QxKw) · Sangatsu no Phantasia
 - [Original.](https://youtu.be/9SHa6SIMGfo) · TrySail
+
+### Inu-Oh
+
+- [Inu-Ou](https://youtu.be/ZzBs7uiXJ9s) · Mirai Moriyama
+- [Udezuka](https://youtu.be/_u9fLJFW7wM) · Avu-chan
 
 ### Inu X Boku Secret Service
 
@@ -3188,10 +4371,13 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Is the Order a Rabbit?
 
 - [Daydream café](https://youtu.be/aJl65W8fGfc) · Petit Rabbit's
+- [Nakayoshi! ￮! Nakayoshi!](https://youtu.be/o094t88H7sA) · Chimame-tai
 - [Nantonaku Mirai](https://youtu.be/UhgO_JfDGI0) · Petit Rabbit's
 - [No Poi!](https://youtu.be/nsSMrv7ad1M) · Petit Rabbit's
 - [Poppin Jump♪](https://youtu.be/iFb_bgCEUI4) · Chimame-tai
+- [Tenkuu Cafeteria](https://youtu.be/8Je2dc0ev-U) · Petit Rabbit's
 - [Tokimeki Poporon♪](https://youtu.be/y46NUMd4JNg) · Chimame-tai
+- [Yume \< Utsutsu → Happy Time](https://youtu.be/2O3bjo_pvtc) · Petit Rabbit's
 
 ### Is This a Zombie?
 
@@ -3203,6 +4389,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Isekai Cheat Magician
 
 - [PANTA RHEI](https://youtu.be/Zt1OGsPMtp8) · MYTH & ROID
+
+### Isekai Office Worker: The Other World's Books Depend on the Bean Counter
+
+- [Back to Back](https://youtu.be/bXdibNTWS_M) · MORISAKI WIN
 
 ### Isekai Quartet
 
@@ -3219,11 +4409,19 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Eternal Star](https://youtu.be/X-l6DRXDe5M) · Asaka
 - [Marine SNOW](https://youtu.be/C_MxeI3MeFo) · Asaka
 
+### Isuca
+
+- [Never say Never](https://youtu.be/SsdcvXkykGU) · Afilia Saga
+
 ### ItaKiss
 
 - [Jikan yo Tomare](https://youtu.be/r02UZuD0Em0) · AZU feat. SEAMO
 - [Kataomoi Fighter](https://youtu.be/96la0dgjqvo) · GO!GO!7188
 - [Kimi, Meguru, Boku](https://youtu.be/ysk5Hoxqv-I) · Motohiro Hata
+
+### Iwa Kakeru!: Sport Climbing Girls
+
+- [Motto Takaku](https://youtu.be/0WJld4NJBJ8) · Aina Suzuki
 
 ### Izetta: The Last Witch
 
@@ -3233,6 +4431,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### Jaadugar: A Witch in Mongolia
 
+- [Hoshi](https://youtu.be/WDR7ojDhvxk) · Ziyoou-vachi
 - [Stella](https://youtu.be/ZrrrEdCFFYI) · SEKAI NO OWARI
 
 ### Jack-of-All-Trades, Party of None
@@ -3288,9 +4487,18 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Ao no Waltz](https://youtu.be/_0esc9Pab5k) · Eve
 - [Shinkai](https://youtu.be/VR7XSvW_9gA) · Eve
 
+### Joshikausei
+
+- [silent days](https://youtu.be/29XraBcn-tc) · amatsuuni
+
 ### Joshiraku
 
 - [Nippon Egao Hyakkei](https://youtu.be/2ch_p04MTHg) · Momokurotei Ichimon
+
+### Jouran: The Princess of Snow and Blood
+
+- [Embrace of light](https://youtu.be/7LN3sI8JE5E) · RAISE A SUILEN
+- [EXIST](https://youtu.be/Vo3lvsrP9mY) · RAISE A SUILEN
 
 ### Journal with Witch
 
@@ -3302,6 +4510,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [AIZO](https://youtu.be/wQiz17AKhjM) · King Gnu
 - [Akari](https://youtu.be/RUSBABcGf2c) · Soushi Sakiyama
 - [青のすみか](https://youtu.be/65xX7zyr-fA) · Tatsuya Kitani
+- [Ao no Sumika (Acoustic ver.)](https://youtu.be/A2jr18ZbkFc) · Tatsuya Kitani
 - [give it back](https://youtu.be/VqO8n82hOck) · Cö shu Nie
 - [Ichizu](https://youtu.be/iwiP3P0Upnk) · King Gnu
 - [Kaikai Kitan](https://youtu.be/isY3rtuSsK8) · Eve
@@ -3320,6 +4529,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Junji Ito Collection
 
 - [Shichiten Battou no Blues](https://youtu.be/Z2Sc1X_v5wY) · THE PINBALLS
+
+### Junji Ito Maniac: Japanese Tales of the Macabre
+
+- [Iutoori](https://youtu.be/QzxtARkam9k) · JYOCHO
+- [Paranoid](https://youtu.be/TBoYq9DQTs0) · MADKID
 
 ### Just Because!
 
@@ -3342,9 +4556,19 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### K-On!
 
 - [Cagayake! GIRLS](https://youtu.be/ua02dloykJ4) · Sakurakou K-On-bu
+- [Cagayake! GIRLS (5-nin Ver.)](https://youtu.be/7u4NP8vNlQU) · Ho-Kago Tea Time
 - [Don't say "lazy"](https://youtu.be/5CSNv9MNEC4) · Sakurakou K-On-bu
 - [Fuwa Fuwa Time](https://youtu.be/I0xRbWqIohQ) · Ho-Kago Tea Time
 - [GO! GO! MANIAC](https://youtu.be/IwYZTBzbsYs) · Houkago Tea Time
+- [Gohan wa Okazu](https://youtu.be/yhYaa7YAFDs) · Ho-Kago Tea Time
+- [Ichiban Ippai](https://youtu.be/7JopAAVcuVw) · Ho-Kago Tea Time
+- [Listen!!](https://youtu.be/zK3YHKYM6PQ) · Ho-Kago Tea Time
+- [NO, Thank You!](https://youtu.be/mpb2pQtGb5A) · Ho-Kago Tea Time
+- [Singing!](https://youtu.be/UbbOCalEfRY) · Ho-Kago Tea Time
+- [Tenshi ni Fureta yo!](https://youtu.be/ba0juE9ROCg) · Ho-Kago Tea Time
+- [U&I](https://youtu.be/nIQko_MvspU) · Ho-Kago Tea Time
+- [Unmei♪wa♪Endless!](https://youtu.be/VZ13Ui8TjUk) · Ho-Kago Tea Time
+- [Utauyo!!MIRACLE](https://youtu.be/cRQcZ68t-_o) · Ho-Kago Tea Time
 
 ### K: Return of Kings
 
@@ -3358,6 +4582,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [ninelie \<cry-v\>](https://youtu.be/-u6C-LLdfsc) · SawanoHiroyuki\[nZk\]:Aimer
 - [Sakase ya Sakase](https://youtu.be/m6plIdZr5Uk) · EGOIST
 - [Through My Blood \<AM\>](https://youtu.be/ujTOCZUd-i0) · Aimer
+
+### Kageki Shoujo!!
+
+- [Hoshi no Orchestra](https://youtu.be/rcQeS1mVUOQ) · saji
 
 ### Kaguya-sama: Love is War
 
@@ -3394,6 +4622,8 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Abyss](https://youtu.be/Ge4YBT2H8Vk) · YUNGBLUD
 - [Beautiful Colors](https://youtu.be/DbxnRL9-UpI) · ONEREPUBLIC
+- [Invincible](https://youtu.be/BRtCs7VyTbo) · ONEREPUBLIC
+- [Never Break Down](https://youtu.be/e53jg44OZMY) · Yuta Bandoh feat. LEO Imai
 - [Nobody](https://youtu.be/OvGYSfMJf40) · OneRepublic
 - [You Can't Run From Yourself](https://youtu.be/hcQ_p1lgxiA) · Aurora
 
@@ -3410,6 +4640,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### Kakuriyo: Bed & Breakfast for Spirits
 
+- [color](https://youtu.be/mCNqSVwN9r8) · Manami Numakura
 - [Kaze](https://youtu.be/ZqU2nATDJ40) · Shunichi Toki
 - [Komoriuta](https://youtu.be/lcUltnZNur4) · Tetsuya Kakihara
 - [My sweet sweet love](https://youtu.be/cc14hX3b0Cc) · Atsushi Tamaru
@@ -3424,6 +4655,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Chiisana Hibi](https://youtu.be/1DFjsOryJFw) · flumpool
 - [Kimi wa Tennenshoku](https://youtu.be/xv3q-np-AGg) · Eiichi Ohtaki
 
+### Kakushite! Makina-san!!
+
+- [Android ni Kubittake](https://youtu.be/DRD_UQVk1ss) · Brave Mental Orchestra
+- [Ie de Yeah! tte Agetiger](https://youtu.be/WrsYGjwjqtI) · Serena Kozuki
+
 ### KamiKatsu: Working for God in a Godless World
 
 - [I wish](https://youtu.be/J-UEe9KsFxg) · Rin Kurusu
@@ -3434,6 +4670,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Kamisama Hajimemashita](https://youtu.be/CpDpUewAgpE) · Hanae
 - [Kamisama no Kamisama](https://youtu.be/Vzr-X68fG1M) · Hanae
 - [Ototoi Oide](https://youtu.be/cVu2MX6eDJE) · Hanae
+- [Sakura Mikotoba](https://youtu.be/ge8onerImbM) · Hanae
+
+### Kamui: He's Behind You
+
+- [SAY-BYE!!](https://youtu.be/8hE7lm8dMbQ) · KOTOKO
 
 ### KanColle
 
@@ -3457,6 +4698,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Karakuri Circus
 
 - [Gekkou](https://youtu.be/f1EtNsq9yfM) · BUMP OF CHICKEN
+- [Haguruma](https://youtu.be/MHw0fPTr1Mo) · KANA-BOON
 - [Marionette](https://youtu.be/FPct5qq2Gus) · Lozareena
 - [Over me](https://youtu.be/Nw4OjEK0soY) · Lozareena
 - [Yuudachi](https://youtu.be/0XHJXh0a7Bg) · Memai SIREN
@@ -3480,10 +4722,25 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Senbon Sennyo no Hamari Uta](https://youtu.be/MGBp-PJYDdw) · Aki Hata
 - [Toki Sude ni Hajimari o Kizamu](https://youtu.be/CDLi4TJhC7g) · Minami Kuribayashi
 
+### Katsugeki Touken Ranbu
+
+- [Hikari Tatsu Ame](https://youtu.be/aPNqHY3lnUQ) · Soma Saito
+- [Hyakka Ryouran](https://youtu.be/QYsvxIHUgWs) · Kalafina
+
+### Kaya-chan Isn't Scary
+
+- [Maboroshi no Yukue](https://youtu.be/zz3dkgX_Tt4) · Isekaijoucho
+- [Playmour](https://youtu.be/6fRtU9iI2dI) · SAK & TAO feat. Azusa Tachibana
+
 ### Keep Your Hands Off Eizouken!
 
 - [Easy Breezy](https://youtu.be/PriNj4gtwBs) · chelmico
 - [Namae no Nai Ao](https://youtu.be/pQpXtEptlwQ) · Kamisama, Boku wa Kizuite Shimatta
+
+### Kemono Friends
+
+- [Boku no Friend](https://youtu.be/83xwNaTUB54) · Mewhan
+- [Youkoso Japari Park e](https://youtu.be/3ElhOqSalqY) · Doubutsu Biscuits×PPP
 
 ### Kemono Jihen
 
@@ -3540,10 +4797,21 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [FEED THE FIRE](https://youtu.be/JJdClQz7m1Y) · coldrain
 - [Lost Paradise](https://youtu.be/J8etU6o_Gho) · Pile
 
+### King's Raid: Successors of the Will
+
+- [Eclipse](https://youtu.be/wmmgVqoe-YI) · DREAMCATCHER
+- [legendary future](https://youtu.be/lbEkei76pk0) · fripSide
+- [One Wish](https://youtu.be/IJuNDSr3T7U) · Riho Iida
+- [SticK Out](https://youtu.be/btSP9FC-kGQ) · KOTOKO
+
 ### Kingdom
 
+- [Deep inside](https://youtu.be/OiPv5jSOkfM) · waterweed
 - [Destiny Sky](https://youtu.be/_xgt_GkbsLg) · Yuki Wakai
+- [kIng](https://youtu.be/jTrwa3LKnek) · Emiko Suzuki
 - [Pride](https://youtu.be/gbNZ0GSSMcs) · Nothing's Carved In Stone
+- [STACKiNG](https://youtu.be/Wc-cYJvleqo) · BiSH
+- [TOMORROW](https://youtu.be/iG2XKpWyOis) · BiSH
 - [Voice of Soul](https://youtu.be/EUD3JFX2ElY) · Takumi Ishida
 
 ### KINMOZA!
@@ -3573,8 +4841,21 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### Knights of Sidonia
 
+- [Kishi Koushinkyoku](https://youtu.be/HQLSDu2yxvo) · angela
 - [show](https://youtu.be/QtoC7c2Wk9I) · Eri Kitamura
 - [Sidonia](https://youtu.be/FHVngwtt9XM) · angela
+
+### Kobato.
+
+- [Jellyfish no Kokuhaku](https://youtu.be/tnWCVyX0Y2w) · Megumi Nakajima
+- [Magic Number](https://youtu.be/B4GX6pKD6ik) · Maaya Sakamoto
+- [Watashi ni Dekiru Koto](https://youtu.be/V6lLTNXhLjE) · Megumi Nakajima
+
+### Kodomo no Omocha
+
+- [Panic!](https://youtu.be/nBaNcpBAwLg) · Still Small Voice
+- [PINCH ~Love Me Deeper~](https://youtu.be/Fka_UOGUWBU) · Rina Chinen
+- [Ultra Relax](https://youtu.be/ZwNEyEyAjcY) · Tomoe Shinohara
 
 ### Koikimo
 
@@ -3651,6 +4932,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Kuma Kuma Kuma Bear
 
 - [Itsuka no Kioku](https://youtu.be/u9eckcOgofc) · Azumi Waki
+- [Kimi to no Mirai](https://youtu.be/x55106_cBOc) · Azumi Waki
 
 ### Kunon the Sorcerer Can See
 
@@ -3663,6 +4945,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Catal Rhythm](https://youtu.be/_sDNhYV7dfQ) · OLDCODEX
 - [GLITTER DAYS](https://youtu.be/drz1AOAgucM) · Fo'xTails
 - [Glorious days](https://youtu.be/x3TxQYjhzFg) · GRANRODEO
+- [Hengenjizai no Magical Star](https://youtu.be/JDpzxQVDMLg) · GRANRODEO
 - [Lantana](https://youtu.be/7xQ7sy5WfTI) · OLDCODEX
 - [Memories](https://youtu.be/gvSeQBCf0cY) · GRANRODEO
 - [Punky Funky Love](https://youtu.be/dGQQlnUs3xM) · GRANRODEO
@@ -3670,6 +4953,12 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Start it right away](https://youtu.be/4udc1AYqLLA) · Hyadain
 - [The Other self](https://youtu.be/KmlnV_FcYTo) · GRANRODEO
 - [WALK](https://youtu.be/tFUDwtZ_Mvg) · OLDCODEX
+
+### Kuromukuro
+
+- [Chou Onsoku Destiny](https://youtu.be/K8-6gQrfzrw) · GLAY
+- [Eien Loop](https://youtu.be/8hPYJlnmGXY) · Ami Wajima
+- [Reali・Stic](https://youtu.be/BizqVUdyY3Y) · MICHI
 
 ### Kyousougiga
 
@@ -3694,6 +4983,18 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Kirameku Hamabe](https://youtu.be/JRj8J9unIzc) · Yuiko Ohara
 - [Kyoumen no Nami](https://youtu.be/swi8YKz0fsE) · YURiKA
 
+### Last Exile
+
+- [Cloud Age Symphony](https://youtu.be/p7IduKn03UU) · OKINO,SHUNTARO
+- [Over The Sky](https://youtu.be/NUmv1LqTdRw) · Hitomi
+- [Over The Sky \[Angel Feather ver.\]](https://youtu.be/Nikn_BL4FW0) · Hitomi
+
+### Laughing Under the Clouds
+
+- [ATTITUDE TO LIFE](https://youtu.be/i2aoC6usitE) · Galneryus
+- [Biran no Kaze](https://youtu.be/rIciGIs8yHk) · Ryuuji Aoki
+- [Ruten no Hi](https://youtu.be/yTL6QFiKoK0) · Ryuuji Aoki
+
 ### Lazarus
 
 - [Dark Will Fall](https://youtu.be/0cC8eG7bNHs) · Bonobo feat. Jacob Lusk
@@ -3701,12 +5002,27 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### Legend of the Galactic Heroes
 
+- [Binary Star](https://youtu.be/ajJib1TdxX8) · SawanoHiroyuki\[nZk\]:Uru
+- [CRY](https://youtu.be/sa4Bq0qtayM) · SawanoHiroyuki\[nZk\]:mizuki
 - [Uchuu no Kakehashi](https://youtu.be/8XprhliS7y0) · Kei Ogura
+- [WISH](https://youtu.be/Ffl71eagdSY) · ELISA
 
 ### Let This Grieving Soul Retire
 
+- [Algorithm](https://youtu.be/gVca75bbQ1g) · Kiyono Yasuno
 - [Kattou Tomorrow](https://youtu.be/OTBt7xG1opI) · Lezel
 - [Scream!](https://youtu.be/G3apSJbD7Ek) · P-Maru-sama.
+- [Yume e no Hitokakera](https://youtu.be/X9t-770Ecs0) · i☆Ris
+
+### Level 1 Demon Lord and One Room Hero
+
+- [Mirai=Teleport](https://youtu.be/cv3BDU4vTFE) · Nenne
+- [One Room Adventure](https://youtu.be/mN6OCHc2Fhw) · MADKID
+
+### Level E
+
+- [Cold Finger Girl](https://youtu.be/wHBGvvqPeLk) · Chiaki Kuriyama
+- [Yume ~Mugen no Kanata~](https://youtu.be/JRe81KVxUlI) · ViViD
 
 ### Liar Game
 
@@ -3733,11 +5049,19 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Coloring](https://youtu.be/HJbZc4xrYaY) · Yui Horie
 - [Happy Girl](https://youtu.be/By9fkVWzxog) · Eri Kitamura
 
+### Listeners
+
+- [Into the blue's](https://youtu.be/hyZiRd0UwkU) · ACCAMER
+
 ### Little Busters!
 
 - [Alicemagic](https://youtu.be/oxqOPWFuCuA) · Rita
 - [Ame Nochi Hare](https://youtu.be/zNVXW7TWeCc) · Rita
+- [Boys be Smile](https://youtu.be/mmca089WTFo) · Suzuyu
+- [Hanabi](https://youtu.be/gxUFQmWQylQ) · Lia
+- [Kimi to no Nakushi Mono](https://youtu.be/azPMfpJdocc) · Ayaka Kitazawa
 - [Little Busters! ~TV animation ver.~](https://youtu.be/c5ukjjxeG_w) · Rita
+- [Song for friends](https://youtu.be/x8-Lv8FVhVE) · Rita
 
 ### Little Witch Academia
 
@@ -3785,6 +5109,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Kokoro no Namae](https://youtu.be/X2_nMo-3cfA) · ZAQ
 - [Please, Take on me♡](https://youtu.be/8Z-P8o4D5yo) · ZAQ
 - [Shikkoku ni Odoru Haou Bushi](https://youtu.be/TpG5TIIWK6Y) · ZAQ
+- [Shinen ni Mau Senritsu Shanikusai](https://youtu.be/1MrzGWDRYYo) · ZAQ
 - [Sparkling Daydream](https://youtu.be/vJ8txrytqA8) · ZAQ
 - [VOICE](https://youtu.be/cnYEO7irGOg) · ZAQ
 
@@ -3798,11 +5123,21 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Kimi sae Ireba](https://youtu.be/KzuQC8HvgrM) · Megumi Hayashibara
 - [Sakura Saku](https://youtu.be/MVTJKUwI76I) · Megumi Hayashibara
 
+### Love Is Indivisible by Twins
+
+- [Honey Citron](https://youtu.be/5PCpTuMjIN8) · Moeha Nochimoto & Maaya Uchida
+- [Parallel na Heart](https://youtu.be/486FubMG5-g) · Maaya Uchida
+
 ### Love is War
 
 - [DADDY! DADDY! DO!](https://youtu.be/1zwaZkOXXqw) · Masayuki Suzuki
 - [GIRI GIRI](https://youtu.be/40xWiV58kXs) · Masayuki Suzuki
 - [Love Dramatic](https://youtu.be/BC4zaaiXNMI) · Masayuki Suzuki
+
+### Love Live! Nijigasaki High School Idol Club
+
+- [NEO SKY, NEO MAP!](https://youtu.be/PMV0e6y8JSE) · Nijigasaki Gakuen School Idol Doukoukai
+- [Niji-iro Passions!](https://youtu.be/yjPXZELz1-8) · Nijigasaki Gakuen School Idol Doukoukai
 
 ### Love Live! School Idol Project
 
@@ -3827,6 +5162,12 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Yume Kataru yori Yume Utaou](https://youtu.be/_g0ByRBOoKQ) · Aqours
 - [Yuuki wa Doko ni? Kimi no Mune ni!](https://youtu.be/NSaZOHjq9TQ) · Aqours to Uranohoshi no Nakama-tachi
 
+### Love Live! Superstar!!
+
+- [Mirai wa Kaze no You ni](https://youtu.be/LK__TyWT0zE) · Liella!
+- [Mirai Yohou Hallelujah!](https://youtu.be/NFFGfeltbGA) · Liella!
+- [START!! True dreams](https://youtu.be/ehgb61jgMKI) · Liella!
+
 ### Love Live! The School Idol Movie
 
 - [Angelic Angel](https://youtu.be/3KbFjEGq9GM) · μ's
@@ -3850,6 +5191,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [star flower](https://youtu.be/woDtYI4jEqA) · Chilli Beans.
 
+### Love To-Lie-Angle
+
+- [Motto, nee Motto](https://youtu.be/EG5ehanHR3c) · Erabareshi
+
 ### Love Tyrant
 
 - [Koi? de Ai? de Boukun desu!](https://youtu.be/I8tCjDu6Qp8) · Wake Up, Girls!
@@ -3862,6 +5207,23 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Lovely★Complex
 
 - [Hey! Say!](https://youtu.be/vYYhBqxsxv0) · Hey! Say! 7
+- [Kiss ~Kaerimichi no Love Song~](https://youtu.be/SZ1PDEZoocc) · Tegomass
+
+### Lu Over the Wall
+
+- [fight](https://youtu.be/2E_0C99bfco) · YUI
+- [Utautai no Ballad](https://youtu.be/BGRJRD3Tah8) · Kazuyoshi Saito
+
+### Lucifer and the Biscuit Hammer
+
+- [BE the HERO](https://youtu.be/nTITF2IralA) · Raon
+- [Gyoukou](https://youtu.be/aTpGqUrPN4I) · Half time Old
+- [Reflexion](https://youtu.be/7SLX_Z1dn5c) · SpendyMily
+- [ZERO](https://youtu.be/yfQJTEcb7-c) · Sano ibuki
+
+### Luck & Logic
+
+- [Meiyaku no Kanata](https://youtu.be/tJEtygoOPT8) · Emi Nitta
 
 ### Lucky☆Star
 
@@ -3876,6 +5238,18 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Sore ga, Ai Deshou](https://youtu.be/_z3XnGWBkVA) · Aya Hirano
 - [Uchuu Tetsujin Kyoudain](https://youtu.be/W3hNlqg5804) · Aya Hirano
 
+### Lunar Legend Tsukihime
+
+- [Rinne no Hate ni...](https://youtu.be/ZdWRKoDDdZ8) · Fumiko Orikasa
+
+### Lupin III: The Castle of Cagliostro
+
+- [Honoo no Takaramono](https://youtu.be/5dzhgOxlr-U) · BOBBY
+
+### Lupin the Third: The Woman Called Fujiko Mine
+
+- [Duty Friend](https://youtu.be/OOLJjHn1jjk) · NIKIIE
+
 ### Lycoris Recoil
 
 - [ALIVE](https://youtu.be/2h-rVO85XBg) · ClariS
@@ -3888,11 +5262,39 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Kamisama ga Orite Kuru Yoru](https://youtu.be/S6Zn4mYtoNE) · Kaori Kawamura
 - [Shinon](https://youtu.be/t6qO5lnNgHo) · Miyuki Nakajima
 
+### Macross Delta
+
+- [AXIA~Daisuki de Daikirai~](https://youtu.be/-oHv07ASkRg) · Walküre
+- [GIRAFFE BLUES](https://youtu.be/A5eabPSU5Xo) · Walküre
+- [God Bless You](https://youtu.be/0ouu7IIlsHU) · Walküre
+- [Hametsu no Junjou](https://youtu.be/hW55E695VLo) · Walküre
+- [Ichido dake no Koi Nara](https://youtu.be/qHSihFKF5UE) · Walküre
+- [Ikenai Borderline](https://youtu.be/6HYHdkEYdQE) · Walküre
+- [Kaze wa Yokoku Naku Fuku](https://youtu.be/8z7t-_F7YUs) · Walküre
+- [LOVE! THUNDER GROW](https://youtu.be/HfoatV6x-m0) · Walküre
+- [Rune ga Pikatto Hikattara](https://youtu.be/JDyCLlVi_64) · Walküre
+- [Zettai Reido θ Novatic](https://youtu.be/Hq4ghNWHnTw) · Walküre
+
+### Macross Frontier
+
+- [Ai Oboete Imasu ka](https://youtu.be/_9csO10rmkI) · Megumi Nakajima
+- [Ai Oboete Imasu ka ~bless the little queen](https://youtu.be/M-N5M3LpIUE) · Megumi Nakajima
+- [Aimo](https://youtu.be/kfN-vkzBGK8) · Megumi Nakajima
+- [Aimo~Tori no Hito](https://youtu.be/wO3lCCoWuSc) · Megumi Nakajima
+- [Ao no Ether](https://youtu.be/LpHPt0y02CU) · Megumi Nakajima
+- [Diamond Crevasse](https://youtu.be/YYxRvpLPyLQ) · May'n
+- [Lion](https://youtu.be/fGGTf044UPI) · May'n/Megumi Nakajima
+- [Neko Nikki](https://youtu.be/m9BkLYxI8ws) · Megumi Nakajima
+- [Northern Cross](https://youtu.be/fazGZtQ5GJg) · May'n
+- [Seikan Hikou](https://youtu.be/weWIUylAq0s) · Megumi Nakajima
+- [Triangler](https://youtu.be/a3ssJCJ8VMs) · Maaya Sakamoto
+
 ### Made in Abyss
 
 - [Endless Embrace](https://youtu.be/01L4CFQdrWA) · MYTH & ROID
 - [FOREVER LOST](https://youtu.be/HE5ld2PCWvw) · MYTH & ROID
 - [Hanezeve Caradhina](https://youtu.be/mnRoh0lGxwM) · Kevin Penkin ft. Takeshi Saito
+- [Katachi](https://youtu.be/ZELk9hJP2Ek) · Riko Azuna
 - [Underground River (opening version)](https://youtu.be/cMy0xkzbxfs) · Kevin Penkin ft.Raj Ramayya
 
 ### Madoka Magica
@@ -3906,6 +5308,8 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Eden](https://youtu.be/1Iu8Ifi-Wxk) · Aqua Timez
 - [HIKARI](https://youtu.be/aUKppCxhQYc) · ViViD
 - [Matataku Hoshi no Shita de](https://youtu.be/F09UPz-I5og) · Porno Graffitti
+- [Polaris](https://youtu.be/ZzTULlTB0gs) · Fujifabric
+- [Spotlight](https://youtu.be/pQugHUhkDkU) · PENGUIN RESEARCH
 - [The Bravery](https://youtu.be/wUcF-k65ers) · supercell
 - [V.I.P](https://youtu.be/ZKAxYKc_GeI) · SID
 - [With You / With Me](https://youtu.be/Xe84vFQPvjA) · 9nine
@@ -3914,12 +5318,46 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Magia Record: Puella Magi Madoka Magica Side Story
 
 - [Alethea](https://youtu.be/n8b7gyiRdsk) · ClariS
+- [Careless](https://youtu.be/8qPvFIqjsf4) · ClariS
 - [Gomakashi](https://youtu.be/DbD6NINlFso) · TrySail
+- [Lapis](https://youtu.be/s48uz9-AjCE) · TrySail
 - [Nigredo](https://youtu.be/IhMZ-jcya94) · Shito (from ReReGRAPHICS)
+
+### Magic Kaito 1412
+
+- [Ai no Scenario](https://youtu.be/hqmRhLoHt6w) · CHiCO with HoneyWorks
+- [Kimi no Matsu Sekai](https://youtu.be/fup6ZYOzIS0) · LAGOON
+- [Koi no Jumyou](https://youtu.be/HP0eiuG2hs8) · Galileo Galilei
+- [WHITE of CRIME](https://youtu.be/G_usfkbebUE) · REVALCY
+
+### Magic Knight Rayearth
+
+- [Asu e no Yuuki](https://youtu.be/FyyIOY8nrP4) · Keiko Yoshinari
+- [Yuzurenai Negai](https://youtu.be/GZnVbAx5BE8) · Naomi Tamura
 
 ### Magic Maker: How to Make Magic in Another World
 
+- [Kirameki](https://youtu.be/6WYc1xUphMw) · XIIX
 - [Yoake no Uta](https://youtu.be/4sB7ZjQc2VM) · HUMBREADERS
+
+### Magic Repo Man: Dumped by My Party, I'll Cash In With a Cute Support Fairy to Become the Strongest!
+
+- [Iremono](https://youtu.be/Ck5k2DDJGWs) · Kotani
+- [Risk Rate](https://youtu.be/SgMwXJSZnbw) · BUDDiiS
+
+### Magical Destroyers
+
+- [Gospelion in a classic love](https://youtu.be/X89u48f7RQo) · The 13th tailor
+- [MAGICAL DESTROYER](https://youtu.be/xbYHq2S17R8) · Aimi
+
+### Magical Girl Lyrical Nanoha
+
+- [innocent starter](https://youtu.be/PIZ6lorrBEU) · Nana Mizuki
+- [Little Wish ~lyrical step~](https://youtu.be/MK5fxHaLQcs) · Yukari Tamura
+
+### Magical Girl Ore
+
+- [NOISY LOVE POWER☆](https://youtu.be/K5XH8hzBRTs) · Ayaka Ohashi
 
 ### Magical Girl Raising Project
 
@@ -3931,6 +5369,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Changing point](https://youtu.be/vZqvvANuYoU) · i☆Ris
 - [Zenzen Tomodachi](https://youtu.be/Ioa3WSNf_sM) · Haruka Yamazaki
 
+### Magical Girl Spec-Ops Asuka
+
+- [KODO](https://youtu.be/B-Ul35It8AA) · nonoc
+- [REBEL FLAG](https://youtu.be/t1Wcq1xGePo) · GARNiDELiA
+
 ### Magical Sempai
 
 - [Dame wa Dame](https://youtu.be/zXM8RipLjMg) · Minori Suzuki
@@ -3941,17 +5384,57 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Born to be](https://youtu.be/69bWlh4Lu8M) · nano
 - [Senkou no PRISONER](https://youtu.be/dy-XiII4Ywo) · Yuuka Nanri
 
+### Magical★Explorer
+
+- [Double Wings](https://youtu.be/Zu4DILORex0) · ASCA
+- [Remedy](https://youtu.be/fjdHwimBhdU) · ASCA
+
+### Magical☆Shopping Arcade Abenobashi
+
+- [Anata no Kokoro ni](https://youtu.be/lyMJ18qdtp4) · Megumi Hayashibara
+- [Treat or Gobline](https://youtu.be/e0KGlZzTABM) · Megumi Hayashibara
+
 ### Maid Sama!
 
 - [∞ Loop](https://youtu.be/f3bGT1Cfn0g) · heidi.
 - [My Secret](https://youtu.be/tOExDsDQm24) · Saaya Mizuno
 - [Yokan](https://youtu.be/FyY0mzNdcgE) · heidi.
 
+### Maison Ikkoku
+
+- [Alone Again](https://youtu.be/vXL7y6km0a8) · Gilbert O'Sullivan
+- [Begin the Night](https://youtu.be/Yx1KSHj0nmI) · Picasso
+- [Get Down](https://youtu.be/WmK_TQ4wSrM) · Gilbert O'Sullivan
+- [Hidamari](https://youtu.be/bmeE523u52c) · Kozo Murashita
+- [Suki sa](https://youtu.be/cjlH9o_nMgQ) · Anzen Chitai
+
+### Major
+
+- [Faraway](https://youtu.be/sUN6n-xOQHI) · PARADISE GO!! GO!!
+
 ### Makeine: Too Many Losing Heroines!
 
 - [CRAZY FOR YOU](https://youtu.be/fWVhcojPqQI) · Shion Wakayama
 - [feel my soul](https://youtu.be/7vEp8UPHdnE) · Momoka Terasawa
+- [LOVE2000](https://youtu.be/oXZcuHIR5ko) · Hikaru Toono
 - [Tsuyogaru Girl](https://youtu.be/HZgpZCk_tbc) · BotchiBoromaru feat. Mossa (from Necry Talkie)
+
+### Malevolent Spirits: Mononogatari
+
+- [Koigoromo](https://youtu.be/vwZEJ6_N32I) · ARCANA PROJECT
+- [rebind](https://youtu.be/FCEv7a4TFNU) · TRUE
+
+### Management of Novice Alchemist
+
+- [Fine Days](https://youtu.be/SY5M3xjnX3A) · Nanaka Suwa
+- [Hajimaru Welcome](https://youtu.be/a4AgyIEwKhw) · Aguri Onishi
+
+### Mao
+
+- [Bokura ga Uwagaki Suru Sekai](https://youtu.be/aKr-naTCm5E) · 20th Century
+- [HEARTLOUD](https://youtu.be/uYbVy7alurA) · Kis-My-Ft2
+- [Juai](https://youtu.be/-lkpnQFgjbs) · TRUE
+- [Tayutau](https://youtu.be/UGMqI_p8R8I) · Reina Ueda
 
 ### Maoyu
 
@@ -3973,6 +5456,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [orion](https://youtu.be/evsLwBbWrvk) · Kenshi Yonezu
 - [Sayonara Bystander](https://youtu.be/q10KWJaiNjs) · YUKI
 
+### Maria the Virgin Witch
+
+- [ailes](https://youtu.be/1VzIMZNkMAM) · TRUE
+- [Philosophy of Dear World](https://youtu.be/ze3FQMt5Qw8) · ZAQ
+
 ### Marriagetoxin
 
 - [Kill or Kiss](https://youtu.be/EKfE92OUDJw) · Yurina Hirate
@@ -3983,6 +5471,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [ON MY OWN](https://youtu.be/dQK9e88YKOg) · HYDE
 - [Seimei no Aria](https://youtu.be/eOepjxOx8w8) · Wagakki Band
 
+### Mary and The Witch's Flower
+
+- [RAIN](https://youtu.be/qKymy-TvdVE) · SEKAI NO OWARI
+
 ### Masamune-kun's Revenge
 
 - [Elemental World](https://youtu.be/qNB894jidmM) · ChouCho
@@ -3990,10 +5482,16 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [twilight little star](https://youtu.be/Va_9I-jXQ6Y) · ChouCho
 - [Wagamama MIRROR HEART](https://youtu.be/c0vSh5uV3Ao) · Ayaka Ohashi
 
+### Mashiro-iro Symphony: The Color of Lovers
+
+- [Authentic symphony](https://youtu.be/qZMkswmDGx4) · ChouCho
+- [Suisai Candy](https://youtu.be/yPoM1JXKYoo) · marble
+
 ### Mashle
 
 - [Bling-Bang-Bang-Born](https://youtu.be/6gMBmZ28Xg4) · Creepy Nuts
 - [Chou Cream Funk](https://youtu.be/-BVqGATtafg) · Philosophy no Dance
+- [Knock Out](https://youtu.be/3RQeYmeD-mM) · Taiiku Okazaki
 - [Tokyo's Way!](https://youtu.be/41hazqYlo-0) · Shiritsu Ebisu Chuugaku
 
 ### May I Ask for One Final Thing?
@@ -4005,9 +5503,21 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Be Starters!](https://youtu.be/955FLiGKdj0) · Eri Kitamura
 
+### Mecha-Ude: Mechanical Arms
+
+- [karma](https://youtu.be/5WchBqPR8yE) · Setsuko (Kuhaku Gokko)
+- [VORTEX](https://youtu.be/_dJVvXj1nec) · Setsuko (Kuhaku Gokko)
+
+### Mechanical Marie
+
+- [Cross heart~Itsuwari no Nai Kimochi (duet ver.)](https://youtu.be/5HzEW9C8nxg) · Nao Toyama & Ami Koshimizu
+- [Honto to Uso](https://youtu.be/RoULoR1exNk) · Harutya
+
 ### Medaka Box
 
+- [BELIEVE](https://youtu.be/BV7PfwR4WW4) · Minami Kuribayashi
 - [HAPPY CRAZY BOX](https://youtu.be/z2C6kJdf1Lo) · Minami Kuribayashi
+- [Want to be winner!](https://youtu.be/cm7sQH-fBRY) · Megumi Ogata
 
 ### Medaka Kuroiwa is Impervious to My Charms
 
@@ -4040,9 +5550,33 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Rouge](https://youtu.be/SJnDxi5P2Ng) · YU-KA
 - [Scarlet](https://youtu.be/76fQG1yfZlY) · DAZBEE
 
+### Metropolis
+
+- [I CAN'T STOP LOVING YOU](https://youtu.be/tJ2e3uiceKE) · Ray Charles
+- [ST. JAMES INFIRMARY](https://youtu.be/YpgS6Un4u1c) · Atsuki Kimura
+
+### MF Ghost
+
+- [JUNGLE FIRE](https://youtu.be/4gcCDa5usGM) · Yu Serizawa feat. MOTSU
+- [Stereo Sunset (Prod. AmPm)](https://youtu.be/z4gLWxgi3jE) · Himika Akaneya
+
 ### Michiko & Hatchin
 
 - [Best Friend](https://youtu.be/GT6HXisVaB4) · KARUTETTO
+
+### Midnight Occult Civil Servants
+
+- [dis-communicate](https://youtu.be/vLXpe5g0ou8) · Jun Fukuyama
+- [Yakusoku no Overture](https://youtu.be/5HCuxZajBI0) · Shunichi Toki
+
+### Migi&Dali
+
+- [Skyline](https://youtu.be/l7Ofzs10-b4) · Nulbarich
+- [Yuumagadoki](https://youtu.be/QymmkKNb2dU) · Soraru to Rib
+
+### Minami-ke
+
+- [Keikenchi Joushouchuu☆](https://youtu.be/rY-LtltQonQ) · Rina Satoh, Marina Inoue, Minori Chihara
 
 ### Miss Caretaker of Sunohara-sou
 
@@ -4052,6 +5586,14 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Miss Kobayashi's Dragon Maid
 
 - [Aozora no Rhapsody](https://youtu.be/A2qfQD-P0Ew) · fhána
+- [Boku-tachi no Hibi](https://youtu.be/EuB_fFyVVR8) · Sachiko Kobayashi
+- [Namida no Parade](https://youtu.be/0xW95IfvvPQ) · fhána
+- [Negaigoto](https://youtu.be/YMtJk1vBSps) · kotringo
+
+### Miss Kuroitsu from the Monster Development Department
+
+- [Destiny](https://youtu.be/QNk4vqtBZS0) · Maybe ME
+- [Special Force](https://youtu.be/F87Bnzf2QOg) · AXXX1S
 
 ### Mission: Yozakura Family
 
@@ -4059,6 +5601,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Kekkon Koushinkyoku](https://youtu.be/JTX72PxQBEM) · ASOBI Doumei
 - [Secret Operation](https://youtu.be/mSnBK7BDXFI) · fripSide feat. Yoshino Nanjo
 - [Unmei-chan](https://youtu.be/kovJb35kpvA) · Ikimonogakari
+- [What's "KAZOKU"?](https://youtu.be/05f6tEhsXqg) · Sakurazaka46
 
 ### Mistress Kanan is Devilishly Easy
 
@@ -4083,23 +5626,66 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### Mobile Suit Gundam
 
+- [10 YEARS AFTER](https://youtu.be/NP63z97-EwA) · Chihiro Yonekura
+- [Akatsuki no Kuruma ~ReTracks](https://youtu.be/kyKs53JNHiY) · FictionJunction YUUKA
+- [Anna ni Issho Datta no ni](https://youtu.be/Wqsoiun3pnY) · See-Saw
+- [Arashi no Naka de Kagayaite](https://youtu.be/vwGBwi82E7g) · Chihiro Yonekura
 - [Ash Like Snow](https://youtu.be/COk-tUfGtBo) · the brilliant green
+- [B-Bird](https://youtu.be/Q9_iCZvg27Q) · earthmind
+- [Believe](https://youtu.be/DmwmFYeUfdg) · Nami Tamaki
+- [BEYOND THE TIME ~Möbius no Sora o Koete~](https://youtu.be/DPYCaIbUz7A) · TM Network
+- [BROKEN MIRROR](https://youtu.be/zH-j-4iDwTQ) · BOOM BOOM SATELLITES
 - [Daybreak's Bell](https://youtu.be/y4B9GNs_Vyg) · L'Arc-en-Ciel
+- [Distance](https://youtu.be/brMcQIbau0M) · FictionJunction
 - [Eien ni Amuro](https://youtu.be/1YkGU5eFqSo) · Kou Ikeda
+- [Eien no Astraea](https://youtu.be/czO1ZG8u1AY) · Kou Shibasaki
 - [Fighter](https://youtu.be/ZxCSn2osKQQ) · KANA-BOON
+- [FIND THE WAY](https://youtu.be/U1NSQ9eMBcw) · Mika Nakashima
 - [Freesia](https://youtu.be/mI-mWEyORWg) · Uru
 - [Friends](https://youtu.be/yiOda_oSVIU) · Stephanie
+- [Hakanaku mo Towa no Kanashi](https://youtu.be/4LeFmvLA_Co) · UVERworld
+- [Hasen no Namida](https://youtu.be/ePMhXgWlA9I) · Masayoshi Yamazaki
+- [Hoshikuzu no Sunadokei](https://youtu.be/eGbG_XuGp5o) · Takayuki Hattori Presents GUNDAM THE ORIGIN featuring yu-yu
 - [Houseki no Hibi](https://youtu.be/8O6Qidwe618) · AiNA THE END
+- [I'ts Just Love](https://youtu.be/0x9EoG1HpjQ) · Lumi Ohishi
+- [INVOKE](https://youtu.be/rkcaLGdwXcs) · T.M.Revolution
+- [Itsuka Sora ni Todoite](https://youtu.be/oIskrahwiCc) · Megumi Shiina
+- [JUST COMMUNICATION](https://youtu.be/I320E9Kg0z4) · TWO-MIX
+- [Kaze yo 0074](https://youtu.be/wtSuTbB4h_M) · Takayuki Hattori Presents GUNDAM THE ORIGIN featuring Takumi Ishida
 - [Kimi yo Kedakaku Are](https://youtu.be/cHyCkGHG6Pw) · Shiyui
+- [merry-go-round](https://youtu.be/npkimnlrafY) · CHEMISTRY
+- [Möbius](https://youtu.be/3y31G27Rn_U) · Hiroyuki Sawano feat. mpi & Laco & Benjamin
+- [Namida no Mukou](https://youtu.be/YLYEoJS5HNM) · Stereopony
+- [Plazma](https://youtu.be/02Ap3uMNiw8) · Kenshi Yonezu
+- [Prototype](https://youtu.be/DhkiRsS9K8I) · Chiaki Ishikawa
 - [RAGE OF DUST](https://youtu.be/PEVBOsSZkN8) · SPYAIR
 - [Raise your flag](https://youtu.be/h8MB492MXgE) · MAN WITH A MISSION
+- [RE:I AM](https://youtu.be/ptwH69_0EAo) · Aimer
+- [Realize](https://youtu.be/AuMqQ6118QY) · Nami Tamaki
 - [Red:birthmark](https://youtu.be/F9lZNgbOL5c) · AiNA THE END
+- [RHYTHM EMOTION](https://youtu.be/FdyJDp_8FUs) · TWO-MIX
+- [RIVER](https://youtu.be/Sr4liCNjR34) · Tatsuya Ishii
+- [Ryuusei no Namida](https://youtu.be/HFIarLs7Cdk) · CHiAKi KURiYAMA
 - [Senka no Tomoshibi](https://youtu.be/ziFPWtLpWHc) · Yuko Suzuhana
+- [Senkou](https://youtu.be/oPGtAA2HaS8) · \[Alexandros\]
 - [Shounen no Hate](https://youtu.be/KrqAUYEtkgY) · GRANRODEO
 - [Shukufuku](https://youtu.be/2eNEQ0cQtkI) · YOASOBI
+- [Sora no Kanata de](https://youtu.be/rm-YiQ4QSHI) · Hiroko Moriguchi
 - [STEEL -Tekketsu no Kizuna-](https://youtu.be/gpoVQW2gEY0) · TRUE
 - [Survivor](https://youtu.be/f48dPf3jWsE) · BLUE ENCOUNT
+- [Tooi Kioku](https://youtu.be/R0yI-r2LXEQ) · Megumi Shiina
+- [trust you](https://youtu.be/KBn0mNHeU-M) · Yuna Ito
 - [Wana](https://youtu.be/keQI3EHZlEE) · THE BACK HORN
+
+### Mobile Suit Zeta Gundam
+
+- [Hoshizora no Believe](https://youtu.be/ffwlMWxOBj8) · Mami Ayukawa
+- [Mizu no Hoshi e Ai o Komete](https://youtu.be/DH3Ywt7mQa4) · Hiroko Moriguchi
+
+### Mono
+
+- [Many Merry Memories!](https://youtu.be/ztQLIT_wY0Q) · Cinephoto-bu
+- [Weekend Roll](https://youtu.be/poE4cgooPfY) · halca
 
 ### Monogatari Series: Off & Monster Season
 
@@ -4114,6 +5700,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Mononoke
 
 - [Kagen no Tsuki](https://youtu.be/aosCAYON2QU) · Ryouta Komatsu×Charlie Kosei
+- [Love Sick](https://youtu.be/iCJnszeN-Nc) · AiNA THE END
 - [Natsu no Hana](https://youtu.be/9tmcOccV4KI) · JUJU
 
 ### Monster Girl Doctor
@@ -4125,6 +5712,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Kimi ja Nakya Dame Mitai](https://youtu.be/exYRNF0miVM) · Masayoshi Oishi
 
+### Moonrise
+
+- [Daijoubu](https://youtu.be/iGRotRPWEJ4) · AiNA THE END
+
 ### More than a Married Couple, but Not Lovers.
 
 - [Stuck on you](https://youtu.be/FBcPZieacUg) · Nowlu
@@ -4134,7 +5725,9 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Moriarty the Patriot
 
 - [ALPHA](https://youtu.be/_15JlY6iOhc) · STEREO DIVE FOUNDATION
+- [DYING WISH](https://youtu.be/tzg7L0ZXL9c) · Tasuku Hatanaka
 - [OMEGA](https://youtu.be/Ifw2ccAFTvM) · STEREO DIVE FOUNDATION
+- [TWISTED HEARTS](https://youtu.be/cJe9UGHkoZQ) · Tasuku Hatanaka
 
 ### Moribito: Guardian of the Spirit
 
@@ -4151,6 +5744,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Baby Baby Love](https://youtu.be/jMZop51ytAg) · Haruka Tomatsu
 - [Loop-the-Loop](https://youtu.be/tigBV96COxU) · KOTOKO
 
+### Mr Love: Queen's Choice
+
+- [Nibi-iro no Yoake](https://youtu.be/HaOt-pOd_24) · Yutaro Miura
+
 ### Mr. Osomatsu
 
 - [Hanamaru Pippi wa Yoiko dake](https://youtu.be/Zzkkq6Hd0mo) · AOP
@@ -4165,28 +5762,50 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [SHIVER](https://youtu.be/wqLVrqHvSJg) · Lucy Rose
 - [The Sore Feet Song](https://youtu.be/nDOEejaljYY) · Ally Kerr
 
-### Mushoku Tensei: Jobless Reincarnation
+### Mushoku Tensei
 
 - [Hikari no Uta](https://youtu.be/GHXOutwjqyw) · Yuiko Ohara
 - [Ichiru](https://youtu.be/r5DeWy_TxXs) · Yuiko Ohara
+- [Inori no Uta](https://youtu.be/RIkDbB3De_8) · Yuiko Ohara
 - [Inori, Owareba](https://youtu.be/23rHevTW288) · Mika Nakashima
 - [Kage Kurabe no Uta](https://youtu.be/fDcufjgMoSA) · Yuiko Ohara
+- [Kaze to Yuku Michi](https://youtu.be/mUZEnAeUvgA) · Yuiko Ohara
+- [Keishou no Uta](https://youtu.be/uFtCdcbEuc8) · Yuiko Ohara
 - [Ketsui no Uta](https://youtu.be/NvaiTxBEnh0) · Yuiko Ohara
 - [Mamoritai Mono](https://youtu.be/v7FApIxb4Y8) · Yuiko Ohara
 - [Mebuki no Uta](https://youtu.be/ARKWdKzLCvA) · Yuiko Ohara
 - [Mezame no Uta](https://youtu.be/NEh3-Qmq1LE) · Yuiko Ohara
+- [Musubime](https://youtu.be/wbq1Q0iykIw) · Yuiko Ohara
 - [On the Frontline](https://youtu.be/HOiG8xfhadI) · HITORIE
 - [spiral](https://youtu.be/dJth8oW7CAQ) · LONGMAN
+- [Tabibito no Uta](https://youtu.be/V7tcjHd68WU) · Yuiko Ohara
 - [Tabibito no Uta](https://youtu.be/hZ6TnKvB2rc) · Yuiko Ohara
+- [Tooku no Komori no Uta](https://youtu.be/lDeIjANwEOM) · Yuiko Ohara
 - [Tsubasa](https://youtu.be/s9u7oQ7aaV0) · Shion Wakayama
+
+### My Awkward Senpai
+
+- [Bukiyou na I love you](https://youtu.be/ZfoRV1RiVXs) · angela
+- [Bukiyou ni Kimi no Tonari](https://youtu.be/R79goGJDl4M) · Ami Maeshima
 
 ### My Bride is a Mermaid
 
 - [Asu e no Hikari](https://youtu.be/rg0tRAy4oEo) · Asuka Hinoi
 - [Romantic summer](https://youtu.be/zK5o8a00VCk) · SUN&LUNAR
 
+### My Clueless First Friend
+
+- [Alcor to Polaris](https://youtu.be/wajsfn1W9Ss) · Reina Kondo
+- [Kokorone](https://youtu.be/mlWCy4lybhk) · Kitri
+
+### My Daughter Left the Nest and Returned an S-Rank Adventurer
+
+- [homeward journey](https://youtu.be/5oB0lRIw22M) · yanaginagi
+- [Sen](https://youtu.be/ZpLWHJtBwWw) · Yoshino Nanjo
+
 ### My Deer Friend Nokotan
 
+- [Shika-iro Days](https://youtu.be/fxPcJTU-A8U) · Shika-bu
 - [Shika Senbei no Uta](https://youtu.be/a84RdRtUf8U) · Megumi Han & Saki Fujita
 
 ### My Dress-Up Darling
@@ -4258,6 +5877,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Update](https://youtu.be/xukS_dTfK1w) · miwa
 - [Uso ja Nai](https://youtu.be/z5-WTtgT8eE) · Soushi Sakiyama
 
+### My-HiME
+
+- [It's only the fairy tale](https://youtu.be/lUFOdRYhDEg) · Yuko Miyamura
+- [Shining☆Days](https://youtu.be/enphJVt2nxc) · Minami Kuribayashi
+
 ### My Home Hero
 
 - [Ai no Uta](https://youtu.be/zzFapn42VAo) · Chiai Fujikawa
@@ -4298,11 +5922,17 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Sanpo](https://youtu.be/jjXuqRghFOc) · Azumi Inoue
 - [Tonari no Totoro](https://youtu.be/FA9Ho0i1MiQ) · Azumi Inoue
 
+### My New Boss Is Goofy
+
+- [Hanataba](https://youtu.be/c4hS8hvClLU) · Lenny code fiction
+- [Planetaria](https://youtu.be/rpQbpFQ6yAo) · Fujifabric
+
 ### My Next Life as a Villainess: All Routes Lead to Doom!
 
 - [Andante ni Koi o Shite!](https://youtu.be/sA9klAAcwfs) · angela
 - [BAD END](https://youtu.be/V6UR-XxeuGs) · Shouta Aoi
 - [give me ♡ me](https://youtu.be/2MtlTonFh6M) · Shouta Aoi
+- [Hare Nochi Hallelujah!](https://youtu.be/xxuB1lmcqt8) · angela×Shouta Aoi
 - [Otome no Route wa Hitotsu ja Nai!](https://youtu.be/zJreF6c_0qE) · angela
 
 ### My One-Hit Kill Sister
@@ -4310,6 +5940,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Follow You!](https://youtu.be/9IJtHebm11E) · TrySail
 - [Karei One Turn](https://youtu.be/hS8QcNtaf6k) · TrySail
 - [Mukyuu Platonic](https://youtu.be/3MaCATg6W90) · VALIS
+
+### My Ribdiculous Reincarnation
+
+- [Nannan desu ka?](https://youtu.be/EFTkw1ggJTY) · shallm
+- [Tensei Ganbou](https://youtu.be/AaHG2iz1oj4) · shukatsuclub
 
 ### My Roommate is a Cat
 
@@ -4351,10 +5986,18 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Chase Me](https://youtu.be/yimD_g1j-08) · Nora from Konya, anomachikara
 - [Tambourine no Naru Oka](https://youtu.be/FVNj-jJkzmQ) · Airi Miyakawa
 
+### My Wife Has No Emotion
+
+- [Wave](https://youtu.be/Is82Uj25vd4) · Miisha Shimizu
+
 ### Myriad Colors Phantom World
 
 - [Junshin Always](https://youtu.be/DcunH3lcEiU) · Azusa Tadokoro
 - [Naked Dive](https://youtu.be/005gbsXmgvU) · SCREEN mode
+
+### Myself; Yourself
+
+- [Kimi to Yozora to Sakamichi to](https://youtu.be/LrVYb09IFa8) · Kanako Ito
 
 ### Mysterious Disappearances
 
@@ -4362,6 +6005,22 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Hazard Symbol](https://youtu.be/5gMCbho4vho) · yuyu
 
 ## N
+
+### Nabari no Ou
+
+- [Aru ga Mama](https://youtu.be/ULfO9CiJR8Q) · Anamu & Maki
+- [CRAWL](https://youtu.be/N0WNZfoj7LE) · VELTPUNCH
+- [HIKARI](https://youtu.be/jSh9GG7Lq3s) · ELISA
+
+### Nadia: The Secret of Blue Water
+
+- [Blue Water](https://youtu.be/vSJEimhFVGA) · Miho Morikawa
+
+### Nagasarete Airantou
+
+- [Days](https://youtu.be/i2hTTS99Tvw) · Yui Horie
+- [Koi Suru Tenkizu](https://youtu.be/OOsLzqTy3y4) · Yui Horie
+- [Say cheese!](https://youtu.be/ICGIBA6IB7U) · Yui Horie
 
 ### NAKAIMO: My Little Sister Is Among Them!
 
@@ -4403,6 +6062,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [FLAME](https://youtu.be/HQHSUTTcprk) · DISH//
 - [For You](https://youtu.be/AD1-R7PxYx8) · AZU
 - [FREEDOM](https://youtu.be/Fyo2qYenkRU) · HOME MADE Kazoku
+- [Future Eve](https://youtu.be/uS-wFtRE2mY) · OKAMOTO'S
 - [GO!!!](https://youtu.be/5etD8mRAsio) · FLOW
 - [Good Bye, Good Luck](https://youtu.be/cGNRGqYT4Vo) · TOTALFAT
 - [Guren](https://youtu.be/ZMWnvpacY9w) · DOES
@@ -4503,12 +6163,24 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Floria](https://youtu.be/3pGDVi7tMEo) · Tomohisa Sako
 - [Kimi no Uta](https://youtu.be/mZHZviUWvDA) · Rei Yasuda
 
+### Needless
+
+- [modern strange cowboy](https://youtu.be/jiNo6fjD81Y) · GRANRODEO
+
 ### Needy Girl Overdose
 
 - [Galge](https://youtu.be/Wr-VNyQ15mQ) · Aiobahn +81 feat. KOTOKO
 - [INTERNET ANGEL](https://youtu.be/bjvNUIcAYSw) · Aiobahn +81 feat. Sally Amaki
 - [INTERNET OVERDOSE (Anime version)](https://youtu.be/rHWtnsOQOKs) · Aiobahn +81 feat. Sally Amaki
 - [Levitation](https://youtu.be/8wCTO8yTZZM) · Tatsuya Kitani
+
+### Negative Positive Angler
+
+- [Ito](https://youtu.be/Pl_v-nlGsYQ) · Van de Shop
+
+### Negima!
+
+- [Happy☆Material](https://youtu.be/GUwRKC0gung) · Mahora Gakuen Chuutoubu 2-A
 
 ### Nekomonogatari (Black)
 
@@ -4541,6 +6213,14 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Enja](https://youtu.be/WVOKJUDWQwg) · 4s4ki
 - [her](https://youtu.be/DuYQDYfgVDc) · Mahiru Coda
 
+### Ni no Kuni
+
+- [MOIL](https://youtu.be/7688VVjB3_E) · Keina Suda
+
+### Nia Liston: The Merciless Maiden
+
+- [Respawn!!](https://youtu.be/ZoMRM3yzz14) · Tsunomaki Watame
+
 ### Nichijou: My Ordinary Life
 
 - [Hyadain no Joujou Yuujou](https://youtu.be/1ESF1tw6T3k) · Hyadain
@@ -4555,6 +6235,12 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Antinomy](https://youtu.be/vIXnzeYcJC0) · amazarashi
 - [Black Box](https://youtu.be/mV_ToixCcoY) · LiSA
 - [escalate](https://youtu.be/hcz6NXqc3AA) · Aimer
+- [Weight of the World/Kowareta Sekai no Uta](https://youtu.be/Dsk3DTdTY3Y) · Marina Kawano
+
+### Nina the Starry Bride
+
+- [Hoshi no Dengon](https://youtu.be/NV0kstQpOSQ) · Nao Toyama
+- [nina](https://youtu.be/PqXt39zsXis) · Maaya Sakamoto
 
 ### Ninja Kamui
 
@@ -4591,8 +6277,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### No Guns Life
 
+- [Chaos Drifters](https://youtu.be/y9Od-PQm24g) · SawanoHiroyuki\[nZk\]:Jean-Ken Johnny
 - [Game Over](https://youtu.be/g5FnbXkgs7E) · DATS
 - [MOTOR CITY](https://youtu.be/JThg2wDjbYs) · Kenichi Asai
+- [new world](https://youtu.be/Kog4TpyCjYs) · THIS IS JAPAN
 
 ### No Longer Allowed in Another World
 
@@ -4606,6 +6294,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Noble Reincarnation: Born Blessed, So I'll Obtain Ultimate Power
 
 - [Break off](https://youtu.be/AD69mVaqiZk) · SUPER★DRAGON
+- [Hokorobibana yo Mata Sakihokore](https://youtu.be/-7cOsAZtBiQ) · Azusa Tachibana
 - [You'll Be In My Heart ~Soba ni~](https://youtu.be/3GUv3CyaqPo) · Azusa Tachibana
 
 ### Noblesse
@@ -4613,11 +6302,28 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [BREAKING DAWN (Japanese Ver.) Produced by HYDE](https://youtu.be/UhEt6fw7cRU) · J-JUN
 - [Etoile](https://youtu.be/Ipww2Ouo8R8) · OH MY GIRL
 
+### Nobunaga Teacher's Young Bride
+
+- [Koiseyo Minna, Hai!](https://youtu.be/F-iR3TCpqmI) · Pyxis
+- [Returner Butterfly](https://youtu.be/8KT0dlBWgbw) · Rika Tachibana
+
 ### Nodame Cantabile
 
 - [Allegro Cantabile](https://youtu.be/FtdidIC1t5w) · SUEMITSU & THE SUEMITH
+- [Kaze to Oka no Ballad](https://youtu.be/ROdSCA-0TCc) · Real Paradis with Nodame Orchestra
 - [Konna ni Chikaku de...](https://youtu.be/jierCwJ0yxk) · Crystal Kay
 - [Sagittarius](https://youtu.be/OJoxqV8EVFQ) · SUEMITSU & THE NODAME ORCHESTRA
+- [Sky High](https://youtu.be/Xo6Neoxzd8A) · Gospellers
+- [Tokyo et Paris](https://youtu.be/LJRaKzF0v8I) · Emiri Miyamoto×solita
+
+### Noein: To Your Other Self
+
+- [Idea](https://youtu.be/Pl0Saxnj9eQ) · eufonius
+
+### Noir
+
+- [Coppelia no Hitsugi](https://youtu.be/3133Bmih3rg) · ALI PROJECT
+- [Kirei na Kanjou](https://youtu.be/c2ryq74p4Lg) · Akino Arai
 
 ### Non Non Biyori
 
@@ -4644,10 +6350,12 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Nura: Rise of the Yokai Clan
 
 - [Brilliant☆Message](https://youtu.be/ylqat6sGXbk) · Katate☆SIZE
+- [Departure](https://youtu.be/rHKUi59hNyg) · Katate☆SIZE
 - [Fast Forward](https://youtu.be/9A2uEc68AHY) · MONKEY MAJIK
 - [Sparky☆Start](https://youtu.be/d3rF-Xe6p7o) · Katate☆SIZE
 - [Sunshine](https://youtu.be/9HJibe31iJQ) · MONKEY MAJIK
 - [Symphonic☆Dream](https://youtu.be/VvAfbOBJSk0) · Katate☆SIZE
+- [The LOVE SONG](https://youtu.be/4s8b84iH-uE) · LM.C
 
 ### Nyan Koi!
 
@@ -4673,6 +6381,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Otome-domo yo.](https://youtu.be/WNDQ00V-Mow) · CHiCO with HoneyWorks
 - [Yume Cinderella](https://youtu.be/q__NWw3cwRs) · Momo Asakura
 
+### Oblivion Battery
+
+- [Lilac](https://youtu.be/DO_aopUeFnw) · Mrs. GREEN APPLE
+- [Wasurena Uta](https://youtu.be/bFtvd_CYPnM) · Macaroni Empitsu
+
 ### Occultic;Nine
 
 - [Open your eyes](https://youtu.be/Mhy5VvEeES4) · Asaka
@@ -4692,6 +6405,21 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Akazukin-chan Goyoujin](https://youtu.be/AYk49D9PPFg) · OToGi8
 - [Ready Go!](https://youtu.be/A3q_LsK5Itk) · May'n
 
+### OKITSURA: Fell in Love with an Okinawan Girl, but I Just Wish I Know What She's Saying
+
+- [Best Friend](https://youtu.be/dUzYDB3kYZo) · Fairouz Ai & Akari Kito
+- [Dai Dai Daisuki](https://youtu.be/l9dPvYz23vA) · HY
+
+### Omoi, Omoware, Furi, Furare
+
+- [Gravity](https://youtu.be/qJW7O_hJlAU) · BUMP OF CHICKEN
+- [Ribbon](https://youtu.be/nK2LYXA_GCA) · BUMP OF CHICKEN
+
+### Once Upon a Witch's Death
+
+- [Drops](https://youtu.be/_fwShtoiYDU) · Maaya Sakamoto
+- [Hanasaku Michi de](https://youtu.be/-etzBTEE7yk) · Aoi Teshima
+
 ### One Outs
 
 - [Bury](https://youtu.be/0TyH0srl2vQ) · Pay money To my Pain
@@ -4700,6 +6428,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### One Piece
 
 - [ADVENTURE WORLD](https://youtu.be/wXKFKT_4R1Q) · Delicatessen
+- [Ano Basho e](https://youtu.be/UZJJ6HPWDsw) · HareBare
 - [Asu wa Kuru kara](https://youtu.be/TDwOM3HCLSU) · Tohoshinki
 - [Backlight](https://youtu.be/vHfAjfKVMew) · Ado
 - [Bad Reputation](https://youtu.be/RKf6K7O0Hrk) · AVRIL LAVIGNE
@@ -4724,6 +6453,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Kaze no Yukue](https://youtu.be/3HuyRf6tV4E) · Ado
 - [Kokoro no Chizu](https://youtu.be/ok9BwfYHwJU) · BOYSTYLE
 - [Luminous](https://youtu.be/cPSl2nvj8wc) · AiNA THE END
+- [Mabushikute](https://youtu.be/L7ErKlCVV3Q) · DASEIN
 - [Memories](https://youtu.be/4Vk0LItAhwI) · Maki Otsuki
 - [New Genesis](https://youtu.be/ViOzYSYWCMM) · Ado
 - [One day](https://youtu.be/-hd3xTneN2w) · THE ROOTLESS
@@ -4733,6 +6463,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Raise](https://youtu.be/h_y6ajj4BuY) · Chilli Beans.
 - [RUN! RUN! RUN!](https://youtu.be/2wVPyo_hnWw) · Maki Otsuki
 - [Saikou Toutatsu-ten](https://youtu.be/WHKlMwYHb34) · SEKAI NO OWARI
+- [sailing day](https://youtu.be/uYm4xArhHqE) · BUMP OF CHICKEN
 - [Sekai no Tsuzuki](https://youtu.be/3ZJQ041XKig) · Ado
 - [Shining ray](https://youtu.be/mXkCSuNGBso) · Janne Da Arc
 - [Shouchi no Suke](https://youtu.be/bYghO6Pa1Cc) · Suitei Shoujo
@@ -4746,6 +6477,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Wake up!](https://youtu.be/KfwhApeV5ZE) · AAA
 - [We Are!](https://youtu.be/2mXQ4rqzFSQ) · Hiroshi Kitadani
 - [We Are!~7-nin no Mugiwara Kaizoku-danpen](https://youtu.be/MV5_CY3GucQ) · 7-nin no Mugiwara Kaizoku-dan
+- [We Can!](https://youtu.be/ofE0Jfs4J1M) · Kishidan to Hiroshi Kitadani
 - [We Go!](https://youtu.be/IgEuCx2hYso) · Hiroshi Kitadani
 
 ### One Punch Man
@@ -4757,6 +6489,14 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Seijaku no Apostle](https://youtu.be/LlLiJ72rnp4) · JAM Project
 - [Soko ni Aru Akari](https://youtu.be/679BS3tONk0) · Makoto Furukawa
 - [THE HERO!!](https://youtu.be/wp_z_eLksQw) · JAM Project
+
+### Onee-chan ga Kita
+
+- [Piece](https://youtu.be/UmYYDa9Xzkw) · Misuzu Togashi
+
+### OniAi
+
+- [SELF PRODUCER](https://youtu.be/FjQy6QyxpdE) · Minori Chihara
 
 ### ONIMAI: I'm Now Your Sister!
 
@@ -4785,6 +6525,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [irony](https://youtu.be/XfjOSXQm5Eo) · ClariS
 - [reunion](https://youtu.be/w8Ej-XtdTe0) · ClariS
 
+### Orenchi no Furo Jijou
+
+- [Chimeishou](https://youtu.be/zRkwy3a-AM8) · Matenrou Opera
+
 ### Oreshura
 
 - [W:Wonder tale](https://youtu.be/b6Gu-GHXouk) · Yukari Tamura
@@ -4798,6 +6542,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Break out](https://youtu.be/YMXXJzAUtNw) · Da-iCE
 - [Naniiro](https://youtu.be/2-I217b7ZRo) · Wataru Hatano
 
+### Osamake: Romcom Where The Childhood Friend Won't Lose
+
+- [Chance! & Revenge!](https://youtu.be/h4g7viS0zF8) · Riko Azuna
+
 ### Oshi no Ko
 
 - [Fatal](https://youtu.be/kE-NIGt-S3M) · GEMN
@@ -4809,6 +6557,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Burning](https://youtu.be/Wq6cNNulue4) · Hitsujibungaku
 - [Serenade](https://youtu.be/WiYkBISlv0w) · natori
 - [TEST ME](https://youtu.be/ePXjA2jXF9I) · CHANMINA
+
+### Otaku Elf
+
+- [Kien Romance](https://youtu.be/9GGDbVHz3yU) · Akari Nanao
+- [Odoru Hikari](https://youtu.be/LmVcqQsYNEM) · Cody Lee
 
 ### Otherside Picnic
 
@@ -4838,6 +6591,14 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Sakura Kiss](https://youtu.be/7wX_nUApNx4) · Chieko Kawabe
 - [Shissou](https://youtu.be/fFe7SMLsZxQ) · LAST ALLIANCE
 
+### Outlaw Star
+
+- [Through The Night](https://youtu.be/dAMCYV8iQNg) · Masahiko Arimachi
+
+### Over the Sky
+
+- [Shunkan Dramatic](https://youtu.be/v94_igyRJkw) · saji
+
 ### Overflow
 
 - [Overlove](https://youtu.be/O7hK8nmrIfs) · Uzuho
@@ -4850,14 +6611,20 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Overlord
 
 - [Clattanoia](https://youtu.be/opRwcvqXc7Y) · OxT
+- [Crazy Scary Holy Fantasy](https://youtu.be/Bv_IRu8te6U) · MYTH & ROID
 - [GO CRY GO](https://youtu.be/yaRhBBkeplE) · OxT
 - [HOLLOW HUNGER](https://youtu.be/Tkkp3FhDVxQ) · OxT
 - [HYDRA](https://youtu.be/qrvCAJbXc_o) · MYTH & ROID
 - [L.L.L.](https://youtu.be/ZHy4sRaYQKI) · MYTH & ROID
+- [Laughter Slaughter](https://youtu.be/ANi_JG1iK8o) · OxT
 - [No Man's Dawn](https://youtu.be/cHJSeMDTk7I) · Mayu Maeshima
 - [Silent Solitude](https://youtu.be/KnZhuGMnhds) · OxT
 - [VORACITY](https://youtu.be/UhazA6PvjHA) · MYTH & ROID
 - [WHEELER-DEALER](https://youtu.be/ItS8ujfGp2U) · OxT
+
+### Overtake!
+
+- [Tailwind](https://youtu.be/ZDYhWK3sx3c) · Kanae
 
 ### Owarimonogatari
 
@@ -4890,6 +6657,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [IT'S THE RIGHT TIME](https://youtu.be/hktr9_sRIS0) · Daichi Miura
 - [Let Me Hear](https://youtu.be/4dOw3TpoHtk) · Fear, and Loathing in Las Vegas
 
+### Pass the Monster Meat, Milady!
+
+- [Kibou Koudo](https://youtu.be/30elFY6bLcI) · Shunichi Toki
+- [Sugary Story](https://youtu.be/oPuIhW7I6BM) · AVAM
+
 ### Peach Boy Riverside
 
 - [Dark spiral journey](https://youtu.be/d9y0z_39Te4) · Q-MHz feat. Yuko Suzuhana
@@ -4903,6 +6675,26 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [DEAR FUTURE](https://youtu.be/dydmLBQXtM0) · coaltar of the deepers feat. Yui Horie
 
+### Persona 3 the Movie: #1 Spring of Birth
+
+- [Deep Breath Deep Breath](https://youtu.be/plVZeAjl3tg) · Lotus Juice
+- [Mass Destruction](https://youtu.be/S0GgBcNKK5g) · Lotus Juice & Yumi Kawamura
+- [More Than One Heart](https://youtu.be/c5Nc8oFSw1A) · Yumi Kawamura
+
+### Persona 3 the Movie: #2 Midsummer Knight's Dream
+
+- [Fate is In Our Hands](https://youtu.be/qSNVZ3cYLEs) · Lotus Juice
+- [When The Moon's Reaching Out Stars](https://youtu.be/Iupq4GUgiQ8) · Yumi Kawamura
+
+### Persona 3 the Movie: #3 Falling Down
+
+- [Light in Starless Sky](https://youtu.be/9LgZlxkqGQ4) · Lotus Juice & Yumi Kawamura
+
+### Persona 3 the Movie: #4 Winter of Rebirth
+
+- [Boku no Akashi](https://youtu.be/3Sm_E3nUegE) · Yumi Kawamura
+- [Kimi no Kioku](https://youtu.be/wfUEmgoV8Gs) · Yumi Kawamura
+
 ### Persona 4 the Animation
 
 - [Beauty of Destiny](https://youtu.be/8qZm-tAIjgk) · Shihoko Hirata feat. Lotus Juice
@@ -4911,6 +6703,12 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Pursuing My True Self](https://youtu.be/ROZVlIoSCkg) · Shihoko Hirata
 - [sky's the limit](https://youtu.be/O0cI9N5rfrg) · Shihoko Hirata
 
+### Persona 4 the Golden Animation
+
+- [Dazzling Smile](https://youtu.be/t9cdObkWRRk) · Shihoko Hirata
+- [Next Chance to Move On](https://youtu.be/4qcAXBg5yGo) · Shihoko Hirata
+- [Shadow World](https://youtu.be/5qyvePW7Wh4) · Shihoko Hirata
+
 ### Persona 5 the Animation
 
 - [Autonomy](https://youtu.be/LOXEWmJ4Js8) · Lyn
@@ -4918,8 +6716,19 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Dark Sun...](https://youtu.be/D4qurAKMebM) · Lyn
 - [INFINITY](https://youtu.be/slsePSVB0Fs) · Lyn
 
+### Pet
+
+- [Chou no Tobu Suisou](https://youtu.be/GNjqI-EyqiI) · TK from Ling tosite sigure
+- [image \_\_\_\_\_](https://youtu.be/QHKfAO5bf4s) · Memai SIREN
+
+### Petals of Reincarnation
+
+- [Zero](https://youtu.be/SOmhpjy14O8) · Sizuk feat. AYAME
+
 ### Peter Grill and the Philosopher's Time
 
+- [Koigokoro](https://youtu.be/hhIKxWwl_p0) · Hilcrhyme
+- [Kurenazumu Yakusoku](https://youtu.be/NqdwhSUsThQ) · Isekaijoucho
 - [Tsuranuite Yuuutsu](https://youtu.be/NcA9RenRGGk) · Yui Ninomiya
 - [Yoridokoro](https://youtu.be/pG5WUM9YZlk) · Hilcrhyme
 
@@ -4927,6 +6736,14 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Jigoku no Mon](https://youtu.be/k6BLs6iPuwY) · ALI PROJECT
 - [Senritsu no Kodomo-tachi](https://youtu.be/8dNgmAJNEZo) · ALI PROJECT
+
+### Phi Brain: Puzzle of God
+
+- [Brain Diver](https://youtu.be/qB1lvlK9QBs) · May'n
+
+### Photo Kano
+
+- [Koi Suru Lens](https://youtu.be/FLYFXuV_Wdc) · hayatokaori
 
 ### Ping Pong The Animation
 
@@ -4936,6 +6753,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Place to Place
 
 - [Acchi de Kocchi de](https://youtu.be/ZAHeU_cZ0zE) · Acchi⇔Kocchi
+
+### Planetarian
+
+- [Hoshi Meguri no Uta](https://youtu.be/WFRHECdctJk) · MELL
+- [Twinkle Starlight](https://youtu.be/K7-iBqQsNWo) · Sayaka Sasaki
 
 ### Planetes
 
@@ -4963,10 +6785,29 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Baby Baby Baby](https://youtu.be/lNA6rCtjq9k) · Masami Okui with Bonjour Suzuki
 - [Hightail it](https://youtu.be/yzHDEbHxSzQ) · Makoto Furukawa
 
+### Please Take My Brother Away!
+
+- [Sunny side up](https://youtu.be/_6by--p5YMs) · Brian the Sun
+
+### Please Teacher!
+
+- [Shooting Star](https://youtu.be/MuLs-r9svbI) · KOTOKO
+
 ### Plunderer
 
 - [Kokou no Hikari Lonely dark](https://youtu.be/0zsPpTc9HeQ) · Miku Ito
 - [Plunderer](https://youtu.be/cBazOlSSNlA) · Miku Ito
+
+### Plus-Sized Elf
+
+- [Fried☆Pride](https://youtu.be/h9hDe3G6KLI) · REAL AKIBA BOYZ loves Kasumi Taguchi & AiRyA from REAL AKIBA BAND
+- [Minna DE Diet](https://youtu.be/dA7J-fOS9IM) · Ayasa Ito
+- [Minna DE Diet](https://youtu.be/EKkHho-9_sM) · Ayasa Ito, Rena Hasegawa, Miyu Kubota, Ayaka Fukuhara, Sora Tokui, Madoka Asahina, Aya Uchida
+- [Minna DE Diet](https://youtu.be/v6SHQbY29nI) · Ayasa Ito, Rena Hasegawa, Miyu Kubota, Ayaka Fukuhara, Sora Tokui, Madoka Asahina, Aya Uchida, Kotori Koiwai, Yuka Iguchi, Kaori Maeda, Aino Shimada
+
+### Poco's Udon World
+
+- [Sweet Darwin](https://youtu.be/7np98N7Bw2w) · GOODWARP
 
 ### Pokemon
 
@@ -4976,6 +6817,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Acacia (GOTCHA!)](https://youtu.be/4dnT-kKIO6Y) · BUMP OF CHICKEN
 - [Alola!!](https://youtu.be/oBrgQkanQ5k) · Rica Matsumoto
 - [Batsugun Type](https://youtu.be/QDB9jZzLGUA) · Pokemon Ongaku Club
+- [Be with You ~Itsumo Soba ni~ (Movie Version)](https://youtu.be/gh6b2iGodKI) · Sarah Brightman
 - [Biri-Biri](https://youtu.be/G7E-puFvS90) · YOASOBI
 - [Boku no Best Friend e](https://youtu.be/Q9y6C30DSsw) · Hiromi Iwasaki
 - [Breath](https://youtu.be/0hw8OcRA7xQ) · Porno Graffitti
@@ -5002,6 +6844,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Mega V (Volt)](https://youtu.be/JnGM0wrB5ps) · Yusuke
 - [Mezase Pokemon Master -with my friends-](https://youtu.be/7j9s5-JkRO8) · Rica Matsumoto
 - [Mirai Connection](https://youtu.be/HlG8PNu1ttI) · ReaL
+- [Mite Mite☆Kocchicchi](https://youtu.be/rNfIp-HTUwc) · Momoiro Clover Z
 - [Moeyo Giza Mimi Pichu!](https://youtu.be/jX7i3RQfDEU) · Shoko Nakagawa
 - [Natsumeku Sakamichi](https://youtu.be/9KPfMTJ1yuc) · Daisuke
 - [Nete mo Samete mo](https://youtu.be/1I97KBnFNmk) · Polkadot Stingray
@@ -5028,6 +6871,16 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Yoake no Ryuuseigun](https://youtu.be/oWcxjN5RFdk) · SCANDAL
 - [Yuu](https://youtu.be/kn-0CEAi-gg) · Yuzu
 
+### Polar Bear's Café
+
+- [Michinoku Shiiku Blues](https://youtu.be/2gh3XWwNO6E) · Wataru Hatano
+- [Rough&Laugh](https://youtu.be/PjkAyDfDz1c) · clammbon
+
+### Pompo: The Cinéphile
+
+- [Mado o Akete](https://youtu.be/ujMC0C3rhPE) · CIEL
+- [Tatoeba](https://youtu.be/XDRzoPAJGj8) · KAF
+
 ### Pop Team Epic
 
 - [POP TEAM EPIC](https://youtu.be/TXT85RtQ6cU) · Sumire Uesaka
@@ -5052,6 +6905,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Beautiful Reasoning](https://youtu.be/vEoXJvJXVQk) · Bishounen Tanteidan
 - [Shake & Shake](https://youtu.be/wPvmnes0KSo) · sumika
 - [Welcoming Days](https://youtu.be/e5i9iwMo5sc) · Bishounen Tanteidan
+
+### Pretty Cure
+
+- [DANZEN! Futari wa Precure](https://youtu.be/yUxEMc0-qZc) · Mayumi Gojou
+- [Get You! Love Love?!](https://youtu.be/yQQSlarizSA) · Mayumi Gojou
 
 ### Prince of Stride: Alternative
 
@@ -5082,6 +6940,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Morning Grace](https://youtu.be/tITsAJE-X7A) · Ritsuko Okazaki
 - [Watashi no Ai wa Chiisai Keredo](https://youtu.be/ygHIRGGjZ24) · Ritsuko Okazaki
 
+### Private Tutor to the Duke's Daughter
+
+- [Shoujo no Susume](https://youtu.be/rK0nA6r7j9o) · Miho Okasaki
+- [Wish for you](https://youtu.be/NFTYv9GuNPE) · Ami Maeshima
+
 ### Problem Children Are Coming From Another World, Aren't They?
 
 - [Black†White](https://youtu.be/49mn94gvJ5A) · Iori Nomizu
@@ -5095,6 +6958,14 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Blouse](https://youtu.be/3UatQKxcVtA) · GOHOBI
 
+### Psychic Detective Yakumo
+
+- [Missing You](https://youtu.be/mIXcJt87pkI) · Lisa Komine
+
+### Psychic School Wars
+
+- [Sayonara no Hashi](https://youtu.be/eox2fXOR3Vs) · Mayu Watanabe
+
 ### Psycho-Pass
 
 - [abnormalize](https://youtu.be/4jzKaFI8W_s) · Ling tosite sigure
@@ -5105,7 +6976,13 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Namae no Nai Kaibutsu](https://youtu.be/oH25LwzUYTU) · EGOIST
 - [Out of Control](https://youtu.be/rqsHvAq4R40) · Nothing's Carved In Stone
 - [Q-vism](https://youtu.be/fXcvJM18LM4) · Who-ya Extended
+- [red strand](https://youtu.be/QtxQd3CiLHw) · Cö shu Nie
+- [Synthetic Sympathy](https://youtu.be/ewomyPhc67Q) · Who-ya Extended
 - [Who What Who What](https://youtu.be/EgL-AlqUvkk) · Ling tosite sigure
+
+### Psyren
+
+- [ICARUS](https://youtu.be/Xr2UTdQtQt4) · Who-ya Extended
 
 ### Puberty syndrome: Abnormal experiences during adolescence due to sensitivity and instability.
 
@@ -5136,10 +7013,17 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [clever](https://youtu.be/oDrqMNkDExo) · ClariS×GARNiDELiA
 - [Gravity](https://youtu.be/xkAOZceoH6s) · ClariS
 
+### Quality Assurance in Another World
+
+- [LOOP](https://youtu.be/MQswcBFAoe4) · NACHERRY
+- [No Complete](https://youtu.be/MU5bqoJ1RKk) · Liyuu
+
 ## R
 
 ### Radiant
 
+- [Chittomo Shiranakatta](https://youtu.be/bYdXp_-nByQ) · NakamuraEmi
+- [Naraku](https://youtu.be/GBN0OtYokJg) · Halo at Yojohan
 - [Radiant](https://youtu.be/cMEexfyOwtQ) · Polkadot Stingray
 - [Utopia](https://youtu.be/dkPE8EDBFAw) · 04 Limited Sazabys
 
@@ -5157,8 +7041,14 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [ROAR](https://youtu.be/Ndy6oMYokTY) · ulma sound junction
 - [Sora ni Shime Yuu](https://youtu.be/zOgsJYEF5Cs) · Watashi Kobayashi
 
+### RahXephon
+
+- [Hemisphere](https://youtu.be/1_FBtoxWZjA) · Maaya Sakamoto
+- [Yume no Tamago (English Version)](https://youtu.be/VpzDVZ55Dqo) · Ichiko Hashimoto & Mayumi Hashimoto
+
 ### Rail Wars!
 
+- [Mukai Kaze ni Utarenagara](https://youtu.be/dDZ8l0mIVd8) · Minori Chihara
 - [OVERDRIVER](https://youtu.be/qrRgEoAr3qY) · ZAQ
 
 ### Rainbow
@@ -5167,6 +7057,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Best Friend](https://youtu.be/lGYMsXIxhvI) · Sonar Pocket
 - [ONE-SIDED LOVE](https://youtu.be/WwKrfMqT9Bs) · Sonar Pocket
 - [We're not alone](https://youtu.be/o57sPCm3JBw) · coldrain
+
+### Rampo Kitan: Game of Laplace
+
+- [Mikazuki](https://youtu.be/1BfIfMk3u0g) · Sayuri
+- [Speed to Masatsu](https://youtu.be/8kS3_Fde9A8) · amazarashi
 
 ### Ranking of Kings
 
@@ -5186,6 +7081,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Mou Nakanaide](https://youtu.be/hmrA5OmA90Y) · Azusa Senou
 - [Omoide ga Ippai](https://youtu.be/DdIZXm5U640) · COCO
 - [Present](https://youtu.be/DfhWW1rp8OE) · Tokyo Shounen
+- [Wo Ai Ni](https://youtu.be/0ifKJ_oNfpQ) · Wednesday Campanella
 - [Zettai! Part 2](https://youtu.be/IT-m6zvjwls) · Yoshie Hayasaka
 
 ### Rascal Does Not Dream of a Sister Venturing Out
@@ -5200,6 +7096,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### Raven of the Inner Palace
 
+- [MYSTERIOUS](https://youtu.be/nAUjOU6Sjlg) · Ziyoou-vachi
 - [Natsu no Yuki](https://youtu.be/C_4k7oHU_tA) · krage
 
 ### Re:Creators
@@ -5208,6 +7105,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [NEWLOOK](https://youtu.be/DZU7lqxL1as) · Mashiro Ayano
 - [Rubicon](https://youtu.be/RtBBFdQxGFU) · Sangatsu no Phantasia
 - [shØut](https://youtu.be/PZjcussnmy4) · SawanoHiroyuki\[nZk\]:Tielle & Gemie
+
+### Re: Hamatora
+
+- [Brand New World](https://youtu.be/O9EX6-TsXw8) · ayami
 
 ### Re-Main
 
@@ -5221,7 +7122,9 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Re Zero
 
 - [Believe in you](https://youtu.be/zVMdd9GCs9s) · nonoc
+- [Door](https://youtu.be/4LpNmCo2mEU) · Rie Takahashi
 - [Ender Ember](https://youtu.be/qbK18D6DgA4) · MYTH & ROID feat. TK (Ling tosite sigure)
+- [I Trust You](https://youtu.be/DZQgBR69g5Q) · Rie Takahashi
 - [Long shot](https://youtu.be/kMagC2UvBAQ) · Mayu Maeshima
 - [Memento](https://youtu.be/s1x5RmADjRQ) · nonoc
 - [NOX LUX](https://youtu.be/3HVpe6GMC_0) · MYTH & ROID
@@ -5230,6 +7133,8 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Recollect](https://youtu.be/UnhtcRJVLlo) · Konomi Suzuki feat. Ashnikko
 - [Redo](https://youtu.be/zDzCHBlNAAM) · Konomi Suzuki
 - [Reweave](https://youtu.be/UFt2o1ekcME) · Konomi Suzuki
+- [Stay Alive](https://youtu.be/84YBqfpCGW8) · Rie Takahashi
+- [Stay Alive ~Regain~](https://youtu.be/yEnJ57zM12A) · Rie Takahashi
 - [STRAIGHT BET](https://youtu.be/C5yc0FPP7po) · MYTH & ROID
 - [STYX HELIX](https://youtu.be/nDBgoxSmcm0) · MYTH & ROID
 - [theater D](https://youtu.be/BhC50WCgsjs) · MYTH & ROID
@@ -5246,6 +7151,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [88](https://youtu.be/CUj-Or54XDg) · LM.C
 - [Ameato](https://youtu.be/zJJ4-qCjGWQ) · w-inds.
 - [Aoi Yume](https://youtu.be/A6z7ySfr3Zw) · Tsubasa Mori
+- [Boku dake no Chiheisen](https://youtu.be/yyB6FxfCtW8) · Aina Aiba
 - [BOYS & GIRLS](https://youtu.be/HOdSHz9M-gU) · LM.C
 - [CYCLE](https://youtu.be/SNf_FjP2K7Q) · CHERRYBLOSSOM
 - [DAY1](https://youtu.be/dvMN07hnYFE) · AUO feat. MORISAKI WIN
@@ -5261,12 +7167,14 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Itsumo no Soup](https://youtu.be/91TFFfdwTZs) · Peel the Apple
 - [last cross](https://youtu.be/-vQAJ3CiLaY) · Masami Mitsuoka
 - [LISTEN TO THE STEREO!!](https://youtu.be/n09u19l805k) · GOING UNDER GROUND
+- [MY WAY](https://youtu.be/8Vo9T4wES9o) · ASTERISM
 - [ONE NIGHT STAR](https://youtu.be/6ISHWLTzKQU) · the ARROWS
 - [Sakura Rock](https://youtu.be/LIQ9HlgWCAQ) · CHERRYBLOSSOM
 - [Self Hug Big Love](https://youtu.be/xYjFAVKxRqQ) · Yui Nishio
 - [Smile for...](https://youtu.be/m8SFHkqTj_0) · Aya Ueto
 - [STAND UP!](https://youtu.be/yKomC9va4rU) · Lead
 - [Suberidai](https://youtu.be/wFCO7T-xb1w) · Tsubasa Mori
+- [UNSTOPPABLE](https://youtu.be/xtsMwhZPBS8) · FLOW
 - [Yume no Manual](https://youtu.be/B8DQGQ1KSDM) · CHERRYBLOSSOM
 
 ### Recently, My Sister is Unusual.
@@ -5280,10 +7188,17 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Shoudou](https://youtu.be/8WJrKigX-iI) · Mashiro Ayano
 - [starry](https://youtu.be/a-RodOCDKXU) · Mashiro Ayano
 
+### Record of Lodoss War
+
+- [Adèsso e Fortrna ~Honoo to Eien~](https://youtu.be/n7VYDNExf1I) · Sherry
+- [Kaze no Fantasia](https://youtu.be/gBpyGaNQnmM) · Sherry
+
 ### Record of Ragnarok
 
+- [Dead or Alive](https://youtu.be/4_kZPWQQuqM) · GLAY
 - [Fukahi](https://youtu.be/6MXkHnMlWk4) · SymaG
 - [Inori](https://youtu.be/3rMVZkopT1Y) · Masatoshi Ono
+- [Last breath, Last record](https://youtu.be/uZOKLhEwgHs) · Saori Hayami
 - [Rude Lose Dance](https://youtu.be/8OYi7YuNHFI) · Minami
 
 ### Recovery of an MMO Junkie
@@ -5305,12 +7220,23 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Aim](https://youtu.be/xcsJO4Jxw7g) · Kujira Yumemi feat. Shachi Tsumugi (from Kiminone)
 - [Kenka](https://youtu.be/HpplC_wd3e0) · Kujira Yumemi feat. Mimizuku & Fukurou
 
+### Reincarnated as a Dragon Hatchling
+
+- [Gliding Claw](https://youtu.be/yAIe8gAZlAQ) · Sizuk feat. AYAME
+- [Sky Clipper](https://youtu.be/0mTdrWcziXA) · TAO & SAK
+
 ### Reincarnated as a Sword
 
 - [Baribari Buddy](https://youtu.be/O4xNr77VPk4) · HANABIE.
 - [DREAM OF BUTTERFLY](https://youtu.be/CZQdi1sxd30) · FZMZ
 - [more\<STRONGLY](https://youtu.be/ityCyrtAPck) · Maon Kurosaki
 - [Tensei shitara Ken Deshita](https://youtu.be/Nt-ZYCuhKvo) · KISIDA KYODAN & THE AKEBOSI ROCKETS
+
+### Release the Spyce
+
+- [Hide & Seek](https://youtu.be/2s37I-QD6lw) · Tsukikage
+- [Spatto! Spy & Spyce](https://youtu.be/38M1sIkrx_k) · Tsukikage
+- [Tsukimusubi](https://youtu.be/nXDufrJ6FkE) · Aya Suzaki
 
 ### ReLIFE
 
@@ -5336,6 +7262,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### Rent-a-Girlfriend
 
+- [204-goushitsu](https://youtu.be/OdYcZNwpqKg) · Nakigoto
 - [Boku no Vega](https://youtu.be/tEHwUjgBMbE) · Regal Lily
 - [Centimeter](https://youtu.be/e_1P-EX-mz8) · the peggies
 - [Endroll](https://youtu.be/hCUmfCiFqig) · Amber's
@@ -5344,30 +7271,53 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Himitsu Koigokoro](https://youtu.be/n01B9lM7QV0) · CHiCO with HoneyWorks
 - [Ienai](https://youtu.be/N5mtThfDp_Q) · MIMiNARI feat. asmi
 - [Kokuhaku Bungee Jump](https://youtu.be/o1-6513uktk) · halca
+- [Non-Scenario Etude](https://youtu.be/cnrfqXunKVk) · Sora Amamiya
 - [Renai Milli Film](https://youtu.be/quP9xhJ774I) · halca
 - [Umitsuki](https://youtu.be/2kf5WCebP9E) · ClariS
+
+### Requiem of the Rose King
+
+- [Akumu](https://youtu.be/EUGwoEks81A) · ZAQ
+- [Ibara Rinbukyoku](https://youtu.be/3c93G3aiWaE) · Makoto Furukawa
+- [Rasen](https://youtu.be/b0KLdlyGVT8) · Nowlu
+- [Ware, Bara ni Insu](https://youtu.be/Nra0sEWWAq8) · Makoto Furukawa
 
 ### Restaurant to Another World
 
 - [Chiisana Hitotsubu](https://youtu.be/TH50vFg00kM) · Kiyono Yasuno
 - [One In A Billion](https://youtu.be/G_g8fW99NTA) · Wake Up, May'n!
+- [Onnaji Kimochi.](https://youtu.be/ZL5eV0VsXLY) · Kiyono Yasuno
+- [Samenai Mahou](https://youtu.be/CwOS8gkqyJY) · Nao Toyama
+
+### Revenger
+
+- [DownTimer](https://youtu.be/kqtJGuAsBnY) · RetBear
+- [un\_mute](https://youtu.be/iWTsDKLagvY) · Maaya Sakamoto
 
 ### Revolutionary Girl Utena
 
+- [Fiancé ni Naritai (Adolescence Mix)](https://youtu.be/311zjKSNIc8) · Mitsuhiro Oikawa
 - [Rondo-revolution](https://youtu.be/Y_0VKKoj-A0) · Masami Okui
+- [Toki ni Ai wa](https://youtu.be/sfCDycs57M4) · Masami Okui
 
 ### Revue Starlight
 
 - [Hoshi no Dialogue](https://youtu.be/aI0qBwdsbeU) · Starlight Kuku-gumi
+- [Watashi-tachi wa Mou Butai no Ue](https://youtu.be/CBaWQxBuxe0) · Starlight Kuku-gumi
+- [wi(l)d-screen baroque](https://youtu.be/ijZ0WrCPUbg) · Moeka Koizumi
 
 ### Rewrite
 
+- [Canoe](https://youtu.be/OTxf7WIMeyU) · Aoi Tada
 - [End of the World](https://youtu.be/iSi49zOUbuk) · Anri Kumaki
+- [Instincts](https://youtu.be/AO59Yb0wOyg) · Runa Mizutani (NanosizeMir)
 - [Itsuwaranai Kimi e](https://youtu.be/F6bi5fW6aAk) · yanaginagi
 - [Koibumi](https://youtu.be/AffNcVkRHpc) · yanaginagi
+- [Last Desire](https://youtu.be/btcFl6y8-jw) · Maon Kurosaki
 - [Philosophyz](https://youtu.be/vvb_BudGzJ8) · Runa Mizutani (NanosizeMir)
 - [Sasayaka na Hajimari](https://youtu.be/jU_neRPE_XU) · Runa Mizutani (NanosizeMir)
 - [Sunbright](https://youtu.be/a51gnzbZodo) · Ayaka Kitazawa
+- [Watari no Uta](https://youtu.be/cHrjDqEedD0) · Aoi Tada
 - [Word of Dawn](https://youtu.be/cocck6xLcRA) · Aoi Tada
 - [Yami no Kanata e](https://youtu.be/YQre47J09Aw) · Runa Mizutani (NanosizeMir)
 
@@ -5375,6 +7325,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Kanpeki ja Nai Watashi](https://youtu.be/Bi1RHPAdQ5A) · Ami Maeshima
 - [Saisaisaikoukyuu no Osewa Shite](https://youtu.be/DJciQowNW50) · angela
+
+### Riddle Story of Devil
+
+- [Concentration](https://youtu.be/7wIUAsKAbaY) · Manami Numakura
+- [Tenshi no Smile♥](https://youtu.be/mMvb9qfay6s) · Azumi Asakura
 
 ### Ride Your Wave
 
@@ -5406,9 +7361,36 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Dance in the Fake](https://youtu.be/5zDirMZuEvY) · Yoko Hikasa
 - [Secret Sky](https://youtu.be/eRWy0HXN3wA) · MICHI
 
+### Rokudo's Bad Girls
+
+- [ENDLESS LABYRINTH](https://youtu.be/EhT82y6C2K8) · EverdreaM
+- [Love Will Find A Way](https://youtu.be/7qmMq4ImUcU) · THE RAMPAGE
+
+### Roll Over and Die
+
+- [I need](https://youtu.be/ieQp7lxwmi0) · Yuki Tanaka
+- [Liberator](https://youtu.be/mfS7edE26mI) · PassCode
+
+### Romelia War Chronicle
+
+- [Akatsuki ni Naru](https://youtu.be/bgDd6CVEYkE) · Chogakusei
+
+### Romeo × Juliet
+
+- [Cyclone](https://youtu.be/RSo8borN3LM) · 12012
+
 ### Ron Kamonohashi's Forbidden Deductions
 
+- [Feedback o Narashite](https://youtu.be/IyDxYYYJidA) · HUMBREADERS
 - [Ikenai fool logic](https://youtu.be/qQxuLWiVSUk) · UNISON SQUARE GARDEN
+
+### Room Camp
+
+- [The Sunshower](https://youtu.be/7a03ysUTXXg) · Asaka
+
+### Rooster Fighter
+
+- [What's a Hero?](https://youtu.be/Jqw6EtfD3jY) · DARUMA Rollin'
 
 ### Rosario + Vampire
 
@@ -5420,6 +7402,12 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Rozen Maiden
 
 - [Kinjirareta Asobi](https://youtu.be/fVYLkQ3X21c) · ALI PROJECT
+
+### Rumbling Hearts
+
+- [Hoshizora no Waltz](https://youtu.be/y-FtDnHNFco) · Minami Kuribayashi
+- [Precious Memories](https://youtu.be/m2bUPAiEJbg) · Minami Kuribayashi
+- [Rumbling hearts](https://youtu.be/eMw2HAzvKEM) · Minami Kuribayashi
 
 ### Run with the Wind
 
@@ -5437,6 +7425,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [1/2](https://youtu.be/IDPIe-b7NFM) · Makoto Kawamoto
 - [1/3 no Junjou na Kanjou](https://youtu.be/tDs0W-wo8dI) · SIAM SHADE
+- [BURN](https://youtu.be/Hi-hDitGANc) · yama×WurtS
 - [HEART OF SWORD ~Yoake Mae~](https://youtu.be/OAousczRk0s) · T.M.Revolution
 - [Hiten](https://youtu.be/JmYEBPYAXIU) · Ayase×R-Shitei
 - [It's gonna rain!](https://youtu.be/0hyn4-o8_kM) · Bonnie Pink
@@ -5445,7 +7434,9 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Namida wa Shitteiru](https://youtu.be/p-1dpwsmMZw) · Mayo Suzukaze
 - [Rurou no Katashiro](https://youtu.be/qTtroZUbS6Y) · Masaki Suda×Tokyo Ska Paradise Orchestra
 - [Sobakasu](https://youtu.be/0DBkXcDU270) · Judy and Mary
+- [Suikou Setten](https://youtu.be/1_nAFi3FHMo) · NOMELON NOLEMON
 - [Tactics](https://youtu.be/4t_PYJolWIw) · THE YELLOW MONKEY
+- [Tada Hitotsu](https://youtu.be/6FI19e-h5Oc) · ZARAME
 - [the Fourth Avenue Cafe](https://youtu.be/h7iFEiy7-u0) · L'Arc~en~Ciel
 
 ### RWBY: Ice Queendom
@@ -5459,6 +7450,14 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Houkou](https://youtu.be/_zFOUBY1jK8) · Natsuki Hanae
 - [Kaze no Oto sae Kikoenai](https://youtu.be/TCtln32ZQXY) · JUNNA
+
+### Sacrificial Princess and The King of Beasts
+
+- [call your name](https://youtu.be/VynV-s-sgaw) · katagiri
+- [LOVE INFINITY](https://youtu.be/bQWlW6C9OOg) · Hinano
+- [Miles Away](https://youtu.be/dDYcNmHZTtA) · KOHTA YAMAMOTO feat. Ai Inoue
+- [ONLY](https://youtu.be/HXVNkGlfzrU) · GARNiDELiA
+- [Tsuitachi no Nie](https://youtu.be/gXatxumdLgU) · BIN
 
 ### Saekano: How to Raise a Boring Girlfriend
 
@@ -5486,9 +7485,16 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### Sailor Moon
 
+- [Gekkou](https://youtu.be/08TI0qw36mU) · Momoiro Clover Z
 - [HEART MOVING](https://youtu.be/P1FkD9FEWuI) · Misae Takamatsu (Sakura Sakura)
+- [Kaze mo Sora mo Kitto...](https://youtu.be/ZC0YoDPvw9E) · Alisa Mizuki
+- [MOON PRIDE](https://youtu.be/tcZ6m1KaYJc) · Momoiro Clover Z
 - [Moonlight Densetsu](https://youtu.be/obfP1lxjcXY) · DALI
+- [Otome no Policy](https://youtu.be/ChRj7FagQ8U) · Yoko Ishida
 - [Princess Moon](https://youtu.be/-F3Lf0fdBBc) · Ushio Hashimoto feat. Apple Pie
+- ["Rashiku" Ikimasho](https://youtu.be/zfM7jQBZnYY) · Meu
+- [Sailor Star Song](https://youtu.be/gouuowD8P0o) · Kae Hanazawa
+- [Tuxedo Mirage](https://youtu.be/xScQ5iaYRe0) · Kotono Mitsuishi, Aya Hisakawa, Michie Tomizawa, Emi Shinohara, Rica Fukami
 
 ### Saint Cecilia and Pastor Lawrence
 
@@ -5498,12 +7504,24 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Eien Blue](https://youtu.be/c9si0t2ktR8) · MAKE-UP
 
+### Saint Young Men
+
+- [Gag](https://youtu.be/1AVErqlUdpM) · Gen Hoshino
+
 ### Sakamoto Days
 
 - [Dandelion](https://youtu.be/Q5xuoiVvWUg) · go!go!vanillas
 - [Futsuu](https://youtu.be/fvCxEfjZB0Y) · Conton Candy
 - [Method](https://youtu.be/UEJsQAEPsmc) · Kroi
 - [Somebody help us](https://youtu.be/f9oTHp0GIQE) · Vaundy
+
+### Saki
+
+- [Glossy:MMM](https://youtu.be/aHSY7aMVehM) · Miyuki Hashimoto
+
+### Sakugan
+
+- [Shine](https://youtu.be/tH7JtoWh3d0) · MindaRyn
 
 ### Sakura Quest
 
@@ -5515,6 +7533,20 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Kiss(and)Love](https://youtu.be/92pavWBttD4) · SAKURA∗TRICK
 
+### Salaryman's Club
+
+- [Nisen Gohyaku Manbun no Ichi](https://youtu.be/wQ_F-CNy6IM) · Mafumafu
+- [The Warrior](https://youtu.be/BfAwJl0VI64) · Novelbright
+
+### Samurai 7
+
+- [Fuhen](https://youtu.be/z5vXILcMzHU) · Rin'
+- [UNLIMITED](https://youtu.be/QwpP1op-NN4) · Nanase Aikawa
+
+### Samurai Bride
+
+- [AI DO.](https://youtu.be/cRTAcyRou2s) · Miyuki Hashimoto
+
 ### Samurai Champloo
 
 - [Battlecry](https://youtu.be/pTrNdtFQbek) · Nujabes feat. Shing02
@@ -5523,6 +7555,19 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Shiki no Uta](https://youtu.be/UQbcyOxqDFw) · MINMI
 - [Who's Theme](https://youtu.be/2loY-oxBE64) · MINMI
 - [YOU](https://youtu.be/_VpSJvoQrXc) · tsutchie feat.KAZAMI
+
+### Samurai Flamenco
+
+- [Ai Ai Ai ni Utarete Bye Bye Bye](https://youtu.be/v5EDYj2OHm0) · FLOW
+- [JUST ONE LIFE](https://youtu.be/SYI6KFGCvJ0) · SPYAIR
+
+### Samurai Girls
+
+- [Last vision for last](https://youtu.be/GGzccmqZ3Ds) · Faylan
+
+### Samurai Harem
+
+- [Life and proud](https://youtu.be/7ttvYu04ja8) · Aki Misato
 
 ### Sanda
 
@@ -5540,11 +7585,16 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Sasaki and Miyano
 
 - [Mabataki](https://youtu.be/NTDmlBHCIxY) · Miracle Chimpanzee
+- [MARCH](https://youtu.be/pk_Gz__EqVg) · Miracle Chimpanzee
 
 ### Sasaki and Peeps
 
 - [Aimai Girl](https://youtu.be/c_FoFHUASBw) · Aguri Onishi
 - [FLY](https://youtu.be/E_VACjalIEc) · MADKID
+
+### Sasami-san@Ganbaranai
+
+- [Alteration](https://youtu.be/OCe0xV0r9fc) · ZAQ
 
 ### Saving 80,000 Gold in Another World for my Retirement
 
@@ -5560,6 +7610,13 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Hito toshite Jiku ga Bureteiru](https://youtu.be/K_ctPFhbRUo) · Kenji Ohtsuki to Zetsubou Shoujo-tachi
 - [Zessei Bijin](https://youtu.be/U3PxQwPUlTI) · Zetsubou Shoujo-tachi
 
+### Scarlet Nexus
+
+- [Fire](https://youtu.be/3epLSJeAIjg) · Yamato(.S)
+- [MACHINEGUN](https://youtu.be/sHOkdJq_RGY) · THE ORAL CIGARETTES
+- [Red Criminal](https://youtu.be/c70E2RcoS8M) · THE ORAL CIGARETTES
+- [Stranger](https://youtu.be/fGcQLofTLtg) · Ayumu Imazu
+
 ### School Days
 
 - [Ai no Kakera](https://youtu.be/CY7Pgl_uzYo) · Miyuki Hashimoto
@@ -5572,6 +7629,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### School Rumble
 
 - [Scramble](https://youtu.be/fKE4uRsBA2Y) · Yui Horie with UNSCANDAL
+
+### Schwarzes Marken
+
+- [Kanashimi ga Jidai o Kakeru](https://youtu.be/OwV9sFXw9Ss) · Zähre
+- [white forces](https://youtu.be/-cbJYzIDMLg) · fripSide
 
 ### Science Fell in Love, So I Tried to Prove It
 
@@ -5595,6 +7657,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Feel](https://youtu.be/OaQjDNoQV2E) · Hitsujibungaku
 - [mild days](https://youtu.be/Z9v1CMwUxRs) · Hitsujibungaku
 
+### See You Tomorrow at the Food Court
+
+- [Mikansei ni Matataite](https://youtu.be/yzilWwDXDhA) · Oisicle Melonpan
+
 ### Seirei Gensouki: Spirit Chronicles
 
 - [Auftakt](https://youtu.be/agf0646VYJM) · Aguri Onishi
@@ -5604,9 +7670,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### Seiren
 
+- [Akane-iro ni Kakushite](https://youtu.be/bb5XUFbQ_HI) · Ayane Sakura
 - [Futari Fuwarira](https://youtu.be/-2O1ky37gJM) · Juri Kimura
 - [Kimi no Hana](https://youtu.be/rEiMuSvcSMg) · Hanako Oku
 - [Koi no Theory](https://youtu.be/20m9wbu9XAQ) · Juri Kimura
+- [Shunkan Happening](https://youtu.be/FnJHLKP24Lo) · Ayane Sakura
 
 ### Seitokai Yakuindomo
 
@@ -5619,9 +7687,36 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Mirai Night](https://youtu.be/_mSZ5yfIEio) · Satomi Sato
 - [Sakura no Sora](https://youtu.be/IHO7qxqSjGI) · Suginami Jidou Gasshou-dan
 
+### Sekai Ichi Hatsukoi: The World's Greatest First Love
+
+- [Aikotoba](https://youtu.be/NHuuOV2kNQQ) · Sakura Merry-Men
+- [Ashita, Boku wa Kimi ni Ai ni Iku.](https://youtu.be/SD6wv9iGQLo) · Wakaba
+- [Sekai de Ichiban Koishiteru](https://youtu.be/VKARNy6yD7c) · Shuhei Kita
+- [Sekai no Hate ni Kimi ga Itemo](https://youtu.be/KB1oL9CmoB4) · Shuhei Kita
+
 ### Selector Infected WIXOSS
 
 - [killy killy JOKER](https://youtu.be/W6I1xm49Lpw) · Kanon Wakeshima
+
+### Sengoku Basara: Samurai Kings
+
+- [Break & Peace](https://youtu.be/TdGS0nSOJiA) · Dustz
+- [JAP](https://youtu.be/2zFCyznYYXg) · abingdon boys school
+
+### Sengoku Youko
+
+- [HIBANA](https://youtu.be/qURtUxyX4tg) · MindaRyn
+- [Yuuyami no Uta](https://youtu.be/hEeiV5CBhUU) · KEIKO
+
+### Senki Zesshou Symphogear G
+
+- [Kyoushitsu Monochrome](https://youtu.be/u1vmOEEU9fw) · Ayahi Takagaki
+- [Next Destination](https://youtu.be/7OiVAmPhvoc) · Ayahi Takagaki
+- [Vitalization](https://youtu.be/zSCfVxxko8s) · Nana Mizuki
+
+### Senran Kagura: Ninja Flash!
+
+- [Break your world](https://youtu.be/SfrJuAgAPrI) · Sayaka Sasaki
 
 ### Senryu Girl
 
@@ -5631,6 +7726,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Sentenced to Be a Hero
 
 - [Kill the Noise](https://youtu.be/1hG6iebBjFM) · SPYAIR
+
+### Senyuu.
+
+- [Believe ~Eien no Link~](https://youtu.be/tQkB2LGr0TM) · JAM Project
+- [THE MONSTERS](https://youtu.be/3IKpKlMmZIc) · JAM Project
 
 ### Seraph of the End: Battle in Nagoya
 
@@ -5645,6 +7745,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Serial Experiments Lain
 
 - [DUVET](https://youtu.be/o7fgFaXKVa0) · BOA
+- [Tooi Sakebi](https://youtu.be/DuMjm5Vk5gw) · Reichi "CHABO" Nakaido
 
 ### Servamp
 
@@ -5726,6 +7827,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [RISE](https://youtu.be/e1e__KhL_hI) · MADKID
 
+### Shigofumi: Letters from the Departed
+
+- [Kotodama](https://youtu.be/ZZ7FzzmIDMo) · ALI PROJECT
+
 ### Shiki
 
 - [Calendula Requiem](https://youtu.be/uyqy2yPiIzU) · kanon×kanon
@@ -5747,6 +7852,12 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Hikari](https://youtu.be/Gyl8w-6dDx8) · HUMBREADERS
 
+### Shironeko Project Zero Chronicle
+
+- [Libra](https://youtu.be/leaWUxPW1n8) · Takanori Nishikawa+ASCA
+- [through the dark](https://youtu.be/5QaCY8Sp4TQ) · Rei Yasuda
+- [Yasashiki Yami no Uta](https://youtu.be/CKL1zYP71tA) · Yui Horie
+
 ### Shomin Sample
 
 - [Ichizu Recipe](https://youtu.be/2sUU-sUVGv8) · Idol College
@@ -5754,20 +7865,32 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### SHOSHIMIN: How to Become Ordinary
 
+- [Kaseijin](https://youtu.be/quPNXk6Iuws) · Yorushika
+- [SugaRiddle](https://youtu.be/zgUXBA57t0c) · yanaginagi
 - [Sweet Memory](https://youtu.be/SdHLJGjTNR0) · Eve
 
 ### Shouwa Genroku Rakugo Shinjuu
 
 - [Usurahi Shinjuu](https://youtu.be/0qymtn27PoM) · Megumi Hayashibara
 
+### Show Me Your Panties While You Give Me That Disgusted Look!
+
+- [NEXT STAGE](https://youtu.be/5kWXFNgkV34) · Akari Tsuda
+
 ### Shuffle!
 
 - [innocence](https://youtu.be/xGYwg9toTXw) · Miyuki Hashimoto
+
+### Shy
+
+- [Shiny Girl](https://youtu.be/sdxvtx8T1Ew) · MindaRyn
 
 ### Silver Spoon
 
 - [Hello Especially](https://youtu.be/tHsXq-itUsI) · SUKIMASWITCH
 - [kiss you](https://youtu.be/H2cbmtLHtM0) · miwa
+- [LIFE](https://youtu.be/LKiy7BlfEk8) · Fujifabric
+- [Oto no Naru Hou e→](https://youtu.be/QlIUHMLSVkw) · Goose house
 
 ### Sing "Yesterday" For Me
 
@@ -5799,6 +7922,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Hanauta to Mawarimichi](https://youtu.be/UkTyewofboI) · Rikako Aida
 - [Mellow](https://youtu.be/4edSa-OFjGU) · Keina Suda
 
+### Skip Beat!
+
+- [Eien](https://youtu.be/uXrm5qJRm0U) · Yusaku Kiyama
+
 ### Skull-face Bookseller Honda-san
 
 - [Book-end, Happy-end](https://youtu.be/B4ZFmYVUDGU) · TECHNOBOYS PULCRAFT GREEN-FUND feat. Hiroshi Takano
@@ -5810,11 +7937,24 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### Slam Dunk
 
+- [Anata dake Mitsumeteru](https://youtu.be/d9eudCNJv1E) · Maki Ohguro
 - [Dai Zero Kan](https://youtu.be/-eUYBNIntTI) · 10-FEET
 
 ### Sleepy Princess in the Demon Castle
 
 - [Gimmme!](https://youtu.be/Yul78MVocq8) · ORESAMA
+
+### Slow Loop
+
+- [Shuwa Shuwa](https://youtu.be/vNiJQS9c_88) · Three∞Loop
+- [Yajirushi→](https://youtu.be/8e7QKBn3zEk) · Poka Poka Ion
+- [Yuru Yurariru](https://youtu.be/TxPXvTj6hRY) · Three∞Loop
+
+### Slow Start
+
+- [Kaze no Koe o Kikinagara](https://youtu.be/DYD-V8-CLww) · Sangatsu no Phantasia
+- [ne! ne! ne!](https://youtu.be/qaYcDB9YblY) · STARTails☆
+- [Yuuyake to Issho ni](https://youtu.be/NFjaQvcjy5k) · STARTails☆
 
 ### Smile Down the Runway
 
@@ -5834,6 +7974,17 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### So I'm a Spider, So What?
 
 - [Bursty Greedy Spider](https://youtu.be/6jqpBoNKz6Q) · Konomi Suzuki
+- [keep weaving your spider way](https://youtu.be/M1ebseO-xvA) · Riko Azuna
+
+### So What's Wrong with Getting Reborn as a Goblin?
+
+- [Chiisana Bokura](https://youtu.be/EAe-SsmPM8A) · AHUB
+
+### Solo Camping for Two
+
+- [Akari wa Tooku](https://youtu.be/iKsCbJhBjJI) · Skirt
+- [Futari Camp](https://youtu.be/mGsf9W28gCM) · Masayoshi Oishi feat.SPECIAL OTHERS
+- [Futari de Iyouka](https://youtu.be/NKXgbJcbyqw) · HOKUTO
 
 ### Solo Leveling
 
@@ -5846,6 +7997,14 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Arigatou wa Kocchi no Kotoba](https://youtu.be/GQ6Btmz7SeA) · Naotaro Moriyama
 - [Kokoro Somali](https://youtu.be/mS7F5deVVx0) · Inori Minase
+
+### Someone's Gaze
+
+- [Sore de Ii yo](https://youtu.be/AfC8NN1QIBA) · Kazusa
+
+### Sonic X
+
+- [Hikaru Michi](https://youtu.be/pFGkz4EwsKg) · Aya Hiroshige
 
 ### Sonny Boy
 
@@ -5865,7 +8024,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### Sound! Euphonium
 
+- [Blast!](https://youtu.be/vuTVGV92yLI) · TRUE
 - [DREAM SOLISTER](https://youtu.be/tnAmGvb_eUM) · TRUE
+- [Neiro no Kanata](https://youtu.be/DPwoVnxqM7M) · Kitauji Quartet
+- [ReCoda](https://youtu.be/MWSkfgc2v6M) · TRUE
 - [Soundscape](https://youtu.be/Vq-Fx1XcbLE) · TRUE
 - [Tutti!](https://youtu.be/3Fv9q5uDEDE) · Kitauji Quartet
 - [Vivace!](https://youtu.be/TsmnaZ3VZK0) · Kitauji Quartet
@@ -5940,6 +8102,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### Squid Girl
 
+- [HIGH POWERED](https://youtu.be/rVeY9FwzKZw) · Sphere
 - [Metamerism](https://youtu.be/fSw8TerPvos) · Kanae Ito
 
 ### SSSS.DYNAZENON
@@ -5951,6 +8114,30 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [UNION](https://youtu.be/CUCh9TqLUso) · OxT
 - [youthful beautiful](https://youtu.be/R9sCQhbjieI) · Maaya Uchida
+
+### Star Blazers: Space Battleship Yamato 2199
+
+- [Ai no Hoshi](https://youtu.be/Q3gR9eL3twA) · Nana Mizuki
+- [Aikotoba](https://youtu.be/r-iMTdtsuWA) · Mika Nakashima
+- [Best of my Love](https://youtu.be/yTBURtYtdk0) · Rei Yasuda
+- [Distance](https://youtu.be/NCRKZhKtOgw) · JUJU
+- [Fight For Liberty](https://youtu.be/dBElJTEiH80) · UVERworld
+- [Hoshi ga Towa o Terashiteru](https://youtu.be/dwTeiCSdUjU) · Aira Yuuki
+- [R.I.P ~Tomo yo Shizuka ni Nemure~](https://youtu.be/FU5mXkoW3Nk) · JAM Project
+- [Uchuu Senkan Yamato](https://youtu.be/lCQ392MwsYo) · Project Yamato 2199
+- [Utsukushii Hoshi o Shiru Mono yo](https://youtu.be/pqpnWNMQ954) · Aki Misato
+- [Yousorou ~Hoshi no Umi o Koete~](https://youtu.be/OLK3UEQjFOo) · Hironobu Kageyama
+
+### Star Driver
+
+- [Cross Over](https://youtu.be/uogQ3yYIFFs) · 9nine
+- [GRAVITY Ø](https://youtu.be/Y7X-2Zxii8E) · Aqua Timez
+- [Pride](https://youtu.be/Z1mRpWSx-74) · SCANDAL
+- [SHINING☆STAR](https://youtu.be/G_0EYoFa0sI) · 9nine
+
+### Stardust Telepath
+
+- [Ten to Sen](https://youtu.be/HyZxnbtWwHw) · Miku Ito
 
 ### Stars Align
 
@@ -5980,9 +8167,19 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Skyclad no Kansokusha](https://youtu.be/k2LDC0sTsEQ) · Kanako Ito
 - [World-Line](https://youtu.be/vRK8eVS-KDw) · Asami Imai
 
+### Strawberry Panic!
+
+- [Kuchibiru Daydream](https://youtu.be/NRra3Q9P6iU) · Aki Misato
+- [Shoujo Meiro de Tsukamaete](https://youtu.be/1lDAYGU0K2s) · Aki Misato
+
+### Stray Cats Overrun!
+
+- [GO! Grand Braver!](https://youtu.be/HvhleV4lQjo) · Yoshiki Fukuyama
+
 ### Strike the Blood
 
 - [Fight 4 Real](https://youtu.be/bk6GlYshgmw) · ALTIMA
+- [LOVE STOIC](https://youtu.be/xvkkQfb1qTQ) · Risa Taneda
 - [signal](https://youtu.be/WNg3mK0-tN0) · Kanon Wakeshima
 - [Strike the Blood](https://youtu.be/P0fS2GyRaJQ) · KISIDA KYODAN & THE AKEBOSI ROCKETS
 
@@ -5994,12 +8191,20 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Mousou☆Fetish! ~Sasuga!! Chizuru ver.~](https://youtu.be/RVLvV0-j-5I) · Hekiyou Gakuen Seitokai
 - [Treasure](https://youtu.be/Klxz9U5niCc) · Hekiyou Gakuen Seitokai
+- [Zettai Kaichou Sengen?](https://youtu.be/ljyusmfEPZs) · Mariko Honda
+
+### Studio Apartment, Good Lighting, Angel Included
+
+- [Kimi-iro no Kiseki](https://youtu.be/byqcPr95LyM) · Yui Ogura
+- [Sunny Canvas](https://youtu.be/B2QC1QxWdes) · SoundOrion
 
 ### Sugar Apple Fairy Tale
 
+- [door](https://youtu.be/10B33rDGvv4) · Nao Toyama
 - [I Will Go On](https://youtu.be/_9YAZU_yF3M) · Sumire Morohoshi
 - [Kanaeru](https://youtu.be/qXiA5SRhBfo) · Sumire Morohoshi
 - [Musical](https://youtu.be/IR3RvR9d3q4) · Minori Suzuki
+- [Surprise](https://youtu.be/OV-lUVfQ3QI) · Rei Nakashima
 
 ### Suicide Squad Isekai
 
@@ -6059,9 +8264,14 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Suzume](https://youtu.be/9LW9DpmhrPE) · RADWIMPS feat. Toaka
 - [SWEET MEMORIES (Re-Mix Version)](https://youtu.be/O5QpdAfNlCw) · Seiko Matsuda
 
+### Sweet Blue Flowers
+
+- [Aoi Hana](https://youtu.be/6Se5r5DCKrQ) · kukikodan
+
 ### Sweet Reincarnation
 
 - [Brand new day](https://youtu.be/z5yIOHAWFU4) · sana (sajou no hana)
+- [Fuumi Zekka](https://youtu.be/Mx2zJRoNj4Y) · YuNi
 
 ### Sweetness & Lightning
 
@@ -6086,6 +8296,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Niji no Kanata ni](https://youtu.be/GICwp59Hags) · ReoNa
 - [Niji no Oto](https://youtu.be/us70EBXslAM) · Eir Aoi
 - [No More Time Machine](https://youtu.be/LvKSkwk4DoA) · LiSA
+- [Oh UnHappy Day](https://youtu.be/UcSmMQkenFA) · ReoNa
 - [Overclock](https://youtu.be/Uk6MjucYxcI) · Tomori Kusunoki
 - [Overfly](https://youtu.be/Wm85WWsyOo0) · Luna Haruna
 - [RESISTER](https://youtu.be/_Zo87EDFGyw) · ASCA
@@ -6097,6 +8308,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [smile for you](https://youtu.be/wFjPOOYTFnI) · Sayaka Kanda
 - [Startear](https://youtu.be/apihZDgqkIQ) · Luna Haruna
 - [To see the future](https://youtu.be/IqfDmoNDvDY) · Tomori Kusunoki
+- [Toxic](https://youtu.be/pBQwIQqfw4M) · ReoNa
 - [Ubiquitous dB](https://youtu.be/ozx4R6usDbw) · Sayaka Kanda
 - [unlasting](https://youtu.be/z9N_5CcYAio) · LiSA
 - [Yuke](https://youtu.be/r2t7T-i5COA) · LiSA
@@ -6112,6 +8324,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Gyakkou no Flügel](https://youtu.be/ARnlcCWTjYI) · Zwei Wing
 - [Synchrogazer](https://youtu.be/pJzNzllwNUI) · Nana Mizuki
+
+### Synduality: Noir
+
+- [Eureka](https://youtu.be/EyEPrLVFC4Q) · ARCANA PROJECT
+- [RAYTRACER](https://youtu.be/lensyVdPsoc) · STEREO DIVE FOUNDATION
 
 ## T
 
@@ -6144,18 +8361,28 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Bakemono to Yobarete](https://youtu.be/-NzNM5FmNDU) · Chiai Fujikawa
 - [Broken Sky](https://youtu.be/6SCoDx0D46M) · Miyu Tomita
 
+### Tales of the Abyss
+
+- [Bouken Suisei](https://youtu.be/amMOz7I65F0) · Kurumi Enomoto
+- [Karma](https://youtu.be/CTPAQIUs_vk) · BUMP OF CHICKEN
+
 ### Tales of Wedding Rings
 
+- [any if](https://youtu.be/CWC-bnuy6zE) · Akari Kito
+- [Daybreak](https://youtu.be/S9vkGp5t6fE) · Sizuk feat. AYAME
 - [Kokoro no Naka](https://youtu.be/xJvuwbdLqfQ) · AliA
 - [Lover's Eye](https://youtu.be/FByQQiWTYwA) · Sizuk feat. AYAME(from AliA)
 
 ### Tales of Zestiria the X
 
 - [calling](https://youtu.be/x9aw_p4nLPg) · fhána
+- [illuminate](https://youtu.be/IKoK0pejVjM) · Minami
+- [INNOSENSE](https://youtu.be/uebkK45WOkI) · FLOW
 - [Kaze no Uta](https://youtu.be/phjJEQp0678) · FLOW
 
 ### Tamako Love Story
 
+- [Koi no Uta](https://youtu.be/NyLCaQQKJeo) · Aya Suzaki
 - [Principle](https://youtu.be/RkeP25WRe00) · Aya Suzaki
 
 ### Tamon's B-Side
@@ -6166,19 +8393,47 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [RAIN](https://youtu.be/rwC4f83gnNA) · F/ACE
 - [Sweet Magic](https://youtu.be/H6L4hKqDcME) · F/ACE
 
+### Tatami Time Machine Blues
+
+- [Demachiyanagi Parallel Universe](https://youtu.be/JaT8nhcKzgU) · ASIAN KUNG-FU GENERATION
+- [Time Machine Blues](https://youtu.be/aDAJI6jJxh0) · Chloe Yhun/Phil Matthews
+
 ### Tatsuki Fujimoto 17-26
 
 - [H.O.B.A](https://youtu.be/CkTor_rWcDw) · Yuqi from UQiYO
+
+### Tearmoon Empire
+
+- [Queen of the Night](https://youtu.be/40MgVpxpewU) · KanoeRana
 
 ### Teasing Master Takagi-san
 
 - [Ai Uta](https://youtu.be/5LLu-WKm74I) · Rie Takahashi
 - [AM11:00](https://youtu.be/YHDS1D-Xz7Y) · Rie Takahashi
+- [Hajimari no Natsu](https://youtu.be/xEm1FO-_isY) · Yuiko Ohara
+- [Hamabou no Hana](https://youtu.be/MGO1VzUmI4E) · Yuiko Ohara
 - [Jitensha](https://youtu.be/qpPFZ9_DILw) · Rie Takahashi
+- [Massugu](https://youtu.be/ZP-80OpWk1Y) · Yuiko Ohara
+
+### Tegami Bachi Letter Bee
+
+- [Hajimari no Hi](https://youtu.be/fV-Lx1v5u1M) · Shikao Suga
+- [Hatenaki Michi](https://youtu.be/XXkfevUkZLg) · HIMEKA
+- [Hikari no Kioku](https://youtu.be/xzY9_iieisM) · Angelo
+- [Love Letter no Kawari ni Kono Uta o.](https://youtu.be/tvqO7_bxODk) · Seira
+
+### Tekkonkinkreet
+
+- [Aru Machi no Gunjou](https://youtu.be/4wqGormcLWw) · ASIAN KUNG-FU GENERATION
 
 ### Tenchi Muyo! War on Geminar
 
 - [Follow Me](https://youtu.be/wmrnnrdDPbk) · Seira Kagami feat.Sound Around
+
+### Tenjho Tenge
+
+- [Aishitene♥Motto](https://youtu.be/KgII_1pJFLk) · Aiko Kayo
+- [Bomb A Head! V](https://youtu.be/bhrVI4L5zYE) · m.c.A・T
 
 ### TenPuru: No One Can Live on Loneliness
 
@@ -6220,6 +8475,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Reimei](https://youtu.be/h6nOxxbTZUw) · TRUE
 - [Reincarnate](https://youtu.be/eWYRcLLDDzY) · Takuma Terashima
 - [Renacer Serenade](https://youtu.be/0d2rhw8kZso) · Momoiro Clover Z
+- [Renai No](https://youtu.be/b8aDpUn0QYs) · ARCANA PROJECT
 - [Soukoku](https://youtu.be/NOMgkpQQhgE) · Saori Onishi
 - [SPARKLES](https://youtu.be/sHo-J89nmAM) · STEREO DIVE FOUNDATION
 - [STORYSEEKER](https://youtu.be/uN-9Iy_WntY) · STEREO DIVE FOUNDATION
@@ -6245,6 +8501,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### The Ambition of Oda Nobuna
 
 - [Hikari](https://youtu.be/cSZToc5medQ) · Makino Mizuta
+- [Link](https://youtu.be/U9rRXJRCgCg) · Aimi
 
 ### The Ancient Magus' Bride
 
@@ -6259,8 +8516,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### The Angel Next Door Spoils Me Rotten
 
+- [Chiisana Koi no Uta](https://youtu.be/lBxOXJmIZTo) · Manaka Iwami
 - [Gift](https://youtu.be/gdcP-s7zXio) · Masayoshi Oishi
 - [Heavy Rotation](https://youtu.be/BjBIYXkOXQA) · Manaka Iwami & Haruka Shiraishi feat. Taito Ban, Taku Yashiro, Kensho Ono
+- [Kimi ni Todoke](https://youtu.be/3a3iAC2nuYo) · Manaka Iwami
 - [Kimi wa Koibito](https://youtu.be/z-dms3ZsLwY) · Masayoshi Oishi
 
 ### The Anthem of the Heart
@@ -6308,6 +8567,16 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [EVOLVE](https://youtu.be/gytjgKYlxRI) · Shouta Aoi
 
+### The Beast Claw
+
+- [Auvers Blue](https://youtu.be/grzSoeW_zp4) · Katteni-Shiyagare
+
+### The Beast Player Erin
+
+- [Kitto Tsutaete](https://youtu.be/4-drxlZBlik) · Takako Matsu
+- [Shizuku](https://youtu.be/8B8hinx3voA) · Chitose Hajime
+- [Shizuku](https://youtu.be/DhFE9-uHczA) · SUKIMASWITCH
+
 ### The Beginning After The End
 
 - [Futatsu no Michi](https://youtu.be/bKWE8xYrTig) · 22/7
@@ -6326,8 +8595,14 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### The Café Terrace and Its Goddesses
 
+- [Charge!](https://youtu.be/wOQ2fQI1OD8) · Hikari Codama
 - [Dramatic](https://youtu.be/h223PjEcbDE) · satomiki
+- [Nacchatta!](https://youtu.be/rSH50PNNMUI) · Aglio Olio e Peperoncino
 - [Unmei Kyoudoutai!](https://youtu.be/NziDfDYTEJA) · Neriame
+
+### The Case Files of Jeweler Richard
+
+- [Only for you](https://youtu.be/jBZE87A3iWw) · Da-iCE
 
 ### The Case Study of Vanitas
 
@@ -6336,9 +8611,29 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Sora to Utsuro](https://youtu.be/_058b3pqzjI) · Sasanomaly
 - [Your Name](https://youtu.be/IewxynZA6Qo) · Little Glee Monster
 
+### The Cat and the Dragon
+
+- [Tadaima no Basho](https://youtu.be/7ULW8OsCpmc) · shallm
+
 ### The Cat Returns
 
 - [Kaze ni Naru](https://youtu.be/eQj3uvNP4Ew) · Ayano Tsuji
+
+### The Catcher in the Ballpark!
+
+- [Akiramerarenai no sa](https://youtu.be/mE6V9y0ybD4) · GENIC
+- [Ballpark de Shake! Don't Shake!](https://youtu.be/RNE4-vf0l2U) · Fairouz Ai, Ikumi Hasegawa, Maaya Uchida, Mayu Sagara, Momoko Seto
+- [Convert](https://youtu.be/43s_r3d6SAY) · Seiya Matsumuro
+- [Hurray!!](https://youtu.be/7uEjKTTv0uY) · GENIC
+
+### The Classroom of a Black Cat and a Witch
+
+- [Tune Up☆](https://youtu.be/JFrljosA8wo) · Spira Spica
+- [Twilight Magic](https://youtu.be/bLQUG9_-X2o) · Shoko Nakagawa
+
+### The Cold Sato-san is Only Sweet to Me
+
+- [Sugar Salt](https://youtu.be/3MN3RLYtftg) · Masayoshi Oishi
 
 ### The Comic Artist and His Assistants
 
@@ -6352,10 +8647,23 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### The Dangers in My Heart
 
+- [Akane](https://youtu.be/wyz1uyeRvBg) · Yorushika
 - [Boku wa...](https://youtu.be/ipiQ0lpayoo) · Atarayo
+- [Haru to Nari](https://youtu.be/vuTM8OyZMIU) · Atarayo
+- [Kamisama no Byoushin o Kowashita](https://youtu.be/2stNcoH0ry0) · Kohana Lam
 - [Koishiteru Jibun Sura Aiserunda](https://youtu.be/TXdKMcu8M5g) · Kohana Lam
 - [Shayou](https://youtu.be/hcb_QNndmsc) · Yorushika
 - [Suu Sentimental](https://youtu.be/-RWFLeeSOxY) · Kohana Lam
+
+### The Dark History of the Reincarnated Villainess
+
+- [Black Flame](https://youtu.be/kBybWq7geoA) · KID PHENOMENON
+- [Regene](https://youtu.be/_Bmbo2oyStM) · Zerofrom
+
+### The Darwin Incident
+
+- [Make Me Wonder](https://youtu.be/v6y7Z0F1h5g) · Official HIGE DANdism
+- [Turn It Up](https://youtu.be/l3V7zTRD228) · Ako
 
 ### The Dawn of the Witch
 
@@ -6371,7 +8679,17 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### The Demon Girl Next Door
 
 - [Machikado Tangent](https://youtu.be/4koCpY4iYhI) · shami momo
+- [Tokimeki Rendezvous](https://youtu.be/lmyDgLkbznw) · shami momo
+- [Yoikagen Tetragon](https://youtu.be/oL2gDDjkCb4) · Kouro Machikado
 - [Yoimachi Cantare](https://youtu.be/vTDSUOlLhwg) · Kouro Machikado
+
+### The Demon King's Daughter Is Too Kind!!
+
+- [We Can Do!!](https://youtu.be/uAsa-E11Ubk) · Kaori Ishihara
+
+### The Demon Prince of Momochi House
+
+- [Aiyue](https://youtu.be/BkNW_uo9K80) · Muto
 
 ### The Demon Sword Master of Excalibur Academy
 
@@ -6397,6 +8715,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Yasashii Boukyaku](https://youtu.be/57HsXTjPUko) · Minori Chihara
 
+### The Disappearance of Nagato Yuki-chan
+
+- [Arigatou, Daisuki](https://youtu.be/XgfcxOC68yk) · Minori Chihara
+- [Fure Fure Mirai](https://youtu.be/bZQtwou2ol0) · Kitakou Bungei-bu Joshikai
+
 ### The Disastrous Life of Saiki K.
 
 - [Ψ desu I LIKE YOU](https://youtu.be/jGwi0JplgDk) · Dempagumi.inc
@@ -6416,6 +8739,8 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### The Duke of Death and His Maid
 
+- [Cinematic Parade](https://youtu.be/lOcT2p4QGBE) · nasuo☆
+- [Hoshikuzu Requiem](https://youtu.be/SMZoh2cMZqI) · nasuo☆
 - [Nocturne](https://youtu.be/jmFs-Xdkps8) · Ayumi Mano
 
 ### The Dungeon of Black Company
@@ -6437,6 +8762,9 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### The Elusive Samurai
 
 - [Kamakura STYLE](https://youtu.be/t0vHZMtFw8Q) · BotchiBoromaru
+- [Onigoto](https://youtu.be/n_nUjc1wiew) · Kento Nakajima
+- [Plan A](https://youtu.be/k2fOCQEHpVA) · DISH//
+- [Romantic ga Hoshii Nara](https://youtu.be/NtzVxlPubcs) · BotchiBoromaru feat. Nao Kosaka, Yoko Shogenji, Kaho Fujishima (Hinatazaka46)
 
 ### The Eminence in Shadow
 
@@ -6444,6 +8772,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Everything is Changing](https://youtu.be/8SYZODsEEwg) · Mayu Maeshima
 - [grayscale dominator](https://youtu.be/Or2djDhg1jk) · OxT
 - [HIGHEST](https://youtu.be/T9MLjIsfUOU) · OxT
+
+### The Empire of Corpses
+
+- [Door](https://youtu.be/8NmmTZ0autw) · EGOIST
 
 ### The Executioner and Her Way of Life
 
@@ -6454,6 +8786,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Awake](https://youtu.be/_IMGP2GzfYE) · SPYAIR
 - [Contemporary Dance](https://youtu.be/9aQPAEo_iUI) · PompadollS
+- [Lv.1 Shokugyou: Ningen](https://youtu.be/hfS-eGNmHLY) · ReoNa
 - [Rewrite the Answer](https://youtu.be/50C6XFeSIBg) · Tokoyami Towa
 
 ### The Fable
@@ -6462,12 +8795,21 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Odd Numbers](https://youtu.be/vKEiRzrIJL0) · Umeda Cypher
 - [Professionalism](https://youtu.be/_a0MbGLPLD0) · ALI feat. Hannya
 
+### The Family Circumstances of the Irregular Witch
+
+- [Sugar Doughnuts](https://youtu.be/UXcgkC9FSvY) · Nana Mizuki
+- [Welcome!](https://youtu.be/72lerbiMCLg) · angela
+
 ### The Faraway Paladin
 
 - [Inochibi](https://youtu.be/jU45tiyUBw0) · yanaginagi
 - [Puzzle](https://youtu.be/6SsIVOZ7gLI) · KOTOKO
 - [Shirushibi](https://youtu.be/kOR-8Dyxd5s) · yanaginagi
 - [The Sacred Torch](https://youtu.be/XXMsN7_7cuA) · H-el-ical//
+
+### The First Slam Dunk
+
+- [LOVE ROCKETS](https://youtu.be/0lacdwPbX9E) · The Birthday
 
 ### The Foolish Angel Dances with the Devil
 
@@ -6477,6 +8819,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### The Fragrant Flower Blooms With Dignity
 
 - [Hare no Hi ni](https://youtu.be/CFZKYvBVTmQ) · Reira Ushio
+
+### The Frontier Lord Begins with Zero Subjects
+
+- [Hoshi Furu Yoru no Yakusoku](https://youtu.be/ecCUqYBvMtA) · KAYA
+- [Wonder](https://youtu.be/0kJUkcFR--Q) · CROWN HEAD
 
 ### The Fruit of Evolution 2: Before I Knew It, My Life Had It Made
 
@@ -6524,14 +8871,29 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Hitori to Kimi to](https://youtu.be/ZSDnbvd7HsA) · Yoshino Nanjo
 - [LEVEL](https://youtu.be/LbvsV5jp-RE) · yanaginagi×THE SIXTH LIE
 
+### The Ghost in the Shell
+
+- [Blue](https://youtu.be/Yt7ZGcfJIL0) · MILLENNIUM PARADE
+- [GO GHOST](https://youtu.be/KcDvGQXYSyI) · King Gnu
+
+### The Girl from the Other Side: Siúil, a Rún
+
+- [Touch of Hope](https://youtu.be/pw1FAC9Bozo) · Yui Makino
+
 ### The Girl I Like Forgot Her Glasses
 
+- [Megane Go Round](https://youtu.be/6OODTDD5-lk) · Masayoshi ga Megane o Wasureta
 - [NAME](https://youtu.be/5-SBalhMAJA) · Tsuzuri
 
 ### The God of High School
 
 - [Contradiction](https://youtu.be/YMYxb_7m6o4) · KSUKE feat. Tyler Carter
 - [WIN](https://youtu.be/rSHbV5010kw) · CIX
+
+### The Gorilla God's Go-To Girl
+
+- [Illuminate](https://youtu.be/uKqH5gdVYFc) · Shugo Nakamura
+- [Serendipity](https://youtu.be/CHyHWT5tVI0) · Megumi Ogata
 
 ### The Great Cleric
 
@@ -6560,17 +8922,27 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Only](https://youtu.be/lqaxSnq8uJ0) · Sizuk feat. Kotoha
 - [Saikyou? Saikou! Brave My Heart](https://youtu.be/opxOCOhF6ek) · Hina Tachibana
 
+### The Heike Story
+
+- [Hikaru Toki](https://youtu.be/K9L9vJ0gEfY) · Hitsujibungaku
+
 ### The Heroic Legend of Arslan
 
+- [blaze](https://youtu.be/zwuO-acKYe4) · Kalafina
 - [Boku no Kotoba de wa Nai Kore wa Boku-tachi no Kotoba](https://youtu.be/cv0PUmi36DE) · UVERworld
 - [Lapis Lazuli](https://youtu.be/0MACMIRwtpM) · Eir Aoi
 - [One Light](https://youtu.be/JQslllt_428) · Kalafina
+- [Tsubasa](https://youtu.be/rsSq5BKOJBM) · Eir Aoi
 - [Uzu to Uzu](https://youtu.be/0OmteKsPdak) · NICO Touches the Walls
 
 ### The Hidden Dungeon Only I Can Enter
 
 - [Nemophila](https://youtu.be/btZuFGBE-0Q) · Coalamode.
 - [Pyramid Daigyakuten](https://youtu.be/xjy5YkTkNHs) · Spira Spica
+
+### The Holy Grail of Eris
+
+- [Happy Ever After](https://youtu.be/LYCw7KbKmgs) · Reina Washio feat. YU-KA
 
 ### The Honor at Magic High School
 
@@ -6584,6 +8956,8 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### The Iceblade Sorcerer Shall Rule the World
 
+- [COMPRESSION :\[](https://youtu.be/QdYsaWZ8IMk) · Maaya Uchida
+- [Diamond Dust](https://youtu.be/WkUZzlmsBRo) · Sizuk feat. AYAME
 - [Dystopia](https://youtu.be/MLoCLzjdQQo) · Sizuk feat. AYAME(from AliA)
 - [Loud Hailer](https://youtu.be/TfORCxzVhUc) · Maaya Uchida
 
@@ -6602,12 +8976,22 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Sora](https://youtu.be/HNCdUstR9Fg) · Juri Takita
 - [START!!](https://youtu.be/ZL39Sy3jiQo) · Eriko Nakamura
 
+### The Insipid Prince's Furtive Grab for the Throne
+
+- [Script](https://youtu.be/-tB-xz7HeEQ) · BUDDiiS
+
+### The Invisible Man and His Soon-to-Be Wife
+
+- [Ding-dong](https://youtu.be/uaxTBwpWTKM) · Mao Abe
+- [Hoshi Megane](https://youtu.be/lZh--Mt8TwE) · Kaori Ishihara
+
 ### The Irregular at Magic High School
 
 - [grilletto](https://youtu.be/T7Y1xGI6ncs) · GARNiDELiA
 - [Howling](https://youtu.be/XS8_e29Jjl8) · ASCA
 - [Millenario](https://youtu.be/S6kCnQ88Go4) · ELISA
 - [Mirror](https://youtu.be/djTwko5rWck) · Rei Yasuda
+- [Ripe Aster](https://youtu.be/TeynEC1Q2o4) · Kairi Yagi
 - [Rising Hope](https://youtu.be/wqmn8LewOew) · LiSA
 - [Shion no Hanataba o](https://youtu.be/HmzYTUzygc8) · ASCA
 - [Shouted Serenade](https://youtu.be/I3NYC9xvkyA) · LiSA
@@ -6637,6 +9021,13 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Hoshi no Utsuwa](https://youtu.be/JPiQQ6Ks6p0) · SUKIMASWITCH
 
+### The Law of Ueki
+
+- [Falco](https://youtu.be/49a3xM8fQ-0) · Hitomi Shimatani
+- [Kokoro no Wakusei ~Little planets~](https://youtu.be/m97xMDG75-Q) · Aiko Kayo
+- [No Regret](https://youtu.be/-qZlzy7kIBg) · Kumi Koda
+- [True Blue](https://youtu.be/imui6Zg_4Sg) · Hitomi Shimatani
+
 ### The Legend of the Legendary Heroes
 
 - [Hikari no Filament](https://youtu.be/sfWW083zIPI) · Ayahi Takagaki
@@ -6661,6 +9052,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Himitsu no Niwa no Futari](https://youtu.be/GVwY5MJt1Lc) · Yui Horie
 - [Su, Suki ja Nai!](https://youtu.be/9ihzRDeiwdU) · ≠ME
+
+### The Many Sides of Voice Actor Radio
+
+- [Now On Air](https://youtu.be/d0muW9IptmE) · Miku Ito
 
 ### The Master of Ragnarok & Blesser of Einherjar
 
@@ -6693,10 +9088,24 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Seikai Fuseikai](https://youtu.be/71-lNuY0Ua4) · CIVILIAN
 - [Shingetsu](https://youtu.be/Vg7L_ldJT64) · Tomori Kusunoki
 
+### The Moment You Fall in Love
+
+- [Daikirai na Hazu Datta.](https://youtu.be/etyt3Y9V4q4) · HoneyWorks meets Sayuringo Gundan + Manatsu-san Respect Gundan from Nogizaka46
+- [Hana ni Akai Ito](https://youtu.be/ppEbYnMgfuE) · Momo Asakura
+- [Romeo](https://youtu.be/w7xL_KKwmGE) · LIP×LIP
+- [Senpai.](https://youtu.be/hJVFRZpRM6A) · HoneyWorks meets TrySail
+- [Suki to Suki no Houteishiki](https://youtu.be/XXWwsiY0AuM) · HoneyWorks meets Mafumafu
+
+### The Morose Mononokean
+
+- [Tomodachi Meter](https://youtu.be/NIlWNOSGl90) · The Super Ball
+
 ### The Most Heretical Last Boss Queen: From Villainess to Savior
 
+- [Ego](https://youtu.be/yXAFlCHo1E4) · RETRORIRON
 - [Kyuuseishu](https://youtu.be/0I25axTqk5w) · Tsukuyomi
 - [PRIDE](https://youtu.be/tW9FKpKF7Bo) · ChoQMay
+- [Tarareba](https://youtu.be/I24xTrmrAXY) · Garakuta
 
 ### The Most Notorious "Talker" Runs the World's Greatest Clan
 
@@ -6714,11 +9123,23 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### The Numbers
 
+- [Rin! Rin! Hi! Hi!](https://youtu.be/8Eg6AAcSisc) · Hashiguchikanaderiya
 - [Rin! Rin! Hi! Hi!](https://youtu.be/SC049QkHuKk) · Hashiguchikanaderiya hugs The Super Ball
+
+### The Oblivious Saint Can't Contain Her Power
+
+- [Unknown Me](https://youtu.be/v_JHRmTkxPI) · UTAHIME DREAM All Stars
+- [Windmaker](https://youtu.be/fLGW8tUDs70) · KAYA
+
+### The Ogre's Bride
+
+- [Hitokoto](https://youtu.be/SnOERcG_5E4) · ClariS
+- [Shinboshi](https://youtu.be/BJkUtA5dh9c) · Ikusaburo Yamazaki
 
 ### The Ones Within
 
 - [Boku o Mitsukete](https://youtu.be/j0PMrmExuLk) · fhána
+- [not GAME](https://youtu.be/VEE3qbYDGo8) · Tasuku Hatanaka
 - [where you are](https://youtu.be/KqExO9C7GV4) · fhána
 
 ### The Ossan Newbie Adventurer, Trained to Death by the Most Powerful Party, Became Invincible
@@ -6736,6 +9157,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [DAYS of DASH](https://youtu.be/asSqfb7YP4Y) · Konomi Suzuki
 - [Yume no Tsuzuki](https://youtu.be/NPc__cmzLL8) · Konomi Suzuki
 
+### The Pilot's Love Song
+
+- [Kaze ga Shitteru](https://youtu.be/N2uzmZXOrL4) · Akai Ko-en
+
 ### The Promised Neverland
 
 - [Identity](https://youtu.be/LQgVtmsrQ_A) · Kiro Akiyama
@@ -6748,6 +9173,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Gotoubun no Kimochi](https://youtu.be/SdkPlkxfwCU) · Nakano-ke no Itsutsugo
 - [Sign](https://youtu.be/BbPoxe_KLg0) · Aya Uchida
+
+### The Quintessential Quintuplets\*
+
+- [Gotoubun no Egao](https://youtu.be/Zvt5iTey2r0) · Nakano-ke no Itsutsugo
+- [Memories](https://youtu.be/Q1DxFRLwFbQ) · Nakano-ke no Itsutsugo
 
 ### The Quintessential Quintuplets∽
 
@@ -6763,6 +9193,8 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Baptize](https://youtu.be/QtgG-b5pVm4) · Yousei Teikoku
 - [Errand](https://youtu.be/tVw2tCCmqJQ) · Faylan
+- [metaphor](https://youtu.be/qf8lGuwn0E4) · Shoujo Byou
+- [Rasen, Arui wa Seinaru Yokubou.](https://youtu.be/0L2rhGWK4Nc) · Faylan
 
 ### The Ramparts of Ice
 
@@ -6770,6 +9202,12 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Hanakage](https://youtu.be/Iwd5HsrilEE) · Superfly
 - [Sakasama](https://youtu.be/5Z2vGB9s0mI) · Polkadot Stingray
 - [Toumei](https://youtu.be/jJiHrLUfBX0) · Novelbright
+
+### The Red Ranger Becomes an Adventurer in Another World
+
+- [Cuz I](https://youtu.be/70188FltEZA) · Hikaru Makishima
+- [Explosive Heart](https://youtu.be/yLOkqBF4fKs) · Aya Uchida
+- [Saa Ikou! Kizuna Five](https://youtu.be/2KbNLKL4wo4) · Ryusei
 
 ### The Reincarnation of the Strongest Exorcist in Another World
 
@@ -6790,6 +9228,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Suki ni Natte wa Ikenai Riyuu](https://youtu.be/6seU01EPaBA) · Chiai Fujikawa
 - [Yuzurenai](https://youtu.be/dXXqj1wDME4) · Chiai Fujikawa
 
+### The Rolling Girls
+
+- [Hito ni Yasashiku](https://youtu.be/lFI1_A2u4mE) · THE ROLLING GIRLS
+- [Tsuki no Bakugekiki](https://youtu.be/hMNQIBXWLWc) · THE ROLLING GIRLS
+
 ### The Ryuo's Work is Never Done!
 
 - [Ano Hi no Yume](https://youtu.be/8p-QH3yH6ts) · Miku Ito
@@ -6799,7 +9242,9 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### The Saint's Magic Power is Omnipotent
 
 - [Blessing](https://youtu.be/KTNxFlvhNMM) · Aira Yuuki
+- [Lilac Melody](https://youtu.be/lGDS73FyPFU) · Aina Suzuki
 - [Page for Tomorrow](https://youtu.be/eVwTRSgA--w) · NOW ON AIR
+- [Semisweet Afternoon](https://youtu.be/xSbQqjHlACE) · Aira Yuuki
 
 ### The Seven Deadly Sins
 
@@ -6810,12 +9255,15 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [CLASSIC](https://youtu.be/6LFA5xVJ1eA) · MUCC
 - [delete](https://youtu.be/Kn2BQZGQo_s) · SID
 - [Eien no Aria](https://youtu.be/6DRbEb_nT3I) · Sora Amamiya
+- [Friends Are For](https://youtu.be/EUdrbZtiGO4) · MOONCHILD
 - [Good day](https://youtu.be/_CcG-Fz9zV0) · Kana Adachi
 - [Hikari Are](https://youtu.be/SccW5znsH1Y) · Akihito Okano
 - [Howling](https://youtu.be/tEG3MXhgvAo) · FLOW×GRANRODEO
 - [Iroasenai Hitomi](https://youtu.be/aTDG7-HeQCQ) · Alisa Takigawa
+- [Mikansei](https://youtu.be/23K_pAq5Q7M) · zakinosuke.
 - [NAMELY](https://youtu.be/n15AM2q3ZIM) · UVERworld
 - [Netsujou no Spectrum](https://youtu.be/cU22947XIYo) · Ikimonogakari
+- [Perfect Time](https://youtu.be/HxlysqrFjHo) · Mika Kobayashi & mpi
 - [Perfect Time \<HNMT\>](https://youtu.be/xHJrk3wATWs) · mpi & Eliana
 - [Regeneration](https://youtu.be/L1UGpsQ1_6U) · Sora Amamiya
 - [ROB THE FRONTIER](https://youtu.be/Xr_1oJruGUE) · UVERworld
@@ -6824,11 +9272,27 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Sono Saki no Hikari e](https://youtu.be/EJK3Hd9AB34) · Akihito Okano
 - [Sora Tobira](https://youtu.be/u9gi9gkAYRE) · Nogizaka46
 - [time](https://youtu.be/mCfYrlc_OcY) · SawanoHiroyuki\[nZk\]:ReoNa
+- [UP TO ME!](https://youtu.be/YKIkrXddulM) · Little Glee Monster
+- [Your Key](https://youtu.be/ECYpf2iWx5U) · JO1
+
+### The Severing Crime Edge
+
+- [Kimi to Futari](https://youtu.be/h7LrPM2-n0Y) · YURI\*KARI
+- [Unmei no Ori](https://youtu.be/bPxbvqL-4uo) · Aimi
 
 ### The Shiunji Family Children
 
 - [Honey Lemon](https://youtu.be/8JNDtye2CB0) · NACHERRY
 - [LIKE YOU o(\>\< = \>\<)o LOVE YOU?](https://youtu.be/XhsVDlDkxBU) · Shiunji-ke no Kodomo-tachi
+
+### The Shy Hero and the Assassin Princesses
+
+- [Tenden Barabara](https://youtu.be/cbmg5uOvTpc) · Yoshino
+
+### The Slayers
+
+- [Get along](https://youtu.be/C4M5i1u6LUQ) · Megumi Hayashibara & Masami Okui
+- [KUJIKENAIKARA!](https://youtu.be/700nhU5tVRw) · Megumi Hayashibara & Masami Okui
 
 ### The Slime Diaries
 
@@ -6837,6 +9301,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### The Stranger by the Shore
 
 - [Zokkon](https://youtu.be/pNKZI2yJCqM) · MONO NO AWARE
+
+### The Strongest Job is Apparently Not a Hero or a Sage, but an Appraiser (Provisional)!
+
+- [Compass wa Toumei](https://youtu.be/TFXNZcCKV14) · Ryushen
+- [Mou Ii Kai?](https://youtu.be/RCADUDB9QU4) · Phantom Siita
 
 ### The Strongest Magician in the Demon Lord's Army was a Human
 
@@ -6859,6 +9328,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Kamisama no Iutoori](https://youtu.be/0_qh3Cs14ig) · Junji Ishiwatari & Yoshinori Sunahara + Etsuko Yakushimaru
 - [Maigo Inu to Ame no Beat](https://youtu.be/12sLLzvrkEQ) · ASIAN KUNG-FU GENERATION
 - [Maigo Inu to Ame no Beat](https://youtu.be/IJT-Jkza5fk) · Scenarioart
+
+### The Too-Perfect Saint: Tossed Aside by My Fiancé and Sold To Another Kingdom
+
+- [Ai toka.](https://youtu.be/kEO59IpN5A4) · riria.
+- [Sister](https://youtu.be/SkbzrmlxKAs) · WON
 
 ### The Troubled Life of Miss Kotoura
 
@@ -6885,6 +9359,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [IMMORTAL](https://youtu.be/5p9tpBzBdGM) · JUVENILE
 - [Keep Your Fire Burning](https://youtu.be/eZYFOkeM0Rc) · Mao Abe
 
+### The Vampire Dies in No Time
+
+- [DIES IN NO TIME](https://youtu.be/_YRbp31qNdg) · Jun Fukuyama
+- [Strangers](https://youtu.be/ZRTltBacWA4) · TRD
+
 ### The Vexations of a Shut-In Vampire Princess
 
 - [Nemurenai](https://youtu.be/vdJn2OERPNg) · MIMiNARI feat. Tomori Kusunoki
@@ -6895,10 +9374,20 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [HP](https://youtu.be/kPdwTtJHF-w) · YUKIMURA.
 - [Not a Hero](https://youtu.be/m3hWS2HGeak) · Nakuru Aitsuki & Itsuki Natsume
 
+### The Villainess Is Adored by the Prince of the Neighbor Kingdom
+
+- [Ai no Fanfare](https://youtu.be/GYwpDYOj-ck) · Ayahi Takagaki feat. Yu Shirota
+- [Mahou no Oto](https://youtu.be/DJ3MiS5hehE) · Ayahi Takagaki feat. Yu Shirota
+
 ### The Vision of Escaflowne
 
 - [MYSTIC EYES](https://youtu.be/JYcPrsoNd28) · Hiroki Wada
 - [Yakusoku wa Iranai](https://youtu.be/pPZ8QRfzOko) · Maaya Sakamoto
+
+### The Wallflower
+
+- [Carnation](https://youtu.be/VzMdE3tqy2Q) · Kiyoharu
+- [slow](https://youtu.be/m61UrXgGIYw) · Kiyoharu
 
 ### The Warrior Princess and the Barbaric King
 
@@ -6929,14 +9418,25 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Hikari no Trill](https://youtu.be/LReyG5TYPX8) · Yoshino Nanjo
 - [Soumonka](https://youtu.be/Kzcg0WHGpWU) · Sokoninaru
 
+### The World Ends with You the Animation
+
+- [Carpe Diem](https://youtu.be/uFA87WkLbC8) · ASCA
+
 ### The World God Only Knows
 
 - [A Whole New World God Only Knows](https://youtu.be/W2qOxBlhS6U) · Oratorio The World God Only Knows
 - [Ai no Yokan](https://youtu.be/QJHeYeZiqeg) · Kami nomi zo Shiri-tai
 - [Hajimete Koi o Shita Kioku](https://youtu.be/t7jmZMz8bOU) · 2B PENCILS & Nao Toyama
+- [Hikari no Kiseki](https://youtu.be/Kl5GD3HwU1M) · eyelis
 - [Kizuna no Yukue](https://youtu.be/JuyT26Ap3sk) · Jupiter no Shimai
 - [Koi no Shirushi](https://youtu.be/0esUbeigC6s) · Kami nomi zo Shiri-tai feat. Aoi Yuki
 - [Koi no Shirushi](https://youtu.be/NpPj1ke9aLw) · Kami nomi zo Shiru Sekai
+- [Mirai e no Tobira](https://youtu.be/orLsaW4F92Y) · eyelis
+
+### The World Is Dancing
+
+- [Na mo Nai Hana](https://youtu.be/CmJK3rnofzY) · hockrockb
+- [Shuushou](https://youtu.be/oKonwul9mQI) · Macaroni Empitsu
 
 ### The World Is Still Beautiful
 
@@ -6948,6 +9448,16 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [A Promise](https://youtu.be/ryAu_NxSgiM) · Reina Ueda
 - [Dark seeks light](https://youtu.be/7z7kOb5kDEk) · Yui Ninomiya
 
+### The World's Strongest Rearguard
+
+- [license](https://youtu.be/TA3PW2B9Vxg) · Redhair Rosy
+- [Owaranai Yoru no Mamorikata](https://youtu.be/rXf6qAde3X8) · Inner Journey
+
+### The World's Strongest Witch
+
+- [Eikyouryoku∞Idol](https://youtu.be/rf7gBCG236g) · HoneyWorks feat. HaKoniwalily
+- [Hoshi o Meguru](https://youtu.be/g-rL4skq4K4) · Rokudenashi
+
 ### The Wrong Way to Use Healing Magic
 
 - [Cure](https://youtu.be/MDqyLDqrDG8) · waterweed
@@ -6956,9 +9466,16 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Mirai no Hero-tachi e](https://youtu.be/HkWjFjaG1cY) · Syou Takeyaki
 
+### The Yuzuki Family's Four Sons
+
+- [Naite Iinda](https://youtu.be/I4zJtl1WIlI) · flumpool
+- [Sasakure](https://youtu.be/rKvay9W6ehI) · Aoi Kubo
+
 ### There's No Freaking Way I'll Be Your Lover! Unless...
 
+- [Dear My Special Precious Marvelous Sweet Darlings](https://youtu.be/no7rwDPT7Gc) · QUEENTET
 - [Mayocchau wa](https://youtu.be/ZXB0ffwkhW0) · Philosophy no Dance
+- [Muri Muri Shinkaron](https://youtu.be/lBIyB8w-bwQ) · Akari Nanao
 
 ### There Was a Cute Girl in the Hero's Party, So I Tried Confessing to Her
 
@@ -6974,6 +9491,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Lily](https://youtu.be/PIDl3jFcXd8) · Reina Ueda
 - [Lily \[Another ver.\]](https://youtu.be/WLucHcCeSgw) · Yui Ishikawa
+- [nie](https://youtu.be/7CTSLtuTDfc) · Yoshino
 - [Taiyou, Natte Ageyokka?♡](https://youtu.be/W4QWuL7xCdI) · Fairouz Ai
 
 ### Those Snow White Notes
@@ -6999,7 +9517,12 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### Time of Eve
 
+- [I have a dream](https://youtu.be/t6-4LKuYFz0) · Kalafina
 - [Yasashii Jikan no Naka de](https://youtu.be/fl40KK_iflI) · Rie Tanaka
+
+### 'Tis Time for "Torture," Princess
+
+- [Ashita wa Ashita no Kaze ga Fuku](https://youtu.be/F_aQWbTPHlo) · LEEVELLES
 
 ### To Be Hero X
 
@@ -7041,14 +9564,30 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### Toilet-Bound Hanako-kun
 
+- [Kagome Kagome](https://youtu.be/xDcrOpYEDlM) · Masayoshi Oishi
 - [L'oN](https://youtu.be/bzfyQuhWmKE) · Masayoshi Oishi
+- [mo∞ent](https://youtu.be/I37_89gai64) · Akari Kito
 - [No.7](https://youtu.be/f7lVJTyXh8A) · Jibaku Shounen Band
 - [Tiny Light](https://youtu.be/YYX9SZfDF8o) · Akari Kito
 - [With a Wish](https://youtu.be/j79F0U9-x5s) · Akari Kito
 
+### Tojima Wants to Be a Kamen Rider
+
+- [One More Time](https://youtu.be/SL4X55zd9Xk) · TeddyLoid feat. Ryoji Tokito
+- [Wanna be](https://youtu.be/rUe_yojM9zY) · TeddyLoid feat. Shigeru Matsuzaki & TOPHAMHAT-KYO
+
+### Tokyo 24th Ward
+
+- [Papersky](https://youtu.be/GllaA2XCez8) · Survive Said The Prophet
+
+### Tokyo ESP
+
+- [Tokyo Zero Hearts](https://youtu.be/79ttr8uk4DQ) · Faylan
+
 ### Tokyo Ghoul
 
 - [asphyxia](https://youtu.be/Y4vZUSkshCg) · Cö shu Nie
+- [HALF](https://youtu.be/n9gt1gdM2h4) · Ziyoou-vachi
 - [katharsis](https://youtu.be/rF1LaYmCQw0) · TK from Ling tosite sigure
 - [Kisetsu wa Tsugitsugi Shindeiku](https://youtu.be/HPMwDxi9-e0) · amazarashi
 - [Rakuen no Kimi](https://youtu.be/mEejHML14HQ) · österreich
@@ -7078,10 +9617,21 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Trickstar](https://youtu.be/ziKCDBeB9EU) · go!go!vanillas
 - [White Noise](https://youtu.be/kWkRqhRGzUo) · Official HIGE DANdism
 
+### Tomo-chan Is a Girl!
+
+- [Kurae! Telepathy](https://youtu.be/dxKGYspPAjA) · Maharajan
+
 ### Tomodachi Game
 
 - [Double Shuffle](https://youtu.be/G_XGWGA8hEo) · Nana Mizuki
 - [Tomoshibi](https://youtu.be/cCra6edZaQw) · saji
+
+### Tomorrow's Joe 2
+
+- [Hateshinaki Yami no Kanata ni](https://youtu.be/F18tJBMytIk) · Ichiro Araki
+- [Hateshinaki Yami no Kanata ni](https://youtu.be/aRhQP6fDjG8) · Takeshi Obo
+- [Kizu-darake no Eikou](https://youtu.be/FJ_KQ9EP3kY) · Takeshi Obo
+- [MIDNIGHT BLUES](https://youtu.be/smq_WQ1vlAw) · Ichiro Araki
 
 ### Tonari no Seki-kun: The Master of Killing Time
 
@@ -7090,6 +9640,7 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### TONIKAWA: Over The Moon For You
 
 - [Koi no Uta (feat. Tsukasa Yuzaki)](https://youtu.be/NQSeENqfskI) · Yunomi feat. Akari Kito
+- [plan](https://youtu.be/ulYkMygUGng) · Saori Hayami
 - [Setsuna no Chikai (feat. Tsukasa Yuzaki)](https://youtu.be/MKcJPHLLjCI) · Neko Hacker feat. Akari Kito
 - [Tsuki to Hoshizora](https://youtu.be/4XdvI1z1ocU) · KanoeRana
 
@@ -7104,11 +9655,23 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Holy Night](https://youtu.be/bCih9L78dHE) · Rie Kugimiya & Eri Kitamura
 - [Vanilla Salt](https://youtu.be/wBQPW6lxQZM) · Yui Horie
 
+### Toriko
+
+- [Akai Kutsu](https://youtu.be/KP4JOlrUf2Y) · Salley
+- [Believe in Yourself!](https://youtu.be/nJhXOpS24R8) · palet
+- [Lovely Fruit](https://youtu.be/kE6oKuvld0o) · Nana Mizuki
+- [Sabrina](https://youtu.be/b6llrzCWVaM) · Leo Ieiri
+- [Samba de Toriko!!!](https://youtu.be/jCZOnW2NhKU) · Hyadain
+- [SATISFACTION](https://youtu.be/a6V9GGLtLy4) · FT ISLAND
+- [Tautology](https://youtu.be/GWRcWxmi55g) · Dresscodes
+
 ### Tougen Anki
 
 - [ACTION](https://youtu.be/VdxlBAvl6Vo) · eill
 - [Amidakuji](https://youtu.be/wiWeqEK1990) · Chogakusei
+- [BACKLASH](https://youtu.be/EMNkjgvw4Sw) · Hiromitsu Kitayama
 - [OVERNIGHT](https://youtu.be/aNNZmYc37kg) · THE ORAL CIGARETTES
+- [Te to Te](https://youtu.be/ndYIPRg80gM) · TRACK15
 - [What is justice?](https://youtu.be/vu2D3lzH7Y0) · BAND-MAID
 
 ### Tower of God
@@ -7126,13 +9689,28 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs
 
 - [Jinsei Endroll](https://youtu.be/5e8PX_1E4EE) · Ando
+- [selfish](https://youtu.be/3KjXj_KX5bQ) · Riko Azuna
 - [Silent Minority](https://youtu.be/kEA6aZFpHd4) · Kashitaro Ito
+
+### Trickster
+
+- [1HOPE SNIPER](https://youtu.be/K04zLud0ZnY) · Azusa Tadokoro
+- [Kimi dake no Boku de Iru kara](https://youtu.be/gXsiijSfivI) · GACKT
+- [Tsumi no Keishou ~ORIGINAL SIN~](https://youtu.be/zlTopABtOu8) · GACKT
+- [Unmei Dilemma](https://youtu.be/aTdGOjs6M6Y) · Azusa Tadokoro
 
 ### Trigun
 
 - [Kaze wa Mirai ni Fuku](https://youtu.be/ESxGy5ErOZQ) · AKIMA & NEOS
+- [Picaresque Hero](https://youtu.be/zMqnYrjnWu4) · ano
 - [Seija no Koushin](https://youtu.be/BsXwTmd1CmQ) · Salyu×haruka nakamura
+- [Stardust](https://youtu.be/KKQDIj2aWmA) · FOMARE
 - [TOMBI](https://youtu.be/BHplf1Zl8GA) · Kvi Baba
+
+### Trinity Blood
+
+- [Broken Wings](https://youtu.be/m_ekChzK4To) · Tomoko Tane
+- [Dress (bloody trinity mix)](https://youtu.be/R7M3JBE9-v4) · BUCK-TICK
 
 ### Trinity Seven
 
@@ -7151,6 +9729,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Tsubasa RESERVoir CHRoNiCLE
 
 - [Loop](https://youtu.be/K-Wp69wc2PM) · Maaya Sakamoto
+
+### Tsugu Tsugumomo
+
+- [Kaze Fukeba Tsukiyo no Hate ni](https://youtu.be/8VVZYvVFMUQ) · AOP
 
 ### Tsugumomo
 
@@ -7174,6 +9756,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [border](https://youtu.be/UcusLRuvEnA) · ClariS
 
+### TsumaSho
+
+- [Ai no Reunion](https://youtu.be/yrjwtZu4_Cw) · pachae
+- [Hidamari](https://youtu.be/g4xXhY8F2wg) · Ms.OOJA
+
 ### Tsurezure Children
 
 - [Aimai Moko](https://youtu.be/-8TZAXp0XdQ) · Inori Minase
@@ -7188,6 +9775,18 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Koe no Kiseki](https://youtu.be/RuR3R1qQwOI) · Soala
 - [Tsuki ni Mukatte Ute](https://youtu.be/GBf_dIZUVIc) · Hoshimachi Suisei
+
+### Turn A Gundam
+
+- [CENTURY COLOR](https://youtu.be/BCW1hWrEcq0) · RAY-GUNS
+- [Kagiri Naki Tabiji](https://youtu.be/CxOPVBryQYE) · Aki Okui
+- [Tsuki no Mayu](https://youtu.be/sAgC94Wob2M) · Aki Okui
+- [Turn A Turn](https://youtu.be/5vV_Spdjruc) · Hideki Saijo
+
+### Twilight Out of Focus
+
+- [Crank Up](https://youtu.be/Rfhy85EHKtQ) · Ikusaburo Yamazaki
+- [Unchain×Unchain](https://youtu.be/ukMtHNpNXIE) · Amber's
 
 ### Twin Star Exorcists
 
@@ -7207,23 +9806,57 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ## U
 
+### Übel Blatt
+
+- [Stella](https://youtu.be/eMtCqvRAZWQ) · Hina Tachibana
+- [Zainin](https://youtu.be/wg75Y2ifms4) · GARNiDELiA
+
+### Uglymug, Epicfighter
+
+- [Bansoukou](https://youtu.be/eN2K56JIVZo) · Miyu Kaneko
+- [My Way](https://youtu.be/G0jtbXJil_Q) · TEMPEST
+
+### Ultimate Otaku Teacher
+
+- [DREAMIN'](https://youtu.be/viCaf7GIL2w) · Tokyo Performance Doll
+- [MY ONLY ONE](https://youtu.be/w46R42GY_q4) · 9nine
+- [vivid brilliant door!](https://youtu.be/TZyb0Vfv72I) · Sphere
+- [Youthful Dreamer](https://youtu.be/aJl3w8sQj3s) · TrySail
+
 ### Ultramarine Magmell
 
+- [Dash&Daaash!!](https://youtu.be/qgPDBK6kkhQ) · Fudanjuku
 - [The Key](https://youtu.be/ryyNe91NYhg) · a flood of circle
 
 ### Uma Musume: Cinderella Gray
 
+- [Futari](https://youtu.be/Q4J3iNW6bxA) · Tomoyo Takayanagi & Naomi Oozora
 - [Koeru](https://youtu.be/KvXK_IL1hUE) · \[Alexandros\]
+- [NEXT FRONTIER](https://youtu.be/QuVTwZl1HO4) · Tomoyo Takayanagi, Naomi Oozora, Yumiri Hanamori
+- [Spurt Syndromer](https://youtu.be/JqVoZ432CAg) · 10-FEET
 
 ### Uma Musume: Pretty Derby
 
+- [Akogare Challenge Dash!!](https://youtu.be/eBq_kNnVHks) · Hinaki Yano, Azumi Waki, Marika Kohno, Machico, Ayaka Ohashi, Chisa Kimura, Hitomi Ueda, Saori Onishi
+- [Ambitious World](https://youtu.be/_qHONVvlyPU) · Hina Tachibana & Hinaki Yano
+- [Beyond the Finale](https://youtu.be/m089inrFS_I) · Yuri Fujimoto
 - [Find My Only Way](https://youtu.be/eZ_cgC25ZVc) · Spica
+- [Glorious Moment!](https://youtu.be/O44r1_NZ8ZY) · Kanna Nakamura, Hitomi Sasaki, Sora Tokui
 - [Komorebi no Yell](https://youtu.be/QkSCy3r8N9M) · Machico & Saori Onishi
+- [Lost Shine](https://youtu.be/bFNDMrpNk_Y) · Hinaki Yano
 - [Make debut!](https://youtu.be/aOfbMnp37xY) · Azumi Waki, Marika Kohno, Machico, Ayaka Ohashi, Chisa Kimura, Hitomi Ueda, Saori Onishi
+- [Ready!! Steady!! Derby!!](https://youtu.be/tKzqJzEuTEA) · Yuri Fujimoto, Sumire Uesaka, Yui Ogura, Haruna Fukushima
 - [Sasayaka na Inori](https://youtu.be/Cs70yKJmUvs) · Manaka Iwami
 - [Silent Star](https://youtu.be/FuKPzkNr0uY) · Marika Kohno
+- [Sora no Hohoemikata](https://youtu.be/oZo7UJwKXd8) · Hinaki Yano
 - [winning the soul](https://youtu.be/78wEqO-Nia0) · Machico
+- [Yume no Kotae](https://youtu.be/JOz43KYxc58) · Hina Tachibana
 - [Yume o Kakeru!](https://youtu.be/vIo3GWaAbw8) · Azumi Waki, Marika Kohno, Machico, Ayaka Ohashi, Chisa Kimura, Hitomi Ueda, Saori Onishi
+
+### Un-Go
+
+- [Fantasy](https://youtu.be/3WYMHwqYTjI) · LAMA
+- [How to go](https://youtu.be/e3kHGt4l50U) · School Food Punishment
 
 ### Uncle From Another World
 
@@ -7245,9 +9878,25 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Hiryuu no Kishi](https://youtu.be/xm5yiCZbuwA) · TRUE
 - [Lime Tree](https://youtu.be/57yl64OU8lE) · nano.RIPE
 
+### Under Ninja
+
+- [Himitsu](https://youtu.be/yB3CRt4VF60) · KOTORI
+- [Hyper](https://youtu.be/RwxgFaFH_a0) · Kroi
+
+### Unlimited Fafnir
+
+- [FLYING FAFNIR](https://youtu.be/Zh38lLdXr48) · TRUSTRICK
+
+### Unlimited Psychic Squad
+
+- [LΛST RESOLUTION (Japanese ver.)](https://youtu.be/pDQGDO4J0Fk) · Emblem of THE UNLIMITED
+- [OUTLAWS](https://youtu.be/Dde8LVbEweE) · eyelis
+
 ### Unnamed Memory
 
 - [blan\_](https://youtu.be/foRefp4MlOI) · Arika
+- [inclusion](https://youtu.be/2gfbVqI6UqE) · Arika
+- [Unsung ballad](https://youtu.be/Y6H0i7cWV2s) · TRUE
 - [Yobigoe](https://youtu.be/-6hZ7WW7BkI) · Tei
 
 ### UQ Holder! Magister Negi Magi! 2
@@ -7261,13 +9910,34 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Urusei Yatsura
 
 - [Aiue](https://youtu.be/v4a9MsyL2bY) · MAISONdes feat. Minami, SAKURAmoti
+- [Haru Magai](https://youtu.be/yaIVsK5TlaY) · MAISONdes feat. Ayuni D, Nito.
+- [Hoshizora Cycling](https://youtu.be/CSN2sEGQ3v0) · Virgin VS
 - [I Wanna Muchuu](https://youtu.be/QCBIXV7cqgc) · MAISONdes feat. asmi, THREEE
+- [Lock On](https://youtu.be/pxK7ajuEILE) · MAISONdes feat. Hashimero, Megurimeguru
+- [Rock The Planet](https://youtu.be/4veus37-s0g) · Steffanie
 - [Tokyo Shandy Rendezvous](https://youtu.be/ROnMerCyv_A) · MAISONdes feat. KAF, tsumiki
+- [Tonogata Gomen Asobase](https://youtu.be/aH1HUCMxIys) · Shoko Minami
 
 ### Ushio & Tora
 
 - [HERO](https://youtu.be/aU3G3o9ImGY) · Sonar Pocket
+- [Kessen Zenya](https://youtu.be/slvrEF--0Kw) · LUNKHEAD
 - [Mazeru na Kiken](https://youtu.be/c7F8Siu2zTs) · Kinniku Shoujo-tai
+- [Shuugawari no Kiseki no Shinwa](https://youtu.be/rszMnRwho8k) · Kinniku Shoujo-tai
+
+### Uta no☆Prince-sama♪Maji Love 1000%
+
+- [Maji LOVE1000%](https://youtu.be/ein8in8zJro) · ST☆RISH
+
+### Utawarerumono
+
+- [Amakakeru Hoshi](https://youtu.be/X8OKHyscrCU) · Suara
+- [Fuantei na Kamisama](https://youtu.be/qLC9vyjLOAM) · Suara
+- [Hoshi Furu Sora Aogimite](https://youtu.be/R2m8KnGyZfM) · Suara
+- [Kimi ga Tame](https://youtu.be/Z_K7OVC5Zvo) · Suara
+- [Musouka](https://youtu.be/9Rpw1Tw3iA4) · Suara
+- [SADAME](https://youtu.be/LU1_mAF4g3g) · Risa Taneda
+- [Yume ka Utsutsu ka](https://youtu.be/TtRC2MnqAkU) · Suara
 
 ### Uzaki-chan Wants to Hang Out!
 
@@ -7276,18 +9946,40 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ## V
 
+### Val x Love
+
+- [for...](https://youtu.be/U043NJYP7gk) · Rikako Aida
+- [UP-DATE × PLEASE!!! ver 3.4.5](https://youtu.be/HaynHgfS56g) · Ayaka Shimizu/Rikako Aida/Ai Kakuma
+
+### Valkyria Chronicles
+
+- [Ano Kaze ni Notte](https://youtu.be/FpHlw91xMCk) · pe'zmoku
+- [Asu e no Kizuna](https://youtu.be/7J7bTCfIDTM) · HIMEKA
+- [Kanashimi Rensa](https://youtu.be/vWFAM3EpqJc) · MARIA
+
 ### Valkyrie Drive: Mermaid
 
 - [Overdrive](https://youtu.be/0g6UOWYzNaA) · Hitomi Harada
 
 ### Valvrave the Liberator
 
+- [Kakumei Dualism](https://youtu.be/FreBUILMCAA) · Nana Mizuki×T.M.Revolution
 - [Preserved Roses](https://youtu.be/_KZqEPJjvjw) · T.M.Revolution×Nana Mizuki
+- [REALISM](https://youtu.be/R4tc_N8jvlE) · ELISA
 - [Soba ni Iru yo](https://youtu.be/y_OuXyh3xNM) · ELISA
 
-### Vampire Hunter D: Bloodlust
+### Vampire Dormitory
+
+- [Sugar Blood Kiss](https://youtu.be/N2BIQGO0Lss) · FANTASTICS
+
+### Vampire Hunter D
 
 - [Tooku made](https://youtu.be/WvyUfarPblE) · Do As Infinity
+- [YOUR SONG](https://youtu.be/fZsNyIoNBtY) · TM NETWORK
+
+### Vampire in the Garden
+
+- [Oratio nocturna~Yoru no Inori~](https://youtu.be/RDSyrcuoJKs) · Mari Toyota
 
 ### Vampire Knight
 
@@ -7330,6 +10022,15 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Viral Hack](https://youtu.be/Coiu75QKtIE) · Crab Kani Club
 - [Wild Boy](https://youtu.be/42SvXPaQdgg) · MA55IVE THE RAMPAGE
 
+### Virgin Punk: Clockwork Girl
+
+- [Breakin' Down](https://youtu.be/u9b4Ni32riA) · Laco
+
+### ViVid Strike!
+
+- [Future Strike](https://youtu.be/5knI1P8-p0s) · Yui Ogura
+- [Starry Wish](https://youtu.be/fGSMy91fk0Y) · Inori Minase
+
 ### Vivy: Fluorite Eye's Song
 
 - [A Tender Moon Tempo](https://youtu.be/fZkze8cKHgI) · Kairi Yagi
@@ -7345,9 +10046,29 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [sign](https://youtu.be/xhRZvniSS94) · Ray
 - [Vidro Moyou](https://youtu.be/5WRJTe6avu4) · yanaginagi
 
+### Walkure Romanze
+
+- [MoonRise Romance](https://youtu.be/SFLBHvuTWlI) · Natsuko Aso
+- [UN-DELAYED](https://youtu.be/rBnxF0FqtXM) · Miyuki Hashimoto
+
+### Wandance
+
+- [Stare In Wonder](https://youtu.be/aKxRuwDuXaM) · BE:FIRST
+- [Wondrous](https://youtu.be/BNpcgSAV_oI) · ELSEE
+
+### Wandering Son
+
+- [For You](https://youtu.be/y9c9gSaOZBM) · Rie fu
+- [Itsudatte.](https://youtu.be/6FnxZ3ZTMKE) · Daisuke
+
 ### Wandering Witch: The Journey of Elaina
 
 - [Hai-iro no Saga](https://youtu.be/FBJHwIfj-Tg) · ChouCho
+
+### Wash it All Away
+
+- [Kirei.](https://youtu.be/rpYHYMcqp7w) · Yuu.
+- [Wakaba no Koro](https://youtu.be/RxIw-9op3kw) · Natsumi Kiyoura
 
 ### Watari-kun's \*\*\*\*\*\* is About to Collapse
 
@@ -7360,6 +10081,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 - [Happy Happy Friends](https://youtu.be/RQVUsWlq8yw) · Wataten☆5
 - [Kimama na Tenshi-tachi](https://youtu.be/KE_eUJeyMzM) · Wataten☆5
+
+### Wave, Listen to Me!
+
+- [Believe In Myself](https://youtu.be/-WorMk30q-A) · Harumi
+- [Pride](https://youtu.be/O3QBD-T4tbQ) · Harumi
 
 ### We Never Learn!: BOKUBEN Season 2
 
@@ -7399,6 +10125,11 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Modokashii Sekai no Ue de](https://youtu.be/rXc6PrKNc9w) · Yui Makino
 - [Puzzle](https://youtu.be/Vn2AGYiLrXY) · ROUND TABLE featuring Nino
 
+### Welcome to the Outcast's Restaurant!
+
+- [Magokoro My Heart](https://youtu.be/eo_LFczXzOo) · Cho Tokimeki♡Sendenbu
+- [Unique](https://youtu.be/7I9-L52d5P4) · Dannie May
+
 ### When They Cry
 
 - [Higurashi no Naku Koro ni](https://youtu.be/HHE7ZbsZOwc) · Eiko Shimamiya
@@ -7415,11 +10146,13 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Itarazu](https://youtu.be/5lop2i9LliE) · Laureley
 - [Meritocracy](https://youtu.be/2Eu4CSJ93kM) · Laureley
 
-### White Album 2
+### White Album
 
 - [After All ~Tsuzuru Omoi~ '13](https://youtu.be/mu6z92flci0) · Rena Uehara
 - [closing '13](https://youtu.be/aZTC9-Qfjv0) · Rena Uehara
+- [Maiochiru Yuki no You ni](https://youtu.be/3-SsvodraUs) · Suara
 - [Sayonara no Koto](https://youtu.be/CvtfcqvOvPI) · Rena Uehara
+- [Shinai](https://youtu.be/sf9tCg1gKo0) · Nana Mizuki
 - [Todokanai Koi '13](https://youtu.be/SNlkg9k-Tw0) · Rena Uehara
 - [Twinkle Snow '13](https://youtu.be/qG74e8MaiCY) · Akari Tsuda
 
@@ -7476,6 +10209,15 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Tsuki to Watashi no Kakurenbo](https://youtu.be/ZpLQ082Njmg) · yutori
 - [Watch me!](https://youtu.be/ttfLNUIYXH0) · YOASOBI
 
+### Witchblade
+
+- [Ashita no Te](https://youtu.be/xSgtZ8_O-5s) · Mamiko Noto
+- [XTC](https://youtu.be/NhLqr46iZJ4) · Psychic Lover
+
+### With You and the Rain
+
+- [filled](https://youtu.be/G0d6edh2jLY) · Kei Sugawara
+
 ### Wolf Children
 
 - [Okaa-san no Uta](https://youtu.be/Yn62y_grvPc) · Ann Sally
@@ -7501,6 +10243,10 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Cider no You ni Kotoba ga Wakiagaru](https://youtu.be/LcTWBnFMsCk) · never young beach
 - [YAMAZAKURA](https://youtu.be/iZGleXXX1pI) · Taeko Ohnuki
 
+### World Conquest Zvezda Plot
+
+- [Be mine!](https://youtu.be/kfOfykqfkUM) · Maaya Sakamoto
+
 ### World's End Harem
 
 - [ENDiNG MiRAGE](https://youtu.be/wEumCPdSQHk) · EXiNA
@@ -7513,6 +10259,8 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Force](https://youtu.be/pMtcZobMwag) · TOMORROW X TOGETHER
 - [GIRIGIRI](https://youtu.be/_EwOAYSxgOE) · Sonar Pocket
 - [Mirai Eigou](https://youtu.be/Cw5CVP8tXD8) · KAMI WA SAIKORO WO FURANAI
+- [Time Factor](https://youtu.be/ADuIBunQ8JA) · KAMI WA SAIKORO WO FURANAI
+- [Ungai Shoukei](https://youtu.be/rEt6aV-cRF4) · FantasticYouth
 
 ### WorldEnd: What are you doing at the end of the world? Are you busy? Will you save us?
 
@@ -7531,10 +10279,19 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ## X
 
+### Xam'd: Lost Memories
+
+- [BACK ON MY FEET](https://youtu.be/C17-YzcNf4c) · BOOM BOOM SATELLITES
+- [Just Breathe](https://youtu.be/SzEkuGO0DHA) · Kylee
+- [SHUT UP AND EXPLODE](https://youtu.be/Bm47bjvXiVo) · BOOM BOOM SATELLITES
+- [Vacancy](https://youtu.be/lHegdut_WRg) · Kylee
+
 ### xxxHOLiC
 
 - [19-sai](https://youtu.be/qOTYspCTdm4) · Shikao Suga
+- [Honey Honey](https://youtu.be/uA8iBLqxXC0) · SEAMO feat. AYUSE KOZUE
 - [Kagerou](https://youtu.be/nRbT-6yaxnE) · BUCK-TICK
+- [NOBODY KNOWS](https://youtu.be/o6Z7RJEVfxw) · Shikao Suga
 - [Reason](https://youtu.be/J0Qw8kLdgEU) · Fonogenico
 
 ## Y
@@ -7544,15 +10301,45 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Chiki Chiki Bang Bang](https://youtu.be/_UCl8krLzF4) · QUEENDOM
 - [Kibun Joujou↑↑](https://youtu.be/9g7SPRkoZAA) · 96neko, Ryotaro Okiayu, Shouya Chiba, Lezel
 
+### Yaiba: Samurai Legend
+
+- [BLADE](https://youtu.be/Fv7JYF7DzGY) · BLUE ENCOUNT
+- [pineapple tart](https://youtu.be/lPVwrjiFZlA) · otoha
+
 ### Yakuza Fiancé: Raise wa Tanin ga Ii
 
 - [Nani Warotonnen](https://youtu.be/J6gJckAJwDU) · Yoshino
 - [UNDER and OVER](https://youtu.be/0Jo1GCfnlXc) · THE ORAL CIGARETTES
 
+### Yamada-kun and the Seven Witches
+
+- [Oddloop](https://youtu.be/9mWbCPJuoIo) · FREDERIC
+
 ### Yamada's First Time: B Gata H Kei
 
 - [Hadashi no Princess](https://youtu.be/gxEPfZ8Zot0) · Yukari Tamura
 - [Oshiete A to Z](https://youtu.be/lU0ZkrqIHhM) · Yukari Tamura
+
+### Yandere Dark Elf: She Chased Me All the Way From Another World!
+
+- [Omoi Ai](https://youtu.be/c9cprBeQ-bo) · HATENKO-FOOFU
+- [Sunadokei](https://youtu.be/HPsaZcpjBcM) · Kecori
+
+### Yano-kun's Ordinary Days
+
+- [Better Off](https://youtu.be/J5V3v9dG2u0) · iScream
+- [POP LIFE](https://youtu.be/XRc-Xpa43rA) · FANTASTICS
+
+### Yashahime: Princess Half-Demon
+
+- [Break](https://youtu.be/tAoXQ3DR6mk) · Uru
+- [BURN](https://youtu.be/dD_mz6mxD5Y) · NEWS
+- [Kesshou](https://youtu.be/DM1zy4qCGBo) · Ryokuoushoku Shakai
+- [NEW ERA](https://youtu.be/CEouLIXjtK0) · SixTONES
+
+### Yatagarasu: The Raven Does Not Choose Its Master
+
+- [poi](https://youtu.be/WLWMusQE0ic) · Saucy Dog
 
 ### Yona of the Dawn
 
@@ -7582,6 +10369,15 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Hyoujou Sabun](https://youtu.be/gl83iUTLDro) · DUSTCELL
 - [Otozure](https://youtu.be/fMLKOSJtDYc) · tricot
 
+### You Can't Be In a Rom-Com with Your Childhood Friends!
+
+- [Amanojaku](https://youtu.be/j7UvYLw6NHg) · Hikari Codama
+- [I Love You♡](https://youtu.be/bS5cnp62GuQ) · HoneyWorks meets Rin Kusumi・Yu Serizawa・Sae Hiratsuka・Yuuki Yamamoto
+
+### Young Ladies Don't Play Fighting Games
+
+- [Inochi Mijikashi Tai Suru Otome yo](https://youtu.be/9KK7Uw-4dKQ) · HANABIE.
+
 ### Your Lie in April
 
 - [Hikaru Nara](https://youtu.be/c6rCRy6SrtU) · Goose house
@@ -7603,24 +10399,42 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 
 ### Yowamushi Pedal
 
+- [Determination](https://youtu.be/rif8T56-mVo) · LASTGASP
 - [Kaze o Yobe](https://youtu.be/JcES4IakJK4) · UNDER GRAPH
+- [Realize](https://youtu.be/ahTQtrdBox0) · ROOKiEZ is PUNK'D
 - [Reclimb](https://youtu.be/W67pYQhdTyU) · ROOKiEZ is PUNK'D
+- [Remind](https://youtu.be/Hh5TqiKRJbM) · ROOKiEZ is PUNK'D
+
+### Yowayowa Sensei
+
+- [COMIT COMET](https://youtu.be/rJyTF0uVBLo) · Daoko
+- [Yowayowa Tsuyotsuyo Minimini Kowakowa](https://youtu.be/dKzdYOIiqF0) · Marika Kohno, Yurie Igoma, Yu Sasahara
 
 ### Yozakura Quartet
 
 - [JUST TUNE](https://youtu.be/XxUfPt7ac-A) · savage genius
+- [kid, I like quartet](https://youtu.be/RnQuWy32Xkk) · UNISON SQUARE GARDEN
 - [Nagareboshi](https://youtu.be/6Ne8IlmSaRo) · ROUND TABLE featuring Nino
+- [Sakura no Ato (all quartets lead to the?)](https://youtu.be/ANKZOoqN_ms) · UNISON SQUARE GARDEN
+- [Tsukiyomi](https://youtu.be/NAmVWdcLQOc) · phatmans after school
 
 ### Yu-Gi-Oh!
 
 - [Ano Hi no Gogo](https://youtu.be/p_0l1l6SsSM) · Masami Okui
+- [Boku Quest](https://youtu.be/7p273ro39cw) · Golden Bomber
 - [Genki no Shower](https://youtu.be/Qg8eaJUVD38) · Aki Maeda
 - [Kawaita Sakebi](https://youtu.be/sFvCfGJQMhM) · FIELD OF VIEW
+- [Kizuna](https://youtu.be/-JxNeQbC2j4) · Kra
+- [Masterpiece](https://youtu.be/A2v-ZrEIAT4) · mihimaru GT
+- [Mirai Iro](https://youtu.be/Bs4RWJErM0c) · Plastic Tree
 - [OVERLAP](https://youtu.be/bk239XQ6MJQ) · Kimeru
 - [Precious Time, Glory Days](https://youtu.be/XTQ_45lYKk0) · Psychic Lover
 - [Rakuen](https://youtu.be/pdiun8klAck) · CAVE
+- [Setsubou no Freesia](https://youtu.be/XEJLsJUGqbU) · DaizyStripper
 - [Shuffle](https://youtu.be/Zh332VFYZjg) · Masami Okui
+- [Tamashii Drive](https://youtu.be/NPGN9UUbr2s) · Color Bottle
 - [voice](https://youtu.be/nNWpq5QlYyo) · CLOUD
+- [Wild Child](https://youtu.be/W45w6Myhark) · moumoon
 
 ### YU-NO: A Girl Who Chants Love at the Bound of This World
 
@@ -7644,11 +10458,23 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Hoshi to Hana](https://youtu.be/yA7BzjINVlI) · Sanshuu Chuugaku Yuusha-bu
 - [Inori no Uta](https://youtu.be/l-TskL-6UWs) · Tomoyo Kurosawa
 
+### Yuri Is My Job!
+
+- [Himitsu♡Melody](https://youtu.be/wFW1jrmzIS8) · Yui Ogura
+
 ### Yuri!!! on Ice
 
 - [Duet 'Hanarezu ni Soba ni Ite'](https://youtu.be/YYdVKgAUjBk) · Kazuma Kudou & Rinko Matsubara
 - [History Maker](https://youtu.be/G1m6An4GZcA) · DEAN FUJIOKA
 - [You Only Live Once](https://youtu.be/eC8llBsZYzQ) · YURI!!! on ICE feat. w.hatano
+
+### Yurikuma Arashi
+
+- [Ano Mori de Matteru](https://youtu.be/VGyc1iqgfE8) · Bonjour Suzuki
+
+### YuruYuri Nachu Yachumi!
+
+- [Yuru Yurin Rin Rin Rin Rin](https://youtu.be/tyvO86AuLpU) · Nanamori Chu☆Goraku-bu
 
 ### YuruYuri Season 1
 
@@ -7660,20 +10486,51 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 - [Yes! Yuyuyu☆Yuru Yuri♪♪](https://youtu.be/dWVr4KyMDRk) · Nanamori Chu☆Goraku-bu
 - [Yonde Mirakurun!](https://youtu.be/30VTo1AG_b8) · Ayana Taketatsu
 
+### YuruYuri Season 3
+
+- [Acchuuma Seishun!](https://youtu.be/ZmocAEO-rm8) · Nanamori Chu☆Goraku-bu
+- [Chochocho! Yuru Yuri☆Capriccio!!!](https://youtu.be/qpNHzrM0CKQ) · Nanamori Chu☆Goraku-bu
+- [Kimi ga Kureta Shiny Story](https://youtu.be/OPi4BDT9_uU) · Nanamori Chu☆Goraku-bu
+
 ### Yuuna and the Haunted Hot Springs
 
 - [Momo-iro Typhoon](https://youtu.be/oNLpWzuFm10) · Luna Haruna
 
 ## Z
 
+### Zakuro
+
+- [MOON SIGNAL](https://youtu.be/bGhijGrHaPc) · Sphere
+
+### Zan Sayonara Zetsubou Sensei
+
+- [Ringo Mogire Beam!](https://youtu.be/-IxPFvG5taA) · Kenji Ohtsuki to Zetsubou Shoujo-tachi
+
+### Zatch Bell!
+
+- [Idea](https://youtu.be/BtzDTK66gaQ) · Tsukiko Amano
+- [Kimi ni Kono Koe ga Todokimasu You ni](https://youtu.be/4NyqoxaT91A) · Takayoshi Tanimoto
+
 ### Zenshu
 
 - [Tada, Kimi no Mama de](https://youtu.be/xI4gNPWjVlM) · Sou
 - [Zen](https://youtu.be/XHuBR4nAjrE) · BAND-MAID
 
+### Zetman
+
+- [dots and lines](https://youtu.be/s4lVg7cJ4Z0) · Yo Hitoto loves Mummy-D
+- [Tomeru](https://youtu.be/dr_KBOMzWZg) · Yo Hitoto
+
 ### Zoku Owarimonogatari
 
 - [azure](https://youtu.be/w8DRVTse9xE) · TrySail
+
+### Zoku Sayonara Zetsubou Sensei
+
+- [Koiji Romanesque](https://youtu.be/InupLimeUiY) · Zetsubou Shoujo-tachi
+- [Kuusou Rumba](https://youtu.be/51AU6Y2BCY8) · Kenji Ohtsuki to Zetsubou Shoujo-tachi
+- [Marionette](https://youtu.be/Xs6JGxRcFRs) · ROLLY to Zetsubou Shoujo-tachi
+- [Omamori](https://youtu.be/-iWSaxzrgZo) · Zetsubou Shoujo-tachi
 
 ### Zom 100
 
@@ -7683,12 +10540,16 @@ For personal use. Songs play from YouTube, and the songs and lyrics belong to th
 ### Zombie Land Saga
 
 - [Adabana Necromancy](https://youtu.be/0Nlb4lGRhH4) · FranChouChou
+- [FLAG o Hatamekasero](https://youtu.be/hzfSPHoOct8) · FranChouChou
 - [Hikari e](https://youtu.be/jTzbSU2btmU) · FranChouChou
 - [Kaze no Tsuyoi Hi wa Kirai ka? FranChouChou cover](https://youtu.be/7kKfhzL-HV4) · FranChouChou
 - [Mezame RETURNER (Electric Returner)](https://youtu.be/5juinZSj7Ys) · FranChouChou
 - [Oikaze Travelers](https://youtu.be/EMV3URec_FA) · FranChouChou
 - [REVENGE](https://youtu.be/NeHHd3Pjd2w) · FranChouChou
+- [Saga Jihen](https://youtu.be/3G77d4z9u3M) · FranChouChou
 - [Taiga yo Tomo ni Naite Kure](https://youtu.be/tYSDYQxu630) · FranChouChou
+- [To my Dearest](https://youtu.be/4Dyk5weh6CE) · FranChouChou
+- [Tokkou DANCE](https://youtu.be/Rkxiq8sgBII) · FranChouChou
 - [Yume o Te ni, Modoreru Basho mo Nai Hibi o](https://youtu.be/8Alp-waM9_U) · FranChouChou
 
 ## Other
