@@ -1,7 +1,7 @@
 // Opens app/www in a normal browser as if it were the phone app: a stand-in for Capacitor's native HTTP goes through a local proxy.
 import http from "http"; import fs from "fs"; import path from "path";
 const www = path.join(import.meta.dirname, "www"), types = { ".html": "text/html", ".js": "text/javascript", ".json": "application/json", ".gz": "application/octet-stream" };
-const shim = `<script>window.Capacitor={isNativePlatform:()=>true,Plugins:{CapacitorHttp:{get:async({url,params})=>{const r=await fetch('/proxy?'+new URLSearchParams({url,...params}));return{status:r.status,data:await r.text()}}}}}</script>`;
+const shim = `<script>{const mm=matchMedia.bind(window);window.matchMedia=q=>/reduced-motion/.test(q)?{matches:false,addEventListener(){},addListener(){}}:mm(q)}window.Capacitor={isNativePlatform:()=>true,Plugins:{CapacitorHttp:{get:async({url,params})=>{const r=await fetch('/proxy?'+new URLSearchParams({url,...params}));return{status:r.status,data:await r.text()}}}}}</script>`;
 http.createServer(async (req, res) => {
   const u = new URL(req.url, "http://x");
   if (u.pathname === "/proxy") {

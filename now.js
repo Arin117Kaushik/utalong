@@ -105,19 +105,27 @@ body.playing #np .npart{box-shadow:0 18px 44px hsl(var(--h) 80% 40% / .55)}
 #np .npart.in-l{animation:inl .35s cubic-bezier(.22,1,.36,1)}#np .npart.in-r{animation:inr .35s cubic-bezier(.22,1,.36,1)}
 @keyframes inl{from{transform:translateX(60%) scale(.8);opacity:0}}@keyframes inr{from{transform:translateX(-60%) scale(.8);opacity:0}}
 #np .npart{position:relative}
-#np .burst{position:absolute;left:50%;top:50%;width:96px;height:96px;margin:-48px;fill:#fff;pointer-events:none;opacity:0}
-#np .burst.pop{animation:pop .7s cubic-bezier(.3,1.3,.5,1)}
-@keyframes pop{0%{opacity:0;scale:.3}25%{opacity:1;scale:1.15}70%{opacity:1;scale:1}100%{opacity:0;scale:1.25}}
 #np .npmeta b{font-size:24px;letter-spacing:-.01em}
 #np .npbtns .play{width:72px;height:72px;transition:scale .25s cubic-bezier(.3,1.3,.5,1)}
 #np .npbtns .play:active{scale:.9}
 #np .npcard{border-radius:18px;background:linear-gradient(160deg,hsl(var(--h) 44% 36%),hsl(var(--h) 46% 26%));box-shadow:inset 0 0 0 1px #ffffff1a}
 #np .cardl span{font-size:21px}
-#np .hint{margin:14px 0 0;text-align:center;font-size:12px;color:#ffffff80}
+#np .npmeta .like{position:relative;width:48px;height:48px;overflow:visible}
+#np .npmeta .like svg{position:absolute;inset:10px;width:28px;height:28px;stroke:none}
+#np .npmeta .like .ol{fill:none;stroke:#fff;stroke-width:2;stroke-linejoin:round}
+#np .npmeta .like .fl{fill:var(--accent);clip-path:inset(100% 0 0 0);transition:clip-path .6s cubic-bezier(.3,.9,.3,1)}
+#np .npmeta .like[aria-pressed=true] .fl{clip-path:inset(0)}
+#np .npmeta .like[aria-pressed=true] .ol{stroke:var(--accent);transition:stroke .3s .15s}
+#np .npsnip{transition:color .3s}
+#np .npsnip.up{color:#ffffff7a}
+#np .tip{position:absolute;left:50%;bottom:12px;translate:-50% 10px;max-width:calc(100% - 24px);padding:8px 14px;border-radius:999px;white-space:nowrap;background:#000b;box-shadow:inset 0 0 0 1px var(--accent);font-size:13px;font-weight:700;text-align:center;opacity:0;pointer-events:none;transition:opacity .4s,translate .5s cubic-bezier(.3,1.3,.5,1)}
+#np .tip.on{opacity:1;translate:-50% 0}
+#np .fx{position:absolute;pointer-events:none;z-index:3}
+#np .fx svg{display:block;width:100%;height:100%;overflow:visible}
 #mini{border-radius:14px;background:linear-gradient(90deg,hsl(var(--h) 40% 24%),hsl(var(--h) 36% 18%));box-shadow:0 8px 24px #0008,inset 0 0 0 1px #ffffff1a;touch-action:pan-y;transition:translate .3s cubic-bezier(.3,1.3,.5,1),opacity .3s}
 #mini:active{scale:.985}
 body.playing #mini .cv{animation:none;box-shadow:0 0 0 2px hsl(var(--h) 90% 74%)}
-@media(prefers-reduced-motion:reduce){#np .npart,#np .burst{transition:none!important;animation:none!important}};`;
+@media(prefers-reduced-motion:reduce){#np .npart{transition:none!important}};`;
   document.head.append(Object.assign(document.createElement("style"), { textContent: css }), Object.assign(document.createElement("style"), { textContent: css2 }));
 
   const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
@@ -148,13 +156,13 @@ body.playing #mini .cv{animation:none;box-shadow:0 0 0 2px hsl(var(--h) 90% 74%)
   const np = el("div"); np.id = "np"; np.setAttribute("role", "dialog"); np.setAttribute("aria-label", "Now playing");
   const down = btn("ic", "Close player", CHEV), fromB = el("b"), from = el("div", "from"), top = el("div", "nptop");
   from.append(el("small", "", "PLAYING FROM"), fromB); top.append(down, from, el("span", "sp"));
-  const sc = el("div", "npscroll"), art = el("div", "npart"), img = new Image(), npbg = el("div", "npbg"), burst = el("span", "burst"); img.alt = ""; burst.innerHTML = svg(I.heart); art.append(img, burst);
+  const sc = el("div", "npscroll"), art = el("div", "npart"), img = new Image(), npbg = el("div", "npbg"); img.alt = ""; art.append(img);
   const snip = el("p", "npsnip"), meta = el("div", "npmeta"), tt = el("div"), title = el("b"), artist = el("span"), like = el("button", "like");
-  tt.append(title, artist); like.innerHTML = svg(I.heart); like.onclick = () => toggleLike(cur); meta.append(tt, like);
+  tt.append(title, artist); like.innerHTML = `<svg viewBox="0 0 24 24" class="ol"><path d="${I.heart}"/></svg><svg viewBox="0 0 24 24" class="fl"><path d="${I.heart}"/></svg>`; like.onclick = () => doLike(like); meta.append(tt, like);
   const sk = seekbar(), c1 = controls(false);
   const card = el("button", "npcard"), cardh = el("div", "cardh"), cardl = el("div", "cardl"), ex = el("span"); ex.innerHTML = svg(EXPAND);
   cardh.append(el("b", "", "Lyrics"), ex); card.append(cardh, cardl); card.setAttribute("aria-label", "Open lyrics");
-  sc.append(art, snip, meta, sk.w, c1.row, card, el("p", "hint", "Swipe the cover for next or previous. Double tap it to like.")); np.append(npbg, top, sc); document.body.append(np);
+  sc.append(art, snip, meta, sk.w, c1.row, card); np.append(npbg, top, sc); document.body.append(np);
 
   // ---- mini player on the home screen
   const mini = el("div"); mini.id = "mini"; mini.setAttribute("role", "button"); mini.setAttribute("aria-label", "Open player"); mini.tabIndex = 0;
@@ -171,6 +179,52 @@ body.playing #mini .cv{animation:none;box-shadow:0 0 0 2px hsl(var(--h) 90% 74%)
   const lctl = el("div"); lctl.id = "lyrctl"; const lsk = seekbar(), c2 = controls(true); lctl.append(lsk.w, c2.row);
   document.body.append(lbg, lbar, lctl);
 
+  // ---- liking: the heart fills like a glass on the button; on the cover it bursts, and an unlike breaks it in two
+  const still = matchMedia("(prefers-reduced-motion:reduce)");
+  const ease = "cubic-bezier(.3,1.3,.5,1)";
+  const heartSvg = (cls, fill) => `<svg viewBox="0 0 24 24" class="${cls || ""}" style="fill:${fill}"><path d="${I.heart}"/></svg>`;
+  function fx(host, w, x, y, html) { const e = el("span", "fx"); e.style.cssText = `left:${x}px;top:${y}px;width:${w}px;height:${w}px;margin:${-w / 2}px 0 0 ${-w / 2}px`; e.innerHTML = html; host.append(e); return e; }
+  function sparks(host, x, y, n, r, color) {
+    for (let k = 0; k < n; k++) {
+      const a = k / n * Math.PI * 2 + Math.random() * .5, d = r * (.7 + Math.random() * .6), s = 6 + Math.random() * 6;
+      const e = fx(host, s, x, y, `<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" style="fill:${color}"/></svg>`);
+      e.animate([{ transform: "translate(0,0) scale(1)", opacity: 1 }, { transform: `translate(${Math.cos(a) * d}px,${Math.sin(a) * d}px) scale(.2)`, opacity: 0 }], { duration: 520 + Math.random() * 200, easing: "cubic-bezier(.2,.8,.3,1)" }).onfinish = () => e.remove();
+    }
+  }
+  function coverFx(on) {
+    const r = art.getBoundingClientRect(), x = r.width / 2, y = r.height / 2;
+    if (on) {
+      const ring = fx(art, 150, x, y, `<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5" style="fill:none;stroke:#fff;stroke-width:1.2"/></svg>`);
+      ring.animate([{ transform: "scale(.3)", opacity: .9 }, { transform: "scale(1.5)", opacity: 0 }], { duration: 650, easing: "ease-out" }).onfinish = () => ring.remove();
+      const h = fx(art, 110, x, y, heartSvg("", "var(--accent)")); h.style.filter = "drop-shadow(0 6px 18px #0009)";
+      h.animate([{ transform: "scale(0) rotate(-14deg)", opacity: 0, easing: ease }, { transform: "scale(1.2) rotate(4deg)", opacity: 1, offset: .3, easing: "ease-out" }, { transform: "scale(1) rotate(0)", opacity: 1, offset: .72, easing: "ease-in" }, { transform: "scale(1.04) translateY(-16px)", opacity: 0 }], { duration: 950, easing: "linear" }).onfinish = () => h.remove();
+      sparks(art, x, y, 9, 92, "var(--accent)");
+    } else {
+      for (const side of [0, 1]) {
+        const half = fx(art, 100, x, y, heartSvg("", "#fff"));
+        half.style.clipPath = side ? "inset(0 0 0 50%)" : "inset(0 50% 0 0)";
+        const sx = side ? 1 : -1;
+        half.animate([{ transform: "translate(0,0) rotate(0)", opacity: .95, easing: "ease-out" }, { transform: `translate(${sx * 5}px,0) rotate(${sx * 3}deg)`, opacity: .95, offset: .25, easing: "cubic-bezier(.5,0,.9,.5)" }, { transform: `translate(${sx * 30}px,130px) rotate(${sx * 28}deg)`, opacity: 0 }], { duration: 850, easing: "linear" }).onfinish = () => half.remove();
+      }
+    }
+  }
+  function doLike(from) {
+    if (!cur) return;
+    const on = !liked.has(cur); toggleLike(cur);
+    buzz(on ? [10, 30, 14] : 8);
+    if (still.matches) return;
+    like.animate([{ transform: "scale(1)" }, { transform: "scale(.72)", offset: .25 }, { transform: "scale(1.22)", offset: .6 }, { transform: "scale(1)" }], { duration: 480, easing: "ease-out" });
+    if (on) { const r = like.getBoundingClientRect(), m = meta.getBoundingClientRect(); sparks(meta, r.left - m.left + r.width / 2, r.top - m.top + r.height / 2, 7, 38, "var(--accent)"); }
+    if (from === art) coverFx(on);
+  }
+
+  // ---- first-time tip, once, like a game: it fades on its own and never comes back
+  function tip() {
+    try { if (localStorage.getItem("ut.tip1")) return; localStorage.setItem("ut.tip1", "1"); } catch (e) { return; }
+    const t = el("div", "tip", "Swipe to skip, double tap to like"); art.append(t);
+    setTimeout(() => t.classList.add("on"), 900); setTimeout(() => { t.classList.remove("on"); setTimeout(() => t.remove(), 600); }, 6500);
+  }
+
   // ---- gestures: swipe the cover for next or previous, double tap to like, pull Now Playing down to close, swipe the mini player
   function swipe(node, { move, end, axis }) {
     let x0 = 0, y0 = 0, on = false, locked = null;
@@ -186,13 +240,13 @@ body.playing #mini .cv{animation:none;box-shadow:0 0 0 2px hsl(var(--h) 90% 74%)
   const skip = dir => { buzz(10); art.classList.add(dir > 0 ? "out-l" : "out-r"); setTimeout(() => { step(dir); art.classList.remove("out-l", "out-r"); art.classList.add(dir > 0 ? "in-l" : "in-r"); setTimeout(() => art.classList.remove("in-l", "in-r"), 400); }, 200); };
   swipe(art, { axis: "x", move: dx => { art.style.transition = "none"; art.style.transform = `translateX(${dx * .6}px) rotate(${dx / 40}deg)`; }, end: (dx, dy, cancel) => { art.style.transition = ""; art.style.transform = ""; if (!cancel && Math.abs(dx) > 70) skip(dx < 0 ? 1 : -1); } });
   let lastTap = 0;
-  art.addEventListener("click", () => { const n = Date.now(); if (n - lastTap < 320) { lastTap = 0; if (!liked.has(cur)) toggleLike(cur); buzz([12, 40, 12]); burst.classList.remove("pop"); void burst.offsetWidth; burst.classList.add("pop"); } else lastTap = n; });
+  art.addEventListener("click", () => { const n = Date.now(); if (n - lastTap < 320) { lastTap = 0; doLike(art); } else lastTap = n; });
   swipe(np, { axis: "y", move: (dx, dy) => { if (sc.scrollTop > 2 || dy < 0) return; np.style.transition = "none"; np.style.transform = `translateY(${dy}px)`; }, end: (dx, dy, cancel) => { np.style.transition = ""; np.style.transform = ""; if (!cancel && sc.scrollTop <= 2 && dy > 110) { buzz(8); close(); } } });
   swipe(mini, { axis: "x", move: dx => { mini.style.transition = "none"; mini.style.translate = dx * .5 + "px 0"; mini.style.opacity = 1 - Math.min(.5, Math.abs(dx) / 300); }, end: (dx, dy, cancel) => { mini.style.transition = ""; mini.style.translate = ""; mini.style.opacity = ""; if (!cancel && Math.abs(dx) > 90) { buzz(10); step(dx < 0 ? 1 : -1); } } });
   swipe(mini, { axis: "y", end: (dx, dy, cancel) => { if (!cancel && dy < -40) open(); } });
 
   // ---- moving between screens
-  function open(label) { if (label) src = label; fromB.textContent = src; cls("np", true); }
+  function open(label) { if (label) src = label; fromB.textContent = src; cls("np", true); tip(); }
   function close() { cls("np", false); if (window.Home) Home.refresh(); }
   function lyr(on) { cls("lyr", on); if (on) setTimeout(() => { window.dispatchEvent(new Event("resize")); follow(); }, 60); }
   const state = () => document.body.classList.contains("lyr") ? "lyr" : document.body.classList.contains("np") ? "np" : "home";
@@ -221,10 +275,13 @@ body.playing #mini .cv{animation:none;box-shadow:0 0 0 2px hsl(var(--h) 90% 74%)
     mfill.style.setProperty("--pct", f * 100 + "%");
     if (!drag) for (const k of [sk, lsk]) { k.r.value = f * 1000; k.r.style.setProperty("--pct", f * 100 + "%"); k.a.textContent = clock(t); }
     for (const k of [sk, lsk]) k.b.textContent = clock(d);
+    // while no line is sung (the intro, an instrumental), the next one waits there, dimmed
+    const live = active >= 0 && gapAt < 0 && lines[active], nxt = lines[gapAt >= 0 ? active + 1 : 0], want$ = live ? lineText(lines[active]) : nxt ? lineText(nxt) : "";
+    if (snip.textContent !== want$) snip.textContent = want$;
+    snip.classList.toggle("up", !live);
     const key = cur + ":" + lines.length + ":" + active + ":" + gapAt;
-    if (seen.key !== key) {
+    if (seen.key !== key || (lines.length && !cardl.firstChild)) {
       seen.key = key;
-      snip.textContent = gapAt >= 0 || active < 0 ? "" : lineText(lines[active]);
       if (!lines.length) { cardl.replaceChildren(el("span", "none", "Loading lyrics…")); return; }
       const from = Math.max(0, active), rows = [];
       for (let i = from; i < Math.min(lines.length, from + 4); i++) rows.push(el("span", i === active ? "on" : "", lineText(lines[i])));

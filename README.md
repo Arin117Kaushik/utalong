@@ -29,12 +29,14 @@ Your browser opens after a minute or two and you can start singing. The rest of 
 ## Android app
 
 <p>
+<img src="docs/pc-player.png" alt="Utalong on a computer: song panel, cover and romaji lyrics" width="720">
+
 <img src="docs/phone-home.png" alt="Home screen with a Continue listening card" width="200">
 <img src="docs/phone-now-playing.png" alt="Now Playing with cover, controls and lyrics" width="200">
 <img src="docs/phone-lyrics.png" alt="Full screen romaji lyrics" width="200">
 </p>
 
-**Version 1.1** redesigns the phone screens and brings every song on the PC to the phone (about 5250 of the 5400). New: a **Continue listening** card on the home screen, ranked **Top songs**, a blurred cover backdrop, and gestures. Swipe the cover left or right for the next or previous song, double tap it to like, pull Now Playing down to close it, and swipe the mini player sideways to skip. Buttons give a small tap of vibration.
+**Version 1.2** redesigns the phone and the computer player. Version 1.1 redesigned the phone screens and brings every song on the PC to the phone (about 5250 of the 5400). New: a **Continue listening** card on the home screen, ranked **Top songs**, a blurred cover backdrop, and gestures. Swipe the cover left or right for the next or previous song, double tap it to like, pull Now Playing down to close it, and swipe the mini player sideways to skip. Buttons give a small tap of vibration.
 
 Download `Utalong.apk` from the [latest release](https://github.com/Arin117Kaushik/utalong/releases/latest), open it on your phone and allow installs from your browser when asked. It fetches lyrics on the phone, like the desktop setup does, and keeps playing with the screen off. About 5250 songs work on the phone. **Anime playlists** on the home screen lists every anime. Playing or shuffling from a playlist stays inside it.
 

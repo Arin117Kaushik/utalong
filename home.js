@@ -52,7 +52,9 @@ body:not(.home) #home{display:none}
 #home .hello{display:flex;flex-direction:column;gap:2px;margin:6px 20px 16px}
 #home .hello h1{margin:0;padding:0;font-size:32px;font-weight:900;letter-spacing:-.02em;line-height:1.05}
 #home .hello p{color:var(--soft);font-size:14px}
-#home .hs{height:50px;border-radius:25px;border-color:#ffffff1f;background:#ffffff14 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ffffffb8'%3E%3Cpath d='M15.5 14h-.8l-.3-.3A6.5 6.5 0 1 0 14 15.5l.3.3v.8l5 5 1.5-1.5zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z'/%3E%3C/svg%3E") no-repeat 16px 50%;background-size:20px;padding-left:46px;font-size:15px}
+#home .sbox{position:relative;margin:0 20px 16px}
+#home .sbox .hs{width:100%;height:50px;margin:0;padding:0 18px 0 48px;border-radius:25px;border-color:#ffffff1f;background:#ffffff14;font-size:15px}
+#home .sbox svg{position:absolute;left:18px;top:50%;translate:0 -50%;width:20px;height:20px;fill:none;stroke:#ffffffb8;stroke-width:2;stroke-linecap:round;pointer-events:none}
 #home .hero{position:relative;display:flex;align-items:center;gap:14px;width:calc(100% - 40px);margin:0 20px 18px;padding:12px;overflow:hidden;border-radius:20px;background:#00000040;text-align:left;color:#fff;isolation:isolate;transition:scale .25s cubic-bezier(.3,1.3,.5,1)}
 #home .hero:active{scale:.975}
 #home .hero::before{content:"";position:absolute;inset:-30px;z-index:-2;background:var(--art) center/cover;filter:blur(26px) saturate(1.5) brightness(.6);scale:1.2}
@@ -172,11 +174,19 @@ body:not(.home) #home{display:none}
     return box;
   }
 
+  // the song count is a welcome for the first launch only
+  let welcome = null;
+  function intro(n, m) {
+    if (welcome === null) { try { welcome = !localStorage.getItem("ut.welcome"); localStorage.setItem("ut.welcome", "1"); } catch (e) { welcome = false; } }
+    return welcome ? n + " songs from " + m + " anime" : "";
+  }
+
   function build() {
     const all = library(), h = new Date().getHours();
     const hello = h < 5 ? "Good night" : h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening";
     const search = el("input", "hs"); search.type = "search"; search.placeholder = "Search song, artist or anime"; search.autocomplete = "off"; search.setAttribute("aria-label", "Search songs");
-    const body = el("div"), quick = el("div", "quick");
+    const body = el("div"), quick = el("div", "quick"), sbox = el("div", "sbox");
+    sbox.append(search); sbox.insertAdjacentHTML("beforeend", '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>');
     const liked$ = all.filter(i => liked.has(i)), recent$ = recent.filter(i => checks[i] && checks[i].ok && cat.songs[i]).slice(0, 12);
     const tile = (d, name, sub) => { const b = el("button"), ic = el("span", "ico"); ic.innerHTML = svg(d); const t = el("span", "", name); t.append(el("small", "", sub)); b.append(ic, t); return b; };
     const q1 = tile(I.heart, "Liked songs", liked$.length + (liked$.length === 1 ? " song" : " songs"));
@@ -190,7 +200,7 @@ body:not(.home) #home{display:none}
     };
     fill();
     search.oninput = () => { const v = search.value.trim(); quick.hidden = !!v; if (v) body.replaceChildren(results(v)); else fill(); };
-    const hi = el("div", "hello"); hi.append(el("h1", "", hello), el("p", "", all.length + " songs from " + playlists().length + " anime. Sing along in romaji."));
+    const hi = el("div", "hello"); hi.append(el("h1", "", hello)); const hint = intro(all.length, playlists().length); if (hint) hi.append(el("p", "", hint));
     const cs = cat.songs[cur], hero = el("button", "hero");
     if (cs) {
       const cv = el("div", "cv"), im = new Image(), ht = el("div", "ht"), go = el("span", "go");
@@ -200,10 +210,10 @@ body:not(.home) #home{display:none}
       hero.setAttribute("aria-label", `Open ${cs.title} by ${cs.artist}`);
       hero.onclick = e => { if (e.target.closest(".go")) { buzz(12); toggle(); go.innerHTML = svg(ready && player.getPlayerState() === 1 ? I.play : I.pause); return; } Now.open("Your library"); };
     }
-    home.replaceChildren(hi, search, ...(cs ? [hero] : []), quick, body);
+    home.replaceChildren(hi, sbox, ...(cs ? [hero] : []), quick, body);
   }
 
-  function show() { build(); home.classList.add("go-in"); document.body.classList.add("home"); home.scrollTop = 0; }
+  function show() { build(); document.documentElement.classList.remove("boot"); home.classList.add("go-in"); document.body.classList.add("home"); home.scrollTop = 0; }
   // coming back from the player: refresh the shelves without jumping to the top
   function refresh() { const top = home.scrollTop; build(); home.classList.remove("go-in"); home.scrollTop = top; }
   window.Home = { show, refresh, back };
