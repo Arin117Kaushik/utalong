@@ -93,12 +93,38 @@ body.lyr #lyrctl{display:block}
 #lyrbar .lt span{font-size:13px;color:var(--soft)}
 #lyrctl{bottom:0;height:var(--lyrbot);padding:20px 24px calc(10px + env(safe-area-inset-bottom,0px));background:linear-gradient(#0000,hsl(var(--h) 50% 14%) 30%)}
 #lyrctl .npbtns{justify-content:center;gap:24px;margin-top:2px}`;
-  document.head.append(Object.assign(document.createElement("style"), { textContent: css }));
+  const css2 = `/* redesign: art backdrop, playing state, gestures */
+#np{overflow:hidden;touch-action:pan-y}
+#np .npbg{position:absolute;inset:-40px;z-index:-1;background:var(--art) center/cover;filter:blur(46px) saturate(1.6) brightness(.5);scale:1.25;opacity:.9;pointer-events:none}
+#np .nptop,#np .npscroll{position:relative}
+#np .npart{touch-action:pan-y;transition:transform .55s cubic-bezier(.3,1.3,.5,1),box-shadow .55s;border-radius:14px}
+body:not(.playing) #np .npart{transform:scale(.86);box-shadow:0 6px 16px #00000055}
+body.playing #np .npart{box-shadow:0 18px 44px hsl(var(--h) 80% 40% / .55)}
+#np .npart.out-l{transform:translateX(-60%) scale(.8)!important;opacity:0;transition:transform .22s ease-in,opacity .22s}
+#np .npart.out-r{transform:translateX(60%) scale(.8)!important;opacity:0;transition:transform .22s ease-in,opacity .22s}
+#np .npart.in-l{animation:inl .35s cubic-bezier(.22,1,.36,1)}#np .npart.in-r{animation:inr .35s cubic-bezier(.22,1,.36,1)}
+@keyframes inl{from{transform:translateX(60%) scale(.8);opacity:0}}@keyframes inr{from{transform:translateX(-60%) scale(.8);opacity:0}}
+#np .npart{position:relative}
+#np .burst{position:absolute;left:50%;top:50%;width:96px;height:96px;margin:-48px;fill:#fff;pointer-events:none;opacity:0}
+#np .burst.pop{animation:pop .7s cubic-bezier(.3,1.3,.5,1)}
+@keyframes pop{0%{opacity:0;scale:.3}25%{opacity:1;scale:1.15}70%{opacity:1;scale:1}100%{opacity:0;scale:1.25}}
+#np .npmeta b{font-size:24px;letter-spacing:-.01em}
+#np .npbtns .play{width:72px;height:72px;transition:scale .25s cubic-bezier(.3,1.3,.5,1)}
+#np .npbtns .play:active{scale:.9}
+#np .npcard{border-radius:18px;background:linear-gradient(160deg,hsl(var(--h) 44% 36%),hsl(var(--h) 46% 26%));box-shadow:inset 0 0 0 1px #ffffff1a}
+#np .cardl span{font-size:21px}
+#np .hint{margin:14px 0 0;text-align:center;font-size:12px;color:#ffffff80}
+#mini{border-radius:14px;background:linear-gradient(90deg,hsl(var(--h) 40% 24%),hsl(var(--h) 36% 18%));box-shadow:0 8px 24px #0008,inset 0 0 0 1px #ffffff1a;touch-action:pan-y;transition:translate .3s cubic-bezier(.3,1.3,.5,1),opacity .3s}
+#mini:active{scale:.985}
+body.playing #mini .cv{animation:none;box-shadow:0 0 0 2px hsl(var(--h) 90% 74%)}
+@media(prefers-reduced-motion:reduce){#np .npart,#np .burst{transition:none!important;animation:none!important}};`;
+  document.head.append(Object.assign(document.createElement("style"), { textContent: css }), Object.assign(document.createElement("style"), { textContent: css2 }));
 
   const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
   const btn = (cls, label, d) => { const b = el("button", cls); b.setAttribute("aria-label", label); b.innerHTML = svg(d); return b; };
   const CHEV = "M7.4 8.6 12 13.2l4.6-4.6L18 10l-6 6-6-6z";
   const EXPAND = "M14 4h6v6h-2V7.4l-4.3 4.3-1.4-1.4L16.6 6H14zM10 20H4v-6h2v2.6l4.3-4.3 1.4 1.4L7.4 18H10z";
+  const buzz = ms => { try { navigator.vibrate && navigator.vibrate(ms); } catch (e) {} };
   const cls = (c, on) => document.body.classList.toggle(c, on);
   const dur = () => (ready && player.getDuration()) || (cat.songs[cur] && cat.songs[cur].dur) || 0;
   let src = "Your library", drag = false;
@@ -113,7 +139,7 @@ body.lyr #lyrctl{display:block}
   }
   function controls(short) {
     const row = el("div", "npbtns"), sh = btn("ic", "Shuffle", I.shuffle), pv = btn("ic", "Previous song", I.prev), pl = btn("ic play", "Play", I.play), nx = btn("ic", "Next song", I.next), rp = btn("ic", "Repeat", I.repeat);
-    sh.onclick = doShuffle; pv.onclick = back; pl.onclick = toggle; nx.onclick = () => step(1); rp.onclick = doRepeat;
+    sh.onclick = () => { buzz(10); doShuffle(); }; pv.onclick = () => { buzz(10); back(); }; pl.onclick = () => { buzz(14); toggle(); }; nx.onclick = () => { buzz(10); step(1); }; rp.onclick = () => { buzz(10); doRepeat(); };
     row.append(...(short ? [pv, pl, nx] : [sh, pv, pl, nx, rp]));
     return { row, sh, pl, rp };
   }
@@ -122,13 +148,13 @@ body.lyr #lyrctl{display:block}
   const np = el("div"); np.id = "np"; np.setAttribute("role", "dialog"); np.setAttribute("aria-label", "Now playing");
   const down = btn("ic", "Close player", CHEV), fromB = el("b"), from = el("div", "from"), top = el("div", "nptop");
   from.append(el("small", "", "PLAYING FROM"), fromB); top.append(down, from, el("span", "sp"));
-  const sc = el("div", "npscroll"), art = el("div", "npart"), img = new Image(); img.alt = ""; art.append(img);
+  const sc = el("div", "npscroll"), art = el("div", "npart"), img = new Image(), npbg = el("div", "npbg"), burst = el("span", "burst"); img.alt = ""; burst.innerHTML = svg(I.heart); art.append(img, burst);
   const snip = el("p", "npsnip"), meta = el("div", "npmeta"), tt = el("div"), title = el("b"), artist = el("span"), like = el("button", "like");
   tt.append(title, artist); like.innerHTML = svg(I.heart); like.onclick = () => toggleLike(cur); meta.append(tt, like);
   const sk = seekbar(), c1 = controls(false);
   const card = el("button", "npcard"), cardh = el("div", "cardh"), cardl = el("div", "cardl"), ex = el("span"); ex.innerHTML = svg(EXPAND);
   cardh.append(el("b", "", "Lyrics"), ex); card.append(cardh, cardl); card.setAttribute("aria-label", "Open lyrics");
-  sc.append(art, snip, meta, sk.w, c1.row, card); np.append(top, sc); document.body.append(np);
+  sc.append(art, snip, meta, sk.w, c1.row, card, el("p", "hint", "Swipe the cover for next or previous. Double tap it to like.")); np.append(npbg, top, sc); document.body.append(np);
 
   // ---- mini player on the home screen
   const mini = el("div"); mini.id = "mini"; mini.setAttribute("role", "button"); mini.setAttribute("aria-label", "Open player"); mini.tabIndex = 0;
@@ -145,6 +171,26 @@ body.lyr #lyrctl{display:block}
   const lctl = el("div"); lctl.id = "lyrctl"; const lsk = seekbar(), c2 = controls(true); lctl.append(lsk.w, c2.row);
   document.body.append(lbg, lbar, lctl);
 
+  // ---- gestures: swipe the cover for next or previous, double tap to like, pull Now Playing down to close, swipe the mini player
+  function swipe(node, { move, end, axis }) {
+    let x0 = 0, y0 = 0, on = false, locked = null;
+    node.addEventListener("touchstart", e => { if (e.touches.length !== 1) return; x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; on = true; locked = null; }, { passive: true });
+    node.addEventListener("touchmove", e => {
+      if (!on) return; const dx = e.touches[0].clientX - x0, dy = e.touches[0].clientY - y0;
+      if (!locked && Math.hypot(dx, dy) > 10) locked = Math.abs(dx) > Math.abs(dy) ? "x" : "y";
+      if (locked === axis && move) move(dx, dy);
+    }, { passive: true });
+    const done = e => { if (!on) return; on = false; const t = e.changedTouches && e.changedTouches[0]; if (!t) return; if (locked === axis) end(t.clientX - x0, t.clientY - y0); else if (move) end(0, 0, true); };
+    node.addEventListener("touchend", done, { passive: true }); node.addEventListener("touchcancel", () => { on = false; if (move) end(0, 0, true); }, { passive: true });
+  }
+  const skip = dir => { buzz(10); art.classList.add(dir > 0 ? "out-l" : "out-r"); setTimeout(() => { step(dir); art.classList.remove("out-l", "out-r"); art.classList.add(dir > 0 ? "in-l" : "in-r"); setTimeout(() => art.classList.remove("in-l", "in-r"), 400); }, 200); };
+  swipe(art, { axis: "x", move: dx => { art.style.transition = "none"; art.style.transform = `translateX(${dx * .6}px) rotate(${dx / 40}deg)`; }, end: (dx, dy, cancel) => { art.style.transition = ""; art.style.transform = ""; if (!cancel && Math.abs(dx) > 70) skip(dx < 0 ? 1 : -1); } });
+  let lastTap = 0;
+  art.addEventListener("click", () => { const n = Date.now(); if (n - lastTap < 320) { lastTap = 0; if (!liked.has(cur)) toggleLike(cur); buzz([12, 40, 12]); burst.classList.remove("pop"); void burst.offsetWidth; burst.classList.add("pop"); } else lastTap = n; });
+  swipe(np, { axis: "y", move: (dx, dy) => { if (sc.scrollTop > 2 || dy < 0) return; np.style.transition = "none"; np.style.transform = `translateY(${dy}px)`; }, end: (dx, dy, cancel) => { np.style.transition = ""; np.style.transform = ""; if (!cancel && sc.scrollTop <= 2 && dy > 110) { buzz(8); close(); } } });
+  swipe(mini, { axis: "x", move: dx => { mini.style.transition = "none"; mini.style.translate = dx * .5 + "px 0"; mini.style.opacity = 1 - Math.min(.5, Math.abs(dx) / 300); }, end: (dx, dy, cancel) => { mini.style.transition = ""; mini.style.translate = ""; mini.style.opacity = ""; if (!cancel && Math.abs(dx) > 90) { buzz(10); step(dx < 0 ? 1 : -1); } } });
+  swipe(mini, { axis: "y", end: (dx, dy, cancel) => { if (!cancel && dy < -40) open(); } });
+
   // ---- moving between screens
   function open(label) { if (label) src = label; fromB.textContent = src; cls("np", true); }
   function close() { cls("np", false); if (window.Home) Home.refresh(); }
@@ -159,12 +205,12 @@ body.lyr #lyrctl{display:block}
   function sync() {
     const s = cat.songs[cur]; if (!s || bg) return;
     if (seen.cur !== cur) {
-      seen.cur = cur; img.src = mimg.src = s.art; title.textContent = mtitle.textContent = ltitle.textContent = s.title;
+      seen.cur = cur; img.src = mimg.src = s.art; npbg.style.setProperty("--art", `url("${s.art}")`); title.textContent = mtitle.textContent = ltitle.textContent = s.title;
       artist.textContent = martist.textContent = lartist.textContent = s.artist + (s.anime ? " · " + s.anime : "");
     }
     const st = ready ? player.getPlayerState() : -1, playing = st === 1 || (st === 3 && want);
     if (seen.playing !== playing) {
-      seen.playing = playing;
+      seen.playing = playing; cls("playing", playing);
       for (const b of [c1.pl, c2.pl, mplay]) { b.innerHTML = svg(playing ? I.pause : I.play); b.setAttribute("aria-label", playing ? "Pause" : "Play"); }
     }
     const lk = cur + liked.has(cur); if (seen.lk !== lk) { seen.lk = lk; heart(like, cur, s.title); }
