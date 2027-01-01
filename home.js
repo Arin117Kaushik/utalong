@@ -82,8 +82,7 @@ body:not(.home) #home{display:none}
 #home .card .rank{position:absolute;left:8px;bottom:6px;font-size:34px;font-weight:900;line-height:1;color:#fff;text-shadow:0 2px 10px #000b}
 #home .go-in .card,#home .go-in .quick button,#home .go-in .hero{animation:rise .5s cubic-bezier(.22,1,.36,1) backwards}
 #home .go-in .card:nth-child(2){animation-delay:.05s}#home .go-in .card:nth-child(3){animation-delay:.1s}#home .go-in .card:nth-child(n+4){animation-delay:.15s}
-@keyframes rise{from{opacity:0;translate:0 14px}}
-@media(prefers-reduced-motion:reduce){#home .go-in *{animation:none!important}}`;
+@keyframes rise{from{opacity:0;translate:0 14px}}`;
   document.head.append(Object.assign(document.createElement("style"), { textContent: css }), Object.assign(document.createElement("style"), { textContent: css2 }));
 
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };

@@ -124,8 +124,7 @@ body.playing #np .npart{box-shadow:0 18px 44px hsl(var(--h) 80% 40% / .55)}
 #np .fx svg{display:block;width:100%;height:100%;overflow:visible}
 #mini{border-radius:14px;background:linear-gradient(90deg,hsl(var(--h) 40% 24%),hsl(var(--h) 36% 18%));box-shadow:0 8px 24px #0008,inset 0 0 0 1px #ffffff1a;touch-action:pan-y;transition:translate .3s cubic-bezier(.3,1.3,.5,1),opacity .3s}
 #mini:active{scale:.985}
-body.playing #mini .cv{animation:none;box-shadow:0 0 0 2px hsl(var(--h) 90% 74%)}
-@media(prefers-reduced-motion:reduce){#np .npart{transition:none!important}};`;
+body.playing #mini .cv{animation:none;box-shadow:0 0 0 2px hsl(var(--h) 90% 74%)}`;
   document.head.append(Object.assign(document.createElement("style"), { textContent: css }), Object.assign(document.createElement("style"), { textContent: css2 }));
 
   const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
@@ -180,7 +179,6 @@ body.playing #mini .cv{animation:none;box-shadow:0 0 0 2px hsl(var(--h) 90% 74%)
   document.body.append(lbg, lbar, lctl);
 
   // ---- liking: the heart fills like a glass on the button; on the cover it bursts, and an unlike breaks it in two
-  const still = matchMedia("(prefers-reduced-motion:reduce)");
   const ease = "cubic-bezier(.3,1.3,.5,1)";
   const heartSvg = (cls, fill) => `<svg viewBox="0 0 24 24" class="${cls || ""}" style="fill:${fill}"><path d="${I.heart}"/></svg>`;
   function fx(host, w, x, y, html) { const e = el("span", "fx"); e.style.cssText = `left:${x}px;top:${y}px;width:${w}px;height:${w}px;margin:${-w / 2}px 0 0 ${-w / 2}px`; e.innerHTML = html; host.append(e); return e; }
@@ -212,7 +210,6 @@ body.playing #mini .cv{animation:none;box-shadow:0 0 0 2px hsl(var(--h) 90% 74%)
     if (!cur) return;
     const on = !liked.has(cur); toggleLike(cur);
     buzz(on ? [10, 30, 14] : 8);
-    if (still.matches) return;
     like.animate([{ transform: "scale(1)" }, { transform: "scale(.72)", offset: .25 }, { transform: "scale(1.22)", offset: .6 }, { transform: "scale(1)" }], { duration: 480, easing: "ease-out" });
     if (on) { const r = like.getBoundingClientRect(), m = meta.getBoundingClientRect(); sparks(meta, r.left - m.left + r.width / 2, r.top - m.top + r.height / 2, 7, 38, "var(--accent)"); }
     if (from === art) coverFx(on);
